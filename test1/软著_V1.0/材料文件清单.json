@@ -1,0 +1,444 @@
+{
+  "version": "V1.0",
+  "self_excluded": [
+    "材料文件清单.json",
+    "材料SHA256SUMS"
+  ],
+  "files": [
+    {
+      "path": "01_申请表信息.md",
+      "size_bytes": 4088,
+      "sha256": "63c55bdbf6c71dda82141ddb48cd7250f0e8f4d5b64071a27bbc065f48f9f405"
+    },
+    {
+      "path": "02_源码编排说明.md",
+      "size_bytes": 1050,
+      "sha256": "683bc757bc1d6fc50eec13e9f6379f1138abf7e2e0b99f24a6b6a0658b05798c"
+    },
+    {
+      "path": "02_源程序鉴别材料.pdf",
+      "size_bytes": 356529,
+      "sha256": "730cf1e088fbb92477b1e48057edc94f91e1351807cbe8e3a10fdb0889ea17c1"
+    },
+    {
+      "path": "03_说明书目录.md",
+      "size_bytes": 2463,
+      "sha256": "da05d28d70620fbb504c65ccf5d0e151c7823cd96816d5343da3b1c1db901c8e"
+    },
+    {
+      "path": "03_软件使用说明书.pdf",
+      "size_bytes": 1647965,
+      "sha256": "a29fdcb9ad1be4da4d6183079ea0ce16e9634066ccf0371f02de2b78ac574d87"
+    },
+    {
+      "path": "04_身份与权属证明/待提交材料清单.md",
+      "size_bytes": 1315,
+      "sha256": "b2c428e071dfedc50188602a96f7eba17261e43a392859fadc1f49fd9baff2f2"
+    },
+    {
+      "path": "05_版本与构建证据/BUILD_FILES.json.gz",
+      "size_bytes": 874864,
+      "sha256": "d155812fa5a3c0b3a8f781317e5d46658573df3dc14b7556ad7e0440970f7cb5"
+    },
+    {
+      "path": "05_版本与构建证据/BUILD_MANIFEST.json",
+      "size_bytes": 257734,
+      "sha256": "6d09b4078769aa6ac46bc2c5048b0d0751d8e40ef1aca68df07ca295c485c34c"
+    },
+    {
+      "path": "05_版本与构建证据/PDF校验记录.json",
+      "size_bytes": 20220,
+      "sha256": "fea1a1374276d2fa9a8e06035c84ab81e9423c759e8c64b542f90dcbbc2ea3e1"
+    },
+    {
+      "path": "05_版本与构建证据/PDF预览/contact_manual_1.png",
+      "size_bytes": 465809,
+      "sha256": "baf287a505318aef266541ccbf7471506a776b0f8912b3853cfe2665b30d8072"
+    },
+    {
+      "path": "05_版本与构建证据/PDF预览/contact_manual_2.png",
+      "size_bytes": 457799,
+      "sha256": "ea7af1f9a0f3e1878e52b3c21ee00a3bbe23cf34a31f817ee5a612cdd94fd34c"
+    },
+    {
+      "path": "05_版本与构建证据/PDF预览/contact_manual_3.png",
+      "size_bytes": 451576,
+      "sha256": "5b8f25307a9c51822ac045803c0b01ab3f2a6b84bb25861f079853c14d1fdc44"
+    },
+    {
+      "path": "05_版本与构建证据/PDF预览/contact_source_1.png",
+      "size_bytes": 924390,
+      "sha256": "26f9da60acb9841dba30c93653c09cb26a9aa30a64bbaf968067d2705ffcf119"
+    },
+    {
+      "path": "05_版本与构建证据/PDF预览/contact_source_2.png",
+      "size_bytes": 794744,
+      "sha256": "9bb1fbe7d26e5a65cf84e2e81036c47841139df9d189f361620a585f3072b72d"
+    },
+    {
+      "path": "05_版本与构建证据/PDF预览/contact_source_3.png",
+      "size_bytes": 789760,
+      "sha256": "c7df80af84cef6ac4097d9737c373eaa2aa7638626a3dae9222f9dc6b25c1bcc"
+    },
+    {
+      "path": "05_版本与构建证据/SHA256SUMS",
+      "size_bytes": 172,
+      "sha256": "c013d989deed2853763956e5a9e7c4ce7bfbe2f90574a693d0deaa6f2a1abd4f"
+    },
+    {
+      "path": "05_版本与构建证据/SIZE_OPTIMIZATION.json",
+      "size_bytes": 1423,
+      "sha256": "43ec7bcb0d283896c09d7697792611c8a72626641991a14ca904dfd302517a9b"
+    },
+    {
+      "path": "05_版本与构建证据/THIRD_PARTY_NOTICES.txt",
+      "size_bytes": 11229,
+      "sha256": "61f739b4ccf2bb470b128eae90fbe92a918e2893715620b29ce34c3887cf119a"
+    },
+    {
+      "path": "05_版本与构建证据/V1.0候选自主源码快照.zip",
+      "size_bytes": 330142,
+      "sha256": "8ea17d6ab5670ded75cd75f7de3d293f1e82d268f01a6bf1ff045731018b15d5"
+    },
+    {
+      "path": "05_版本与构建证据/V1.0构建记录.json",
+      "size_bytes": 8123,
+      "sha256": "75cd87371a04bbf277fbe80f6d8e1319b50a7454c319184eeebbb6d73b28aedb"
+    },
+    {
+      "path": "05_版本与构建证据/V1.0构建记录.md",
+      "size_bytes": 2410,
+      "sha256": "dcc2a4df9c9d1e8a8a4edf34849002fc0c40e644783a3d7a4dee10df8c49eee1"
+    },
+    {
+      "path": "05_版本与构建证据/Windows发行包/BUILD_RESULT.json",
+      "size_bytes": 2274,
+      "sha256": "40e98df19a7688197e3d15cdf71d8179128657208fd30fc412403debe64d296e"
+    },
+    {
+      "path": "05_版本与构建证据/Windows发行包/CIFBuilder-V1.0-Windows-x64-Portable.zip",
+      "size_bytes": 186076839,
+      "sha256": "c7b419e151c2417a981f7f72e82722b274cdc8969071e0ecf7fd8283eaad4f7a"
+    },
+    {
+      "path": "05_版本与构建证据/Windows发行包/CIFBuilder-V1.0-Windows-x64-Portable.zip.sha256",
+      "size_bytes": 107,
+      "sha256": "eeaff69512f06a2a38d4f0ec1e08bfbe23e9f811df7f261acea7d3ab24c44522"
+    },
+    {
+      "path": "05_版本与构建证据/Windows发行包/CIFBuilder-V1.0-Windows-x64-Setup.exe",
+      "size_bytes": 116672616,
+      "sha256": "f5680add38a422f251016ef48c9c5369d7655481cc19dca1d4bf6de7f1eac0c8"
+    },
+    {
+      "path": "05_版本与构建证据/Windows发行包/CIFBuilder-V1.0-Windows-x64-Setup.exe.sha256",
+      "size_bytes": 104,
+      "sha256": "486a176ec67617bbb2f004e458cd9de3b0444541e619f92b36bc080682038f18"
+    },
+    {
+      "path": "05_版本与构建证据/原创源码清单.csv",
+      "size_bytes": 9843,
+      "sha256": "269390c407dd55cf9363c2f8c2710c9b586eac5e8bffe0a5c81b03dce60b27bd"
+    },
+    {
+      "path": "05_版本与构建证据/原生Windows验收表.md",
+      "size_bytes": 1506,
+      "sha256": "258c814c144a000ea95035670b5d9999059c67945be16bfd8c493f7a039f5bbb"
+    },
+    {
+      "path": "05_版本与构建证据/官方要求核对/1057.txt",
+      "size_bytes": 6341,
+      "sha256": "96d0a7bd31cf9beda1745810a2421cfd4ec960a3edae020873d912bf39020821"
+    },
+    {
+      "path": "05_版本与构建证据/官方要求核对/1076.txt",
+      "size_bytes": 3313,
+      "sha256": "7c3b04be5491bad730f86772d65fe2299dfd9a8ea86179a849df7e52045f25b3"
+    },
+    {
+      "path": "05_版本与构建证据/官方要求核对/1079.txt",
+      "size_bytes": 4398,
+      "sha256": "d2a3bb53d2cb3fc696697e39171b65f8e924d04168f2b25a12e6faed5ef1cacf"
+    },
+    {
+      "path": "05_版本与构建证据/官方要求核对/1084.txt",
+      "size_bytes": 2917,
+      "sha256": "93a9bb9da2e057e7cb859767859942ee7fb7ef13793c9b68fabe6db773ac74a5"
+    },
+    {
+      "path": "05_版本与构建证据/官方要求核对/1122.html",
+      "size_bytes": 33663,
+      "sha256": "e2771856214bc267e52cd95131ccd7d8637d0d44c42ea5f1771c0e6cb29e202e"
+    },
+    {
+      "path": "05_版本与构建证据/官方要求核对/1122.txt",
+      "size_bytes": 2864,
+      "sha256": "cdbefab568eb877901e5690f1dc6c94eb99ec2b3b9ef5a78e236f0feae967a05"
+    },
+    {
+      "path": "05_版本与构建证据/官方要求核对/1571.txt",
+      "size_bytes": 3326,
+      "sha256": "aa2a87cf5cf2d57118d88c5739017fdba86c76096cdc9c4b08d43925491c4091"
+    },
+    {
+      "path": "05_版本与构建证据/官方要求核对/ccopyright_home.html",
+      "size_bytes": 62102,
+      "sha256": "b47f9bb2e737849a2077a80995049346623580b08feebb007dec3324748c3595"
+    },
+    {
+      "path": "05_版本与构建证据/官方要求核对/requirements.json",
+      "size_bytes": 4109,
+      "sha256": "1d97406ec8e3983c9f23e2c919ae3fa13c8924eb558f266d95a285f57d7982d5"
+    },
+    {
+      "path": "05_版本与构建证据/官方要求核对/software_guide.html",
+      "size_bytes": 46588,
+      "sha256": "073ffbe4642c5c43e1fc28c4de4b45d95458080dd0da065dfa9d57304433131d"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/fresh_install.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/home_check.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/install_beta6_for_upgrade.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/installed_verification.json",
+      "size_bytes": 3227,
+      "sha256": "81872be671a68bf9a71545fcae66c15fd24996735e62ae4c5eb3812ab806e3fa"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/launcher.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/normal_launch.json",
+      "size_bytes": 107,
+      "sha256": "d948b45bebf5997acaf02bd9ba132dc5f4eb77d61c71b0fa894bab8e12725cc5"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/normal_launch_screen.png",
+      "size_bytes": 134378,
+      "sha256": "ef82588df368b2e2afa092125d3258f2b26012c9c41bb90d50c35c5f0346b69b"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/running_app_install.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/selftest.log",
+      "size_bytes": 6059,
+      "sha256": "591f3d95062f3f88ef05a4353695a22090f06796f7014211dc6cba914163ee6e"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/upgrade_from_beta6.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/installed/upgrade_install.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/integrity.json",
+      "size_bytes": 997,
+      "sha256": "496b6d06f97cc95eb1794e7c9b425b8207ba2366dc0de735ea0758e468d9fde7"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/pytest_v1_0.log",
+      "size_bytes": 204,
+      "sha256": "ddb93f8324c38961094c629c133a3376390e89599fe7903c755f24d39416778b"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/runtime_selftest.json",
+      "size_bytes": 2429,
+      "sha256": "52c869ebf666ab0261c663b9ed2c812fd10d642288e46fcf3d1234ac3a8027ab"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/runtime_startup.json",
+      "size_bytes": 166,
+      "sha256": "1920cabf06ead5faf46f6a0bee94baabd6abbd5e35c6bc1043c9a33623ed986b"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/01_home.png",
+      "size_bytes": 101930,
+      "sha256": "ff22c32b2262a1d770b7152551b3ca6ea7ec96680f070ea7d20a7680df9dcd30"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/02_text.png",
+      "size_bytes": 57454,
+      "sha256": "dc6f120634b2b73325cc167b179026ad28679ecb1be13791ab4330d19950f6fe"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/03_example.png",
+      "size_bytes": 92312,
+      "sha256": "0c9eabfaae29624eb795a080d695b701f54c7102a1aff4fd4bfa5928bc4a8e2d"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/04_review.png",
+      "size_bytes": 140044,
+      "sha256": "e43269a1ca4499eec7471865f568c69ded9afdc5f1b9443ad5ffcae00945861a"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/05_formula.png",
+      "size_bytes": 54521,
+      "sha256": "a6b02115921b854943987581fc7d2d8ee5b3e99bd855b446c0a5eb00301e2af0"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/06_prototype.png",
+      "size_bytes": 76655,
+      "sha256": "5a5f1948c3c98801a0d7a27c2a2be6a5e8157a66c04679b524d0eee1404fff9a"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/07_space_group.png",
+      "size_bytes": 51767,
+      "sha256": "433329bb770592efd860b7d23965e2d82b87910868b13f815e403848a12e6264"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/08_coordination.png",
+      "size_bytes": 88737,
+      "sha256": "4361a83d8ff2c0377fe2af7930c426ba6548fa8f44262853f9757bcf97a75f44"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/09_connections.png",
+      "size_bytes": 83944,
+      "sha256": "7f81ac374e96c4677e3a04f78b895c727b19cb81dafb05323b3fa54d7a07052d"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/10_lengths.png",
+      "size_bytes": 89484,
+      "sha256": "0cacafaeae3a56acee278e1add8adc2bce01c22e3f528ec7eade1a1c2a4a47fc"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/11_result.png",
+      "size_bytes": 132590,
+      "sha256": "dcbb06ceb4b8adc004623cafe021a6cbdd20c3135dbc7dc219e13a5c064fd619"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/12_complete_cif.png",
+      "size_bytes": 102442,
+      "sha256": "c2c2c84848d950c475e65b916d3b326ca228300c6f74b97fbea0d5cafd8f554e"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/13_structure.png",
+      "size_bytes": 117349,
+      "sha256": "9d23830af43507c5b8c741b5dd6a4195adede526375ef6967673e1352e6e8f94"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/14_report.png",
+      "size_bytes": 117385,
+      "sha256": "0965c7afd17477fd1712b569daff3dda52c1794c0fce7fe2372195e147539152"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/contact.png",
+      "size_bytes": 240612,
+      "sha256": "f5920ece31c6144e17f892d8c65f3384b473c41fa3a51ae3652d96498aeebf4c"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/screenshots/screenshots.json",
+      "size_bytes": 67,
+      "sha256": "9516fb279423be3da7154e7b8a18ae2cfa8a41e7c34b111f4dfa81ac972df3d8"
+    },
+    {
+      "path": "05_版本与构建证据/测试日志/stage.log",
+      "size_bytes": 1924,
+      "sha256": "db1a0adbb4bc7182c814aa588bb9712c68bbac1d32c94de9ae7342585341ce09"
+    },
+    {
+      "path": "05_版本与构建证据/源码统计.json",
+      "size_bytes": 2088,
+      "sha256": "45f293f34c3d288e26636f7fca7e9ceb622e6c65567792385c7dee0491d2a242"
+    },
+    {
+      "path": "05_版本与构建证据/第三方与排除项.md",
+      "size_bytes": 1747,
+      "sha256": "e10cd8054bf751d0b3917330528b894c4e4f4693f79bdf90e8ea7dc08d20e82c"
+    },
+    {
+      "path": "06_申请操作指南.md",
+      "size_bytes": 3064,
+      "sha256": "2cef840a5096b33fc1c41d60ee624b414663fbb9da97ab3bd7a878ee2431b45b"
+    },
+    {
+      "path": "AI辅助开发说明.md",
+      "size_bytes": 1522,
+      "sha256": "a9d7da36cff69387c2a9976dd61c1d327b9498ca46cb9acce69366e39ff6429b"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 6506,
+      "sha256": "aa6096b484ef7507cfc796e5740ae5a97b9879b37d684244c9935585fdaa225e"
+    },
+    {
+      "path": "可编辑文档源文件/PDF排版记录.json",
+      "size_bytes": 36653,
+      "sha256": "438b6b0088aad66d1d7f3d183678817a93af013807582282291b829b2da1942b"
+    },
+    {
+      "path": "可编辑文档源文件/build_pdfs.py",
+      "size_bytes": 13595,
+      "sha256": "f5d608ceac224c6c0686f23a2a458116147573c8216e9aba597485d89dee5e1d"
+    },
+    {
+      "path": "可编辑文档源文件/manual_content.py",
+      "size_bytes": 63676,
+      "sha256": "6c0070f372af81b75b843d5c68c31f744ac375aff58f26eed95011e8b72961b6"
+    },
+    {
+      "path": "可编辑文档源文件/prepare_project.py",
+      "size_bytes": 19553,
+      "sha256": "b457580d0233f2804d9486eb1e32900e257da55507c155efa24400df2de5232a"
+    },
+    {
+      "path": "可编辑文档源文件/validate_materials.py",
+      "size_bytes": 8491,
+      "sha256": "df75b1408531b98ffa2986595dbaeed0c1e2010ec8fa18cfcaec58aa8d1a1179"
+    },
+    {
+      "path": "可编辑文档源文件/材料配置.json",
+      "size_bytes": 277,
+      "sha256": "ddbfab3d059d54fdfe8b61420ece3bf44bd8f1d03bf35d2c5b118babe3c7609b"
+    },
+    {
+      "path": "可编辑文档源文件/源码行记录.json",
+      "size_bytes": 1920655,
+      "sha256": "ff57f263276f60376464e9954f6ceffc9acfc98798f87ceeade81c8c9f334380"
+    },
+    {
+      "path": "可编辑文档源文件/源码页码原行号映射.json",
+      "size_bytes": 4497489,
+      "sha256": "4c0c7a65dd56dd8a5ddf4facc0423592b745573833371afd4fce73d29f37f377"
+    },
+    {
+      "path": "可编辑文档源文件/说明书页面.json",
+      "size_bytes": 116577,
+      "sha256": "68c11ce83bf5d9a34366830e28e80dacbd7c31cc08b72e057b9234b0b61e7aaa"
+    },
+    {
+      "path": "开发贡献记录.csv",
+      "size_bytes": 862,
+      "sha256": "45a4e1fc3c9cbcd671c88e489c92001a7e3beebd431e6e58b7b589aabe86f1c8"
+    },
+    {
+      "path": "材料校验报告.json",
+      "size_bytes": 3587,
+      "sha256": "1366f595a33301b8d27e20dbdd99ed528d17bb7bc93985770191bb3787c79997"
+    },
+    {
+      "path": "申请表待确认事项.md",
+      "size_bytes": 1186,
+      "sha256": "ad5df8414e55eb874552d988dfe1c78103141df37011cc9b245ec948688e134b"
+    }
+  ]
+}

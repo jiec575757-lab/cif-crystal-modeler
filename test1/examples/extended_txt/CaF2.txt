@@ -1,0 +1,3 @@
+Chemical formula is CaF2. It has a fluorite structure in space group Fm-3m.
+The cubic lattice parameter is a=5.4620 Angstrom.
+Coordination numbers are Ca=8, F=4.

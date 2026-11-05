@@ -1,0 +1,2 @@
+Chemical formula is C. It has a graphite structure in space group 194.
+The lattice parameters are a=2.46, c=6.708.

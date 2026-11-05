@@ -1,0 +1,18 @@
+BaFe2P2O7F2 idealized model notes
+==================================
+Model status: language-model-assisted, topology-constrained idealized structure.
+It is NOT an experimental refinement, database structure, or DFT-relaxed result.
+The model matches composition, Pmmn symmetry, Wyckoff multiplicities, and approximate nearest-neighbor counts only.
+The detailed edge-sharing requirement (each shared Fe-Fe edge contains exactly one O2 and one F) did NOT pass geometric validation.
+Some fitted bond distances also deviate from their generic target values; do not use for quantitative science.
+
+Space group recognized by spglib: Pmmn (No. 59)
+Cell: a=6.1566, b=5.5026, c=4.5995 Angstrom; alpha=beta=gamma=90 deg
+Conventional cell contains 28 atoms (Z=2): Ba=2, Fe=4, P=4, O=14, F=4
+Symmetry-orbit multiplicities: Ba=2, Fe=4, P=4, O1=2, O2=4, O3=8, F=4
+
+Text-derived coordination targets used (A): Fe-O2/O3/F 2.02/2.04/2.06; P-O1/O2/O3 1.58/1.55/1.55; Ba-O3/F 2.78/2.72.
+These are generic bond-length priors, not reported measurements for this compound.
+No experimental lattice constants, fractional coordinates, or CIF reference were supplied.
+Use this structure only as a visualization placeholder; it is not a validated realization of the full described topology.
+Geometry-fit optimizer status: `xtol` termination condition is satisfied.; cost=50.808641.

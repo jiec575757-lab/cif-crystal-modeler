@@ -1,0 +1,7 @@
+# Preserve generated evidence and binary assets without text conversion.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.joblib binary

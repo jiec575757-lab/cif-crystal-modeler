@@ -1,0 +1,3 @@
+Chemical formula is CsCl. It has a cscl structure in space group 221.
+The cubic lattice parameter is a=4.1230 Angstrom.
+role_elements: A=Cs, B=Cl;

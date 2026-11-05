@@ -1,0 +1,18 @@
+{
+  "formula": "Sr2MnSbO6",
+  "space_group": "Fm-3m",
+  "prototype": "double_perovskite",
+  "lattice": {"a": 8.0, "b": 8.0, "c": 8.0, "alpha": 90, "beta": 90, "gamma": 90},
+  "sites": [
+    {"label": "SrA", "element": "Sr", "role": "A", "wyckoff": "8c", "frac_coords": [0.25, 0.25, 0.25]},
+    {"label": "MnB", "element": "Mn", "role": "B1", "wyckoff": "4a", "frac_coords": [0, 0, 0]},
+    {"label": "SbB", "element": "Sb", "role": "B2", "wyckoff": "4b", "frac_coords": [0.5, 0.5, 0.5]},
+    {"label": "OX", "element": "O", "role": "X", "wyckoff": "24e", "frac_coords": [0.25, 0, 0]}
+  ],
+  "constraints": {
+    "coordination": {"Sr": 12, "Mn": 6, "Sb": 6},
+    "connectivity": "corner-sharing",
+    "ordering": "rock-salt ordered B-site",
+    "tilt": "none"
+  }
+}

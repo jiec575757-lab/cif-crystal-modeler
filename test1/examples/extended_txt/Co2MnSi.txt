@@ -1,0 +1,3 @@
+Chemical formula is Co2MnSi. It has a full heusler structure in space group 225.
+The cubic lattice parameter is a=5.6500 Angstrom.
+role_elements: A=Co, B=Mn, X=Si;

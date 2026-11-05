@@ -1,0 +1,1796 @@
+{
+  "source": "/home/zcy/Documents/ChatGPT/cif生成",
+  "release": "V1.0",
+  "copied_files": 417,
+  "modifications_in_upload_copy": [
+    {
+      "path": "test2/build_dataset.py",
+      "change": "Replace embedded MP credential with required MP_API_KEY environment variable."
+    },
+    {
+      "path": "test2/fetch_pool.py",
+      "change": "Replace embedded MP credential with required MP_API_KEY environment variable."
+    },
+    {
+      "path": "test2/mp10_2batch/build_dataset_10.py",
+      "change": "Replace embedded MP credential with required MP_API_KEY environment variable."
+    },
+    {
+      "path": "test2/mp10_2batch/fetch_pool.py",
+      "change": "Replace embedded MP credential with required MP_API_KEY environment variable."
+    },
+    {
+      "path": "test1/TEXT_READER_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/PYTHON_LIBRARY.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/PYTHON_LIBRARY_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/LLM_CONVERTER_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/EXPERIMENTAL_TEXT_GENERATORS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/SPACE_GROUP_FIX.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/README.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/TRAINING_TEXT.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/TEXT_EXTRACTION_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/BACKUP_POLICY_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/LLM_CONVERTER.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/READER_TIMEOUT_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/LEGACY_USAGE.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/MISSING_INFORMATION.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/INTERACTIVE_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/RUNTIME.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/HYBRID_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/VISUAL_OPTIONS_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/TEST_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/TEXT_EXTRACTION_ALGORITHM_PLAN.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/CRYSTAL_TOOLKIT_RESULTS.md",
+      "change": "Convert absolute workspace Markdown links to relative links."
+    },
+    {
+      "path": "test1/README.md",
+      "change": "Clarify that beta package notes are historical; link current V1.0 release evidence."
+    }
+  ],
+  "source_files": [
+    {
+      "path": "test1/missing_search.py",
+      "source_sha256": "501e1db87b1b34821ea5917c1cb853271e5d3d78644d2964aa93e0b80b012a95"
+    },
+    {
+      "path": "test1/relaxation_backend.py",
+      "source_sha256": "e654326a18e3be79c55deb942dd62801817e0e0d3a1a6d4316aa08f9f2d26a22"
+    },
+    {
+      "path": "test1/TEXT_EXTRACTION_ALGORITHM_PLAN.md",
+      "source_sha256": "0f6034999e3cd5d5b61b3bbe9f84dc2b88b086ea8884a0f94509f13f403e6d20"
+    },
+    {
+      "path": "test1/LEGACY_USAGE.md",
+      "source_sha256": "9812af6cf09c27ab32218ac85437cdd099af2a977eaa929dd19255c1e2d2e8de"
+    },
+    {
+      "path": "test1/benchmark.py",
+      "source_sha256": "cf695b0785b6b868024f967e7b8136d71222844cf149e75f3f3849d4d5a0275b"
+    },
+    {
+      "path": "test1/verify_interactive_gui.py",
+      "source_sha256": "a8b6c7f04236384f34ae8f86aa9a4d669643b648d2c70013e398ce88417c4de8"
+    },
+    {
+      "path": "test1/lapidary_refiner.py",
+      "source_sha256": "50c0bca21824e0053152513f784645386c4b65185b2b559b858d9edd4e0a67aa"
+    },
+    {
+      "path": "test1/setup.py",
+      "source_sha256": "531a8b09a31a78f8b0432b7e22dc3df2549e5e7be7aaee2db1a81190322a2d00"
+    },
+    {
+      "path": "test1/robocrys_adapter.py",
+      "source_sha256": "3f35874b13ee528f663249e2de0dca24a337be6761daef37a9430a30839785f0"
+    },
+    {
+      "path": "test1/SEMANTIC_REVISION_RESULTS.md",
+      "source_sha256": "c08d6a98e5a3a93d951d2778b113a87d41002ad3bbcf696e25c350825d9c01e7"
+    },
+    {
+      "path": "test1/symmetry_search.py",
+      "source_sha256": "10c734eaa6d9a07239ea272930e662cbf3220937d65faff3633bd61ab6419aa2"
+    },
+    {
+      "path": "test1/llm_converter.py",
+      "source_sha256": "2a74712cd9e9637400971172c65702143aecdb18f0e25d999d293fc9a485ea0c"
+    },
+    {
+      "path": "test1/crystal_viewer.py",
+      "source_sha256": "178d17fc935445a534c9a7200db2f74172ffc521160a33a6c2d228d7a4073422"
+    },
+    {
+      "path": "test1/summarize_mp_reconstruction.py",
+      "source_sha256": "0d169acdd5bcd17a0e869daf4432c64f2acb2adf53a053d144e7d74929ae3e36"
+    },
+    {
+      "path": "test1/mp_download.py",
+      "source_sha256": "b5b045325b92680cafc809c1c13253cd3d84e52e173dd775b0fb013e2096cd31"
+    },
+    {
+      "path": "test1/EXPERIMENTAL_TEXT_GENERATORS.md",
+      "source_sha256": "d585062558f64c7ad0bce944c667125bf44ddd1386b4bb07e8685d3234dfc95b"
+    },
+    {
+      "path": "test1/requirements.txt",
+      "source_sha256": "7a2cf80f66459108f086efc3c428fb021fe860382ceca00055993ac6a1f2d627"
+    },
+    {
+      "path": "test1/windows_package_layout.py",
+      "source_sha256": "fab53952e39c923120224f4a249ef4d2852b193db1eab7883d5254935b12c7c9"
+    },
+    {
+      "path": "test1/text_normalization.py",
+      "source_sha256": "884d4b313c4c4659fc7ea5f0ca59d261e2998490aaca814277ebf01989ccabb7"
+    },
+    {
+      "path": "test1/CRYSTAL_TOOLKIT_RESULTS.md",
+      "source_sha256": "609fecc7ff49980e828df541da7dfef238268f6345a45a8f3ad592c511fde89c"
+    },
+    {
+      "path": "test1/fact_text.py",
+      "source_sha256": "79586a67a35cab5a3ecc2faebbdbdbf60cc99f6a973dd9544987033d7930629d"
+    },
+    {
+      "path": "test1/MANIFEST.in",
+      "source_sha256": "3f16c97b7f69af6fc1316d65d19d5dc59038f843754a90e559728273d42b02b8"
+    },
+    {
+      "path": "test1/verify_candidate_policy.py",
+      "source_sha256": "1e28e30217579453d0d91e9fb2db5958d85346ff2c089d170aa89ea35536e6b9"
+    },
+    {
+      "path": "test1/SPACE_GROUP_FIX.md",
+      "source_sha256": "204412dcc9cb59893efbc49486a17b4956cbdd7a17f60d17f696f8ffbd8c74c2"
+    },
+    {
+      "path": "test1/constraint_retrieval.py",
+      "source_sha256": "d9457006f51ab7101783aaab5481b06b2890b056b3fd7a0827fd60011d25e003"
+    },
+    {
+      "path": "test1/verify_python_library_install.py",
+      "source_sha256": "10d2f0b3c734b3cac52b7e54ab9ea6ee5ba43766a171ad49086154e754ab1e77"
+    },
+    {
+      "path": "test1/TRAINING_TEXT.md",
+      "source_sha256": "dbf18e30b566723901b71fdf0c4fbd785c65fe0dc379329bb78f587d5d95ef4e"
+    },
+    {
+      "path": "test1/prototype_library.py",
+      "source_sha256": "d57c64dbe3c7f5dd71c6d56e3cf7e6da49fc727c81406240bd623fe66dc57a95"
+    },
+    {
+      "path": "test1/verify_library_display.py",
+      "source_sha256": "dda1cc5271175c66037c43d8b6b649d48c2c4e558d8eb79e57504aed4b14ceb2"
+    },
+    {
+      "path": "test1/_python_library_build.py",
+      "source_sha256": "630c7c698bf89e7786de8645eccbc2babee2fe9fe7bead690610e6cc073ce4b8"
+    },
+    {
+      "path": "test1/describe.py",
+      "source_sha256": "6cf0c2cf215130afb75868923acf161522e9eeeb3ea6909df0af37f8eb49a283"
+    },
+    {
+      "path": "test1/structure_display.py",
+      "source_sha256": "2ec7065d9cd275e846d210022b260ae8eb00ec3893e1cc861700669b1da43d28"
+    },
+    {
+      "path": "test1/gui_runtime.py",
+      "source_sha256": "83295eeff03c29560eb2d3030f8cc53750ba01be10c5497bf8a26c77d7df74c8"
+    },
+    {
+      "path": "test1/audit_library.py",
+      "source_sha256": "d5f536e0189142cfff18bb873d6d3e7e42a09dcff842888061a4aaad73ba42dc"
+    },
+    {
+      "path": "test1/structure_features.py",
+      "source_sha256": "8d52965fef488348babdcf67c0bc20d43254cf301ef2bf35485341dac32ffa94"
+    },
+    {
+      "path": "test1/build_beta.py",
+      "source_sha256": "6f32678e08fd01ec487e93d27598a991cbe44ee1fa7d5fce1526de717c69bf01"
+    },
+    {
+      "path": "test1/extended_reference.py",
+      "source_sha256": "0bdaf4de65b227b33b1f8ee7edf8675519b4eeefbbbea71b3b1e17390ed6e315"
+    },
+    {
+      "path": "test1/audit_cif_facts.py",
+      "source_sha256": "4524077b96138f002ee72b4044e9c397e3b3a4537b9e21e67ea7fb29235b7043"
+    },
+    {
+      "path": "test1/INTERACTIVE_RESULTS.md",
+      "source_sha256": "3012610da973d3bddafaddd47e628c3b24990cfceb543553236ece064daf64c4"
+    },
+    {
+      "path": "test1/verify_copy_gui.py",
+      "source_sha256": "1b3ae5123335101bcdcbb956abfcd465304306e45b48895c8147e43c7a58dafd"
+    },
+    {
+      "path": "test1/gui_theme.py",
+      "source_sha256": "1e87d3d6dd93c0c4aa612d0e07c32986b5a8f2faf208769e3d13a36cd8eeed2f"
+    },
+    {
+      "path": "test1/independent_reference.py",
+      "source_sha256": "4a6cec2dfff3717d0b4373d48aefb653da749d728beeca2dc0542e9b8669a7cc"
+    },
+    {
+      "path": "test1/candidate_policy.py",
+      "source_sha256": "c39e55449f2eac1c05622f44ae482ea3b306f751c0e18dca9acdb216e6e376c9"
+    },
+    {
+      "path": "test1/bounded_mp_benchmark.py",
+      "source_sha256": "070b7105ec257ac6eb4e1e2b3bd4f5e092cf410d50b3c9d6e26588b3ede5e840"
+    },
+    {
+      "path": "test1/modeling_engine.py",
+      "source_sha256": "181fb491e2f6c4190deeea7274aa48aead7b47e0a4c00253d471f6cab3263f91"
+    },
+    {
+      "path": "test1/MISSING_INFORMATION.md",
+      "source_sha256": "6af2c1e82f54016f8904f7467015eb6297b56daeb10ef849ec1290803c53d97a"
+    },
+    {
+      "path": "test1/TEST_RESULTS.md",
+      "source_sha256": "458a65d64ae335a3862592e071b8baf9e0c28e303d4dc9f4849bf790133ae9be"
+    },
+    {
+      "path": "test1/verify_reader_gui.py",
+      "source_sha256": "bb616d5717cb687735bc5a325ebbc22354764300572fdb051d556fe6409830a3"
+    },
+    {
+      "path": "test1/chemeleon_backend.py",
+      "source_sha256": "7ea9555160715408ad49968f344f9283615fcb3db07af0e91e9a85336429ac87"
+    },
+    {
+      "path": "test1/requirements-viewer.txt",
+      "source_sha256": "f23be62f13c40c8f0401c1d2f577b48809e1fcfb7a1908a69c9bed6d8cc73d49"
+    },
+    {
+      "path": "test1/validate_llm_converter.py",
+      "source_sha256": "dc1b3b6bf1508beabc767d1aef48da480b3caf73b80faef06a8c1ab1cd2bdbeb"
+    },
+    {
+      "path": "test1/lapidary_loop.py",
+      "source_sha256": "2756a58306f0f3fb8f8e3cb427858c1d2865a9ea06686af4b6bb11b09d769f35"
+    },
+    {
+      "path": "test1/run_cif_file.py",
+      "source_sha256": "04f539c3ed282d7dc5a996cff6e9cfd6039ba338532fbc31ccfa537cd6a5965b"
+    },
+    {
+      "path": "test1/hybrid_pipeline.py",
+      "source_sha256": "81e1b69d3c9af65817fc35796b71d04dea7548fd9028571c7d4d4c065697f295"
+    },
+    {
+      "path": "test1/pytest.ini",
+      "source_sha256": "4dee87fad135aee9542458a5cbe04a3771d1610332ffa49abdf586b3a99eac8d"
+    },
+    {
+      "path": "test1/semantic_qualifiers.py",
+      "source_sha256": "1bb2b8fac6231298690bb578cc8aadac9de07e93123ba3048fc5088599b038e7"
+    },
+    {
+      "path": "test1/hybrid_text.py",
+      "source_sha256": "cc4268d3db6720b51a9005e489970dbbc4a594addbaf33e0711298b181558d9c"
+    },
+    {
+      "path": "test1/validated_mp_descriptions.py",
+      "source_sha256": "cc1cfcfa42fb4ccff3d7e89432a40884ea5271d09cd6b4d6c83d4bddc7652c7f"
+    },
+    {
+      "path": "test1/validate_missing.py",
+      "source_sha256": "8de857f0a6490321034b29f416d42a41cd9c497466793b2980adfdfc8db29dd9"
+    },
+    {
+      "path": "test1/verify_visual_options.py",
+      "source_sha256": "3fe601152ee1cf6b11045440c7c945f1c2e8a97818e3a167539e3e56da1cfae7"
+    },
+    {
+      "path": "test1/symmetry_planning.py",
+      "source_sha256": "a4f784d089a050ef1b9dc48c880dcfca9d2d3e1de3ba882ee2ec4576c78c19e8"
+    },
+    {
+      "path": "test1/FACTS_WORKFLOW.md",
+      "source_sha256": "64eecba5d83ec4d41872a635b4701eddb4d206b223a865a79dd3a6cae590d0b8"
+    },
+    {
+      "path": "test1/TEXT_EXTRACTION_RESULTS.md",
+      "source_sha256": "ac28e4853566306d83e278a09a82da72e25b5071d9a33eff81098f6eaec928b2"
+    },
+    {
+      "path": "test1/LLM_CONVERTER.md",
+      "source_sha256": "2e0425a8a6a9eb7ae4168a81846201fe15b060fc70be9a7531993afd1a73014f"
+    },
+    {
+      "path": "test1/build_windows.py",
+      "source_sha256": "7fa7474d5be2798093325d515a0d7b4253ecb18294394e5b43ec63a58e65f226"
+    },
+    {
+      "path": "test1/crystallographic_consistency.py",
+      "source_sha256": "1d101c203b0aef9f839b1bc97210ca6fc75bdb0757fd87369d7703a2c30b09c9"
+    },
+    {
+      "path": "test1/PYTHON_LIBRARY_RESULTS.md",
+      "source_sha256": "d3cdc403a3a3e0fba938b45974b6fb64fc7c175cea7b59b5bb62f5e325e05b2c"
+    },
+    {
+      "path": "test1/RUNTIME.md",
+      "source_sha256": "f7e93af7f36aaf4ae33da25cf862a1e0c118d172f70b4c7ffbe4e99641b9d1b4"
+    },
+    {
+      "path": "test1/describe_corpus.py",
+      "source_sha256": "7854e4ac98ae780572a12b8a4c10b6e8bfeb31e18e26314a7275911ee9b99877"
+    },
+    {
+      "path": "test1/train_text_reader.py",
+      "source_sha256": "769bdc3fede872d47a47b8103551cddf9a51666023292f2e61b06e068e018821"
+    },
+    {
+      "path": "test1/cif_builder.py",
+      "source_sha256": "fb98fbd3066ba6c0d22cf8a6a18fceca14a1103ee77ada1db95091449d6e2ff7"
+    },
+    {
+      "path": "test1/coordinate_reconstruction.py",
+      "source_sha256": "0468baa7540300e9ddea592d4f38eae1ced5f1f5b770c2bbd54b93996d453b2c"
+    },
+    {
+      "path": "test1/run_cif.py",
+      "source_sha256": "be8a6e75d4192b32edf80211dfe908b4d1b1ee2a45b5daf53fa7ce28bf55abe3"
+    },
+    {
+      "path": "test1/READER_TIMEOUT_RESULTS.md",
+      "source_sha256": "5ae1a24296d5d4838bd5ddd865f50839954204a97ffccf0eb0303daecbe86a5e"
+    },
+    {
+      "path": "test1/modeling_catalog.py",
+      "source_sha256": "e1a7f4494901a990f126fd6fbe0fcc895443e8dbfa191cb76b385c1c42ad21f1"
+    },
+    {
+      "path": "test1/prototype_candidates.py",
+      "source_sha256": "b4fb4ddaf7aee46a2f52bf0d5d57722ae4cc716237b37bf0551542e2e53a6771"
+    },
+    {
+      "path": "test1/generation_runtime.py",
+      "source_sha256": "3d5c35930793bbe15751455456e771277cf9c75bacacec4be257509dfb39479c"
+    },
+    {
+      "path": "test1/mp_symmetry_benchmark.py",
+      "source_sha256": "87af6f15adeddb7473983ed6493907a93de8b95ff259fbbab12baf12087b4b5a"
+    },
+    {
+      "path": "test1/BACKUP_POLICY_RESULTS.md",
+      "source_sha256": "7b5e9944476c60593e062f5753ebbbbef4eef004b14f39a5ef7ecac5a76db94a"
+    },
+    {
+      "path": "test1/gui_copy.py",
+      "source_sha256": "096288b9c3a5f18cf20a376a42ca6adace3bfbfe3fc2ac993c06c110223d91c1"
+    },
+    {
+      "path": "test1/pyproject.toml",
+      "source_sha256": "66e7facc2523fb6db700f317c7d4814a4a4b2c97e18ecd2f4a8ca881ad098a4b"
+    },
+    {
+      "path": "test1/rerender_validated_descriptions.py",
+      "source_sha256": "a53062365d6cc28e193410f6ae8031f5a69a70e40cdf3f6da1b8648ac6b23788"
+    },
+    {
+      "path": "test1/mattergen_runtime.py",
+      "source_sha256": "3321fb132bc3ca7ae01518e0917a6c55f01ba70e654ac1a16f4c1f69497225c9"
+    },
+    {
+      "path": "test1/verify_reader_changes.py",
+      "source_sha256": "4ba5c7e07ccc2018a1fde6baf0569d2e28700f3cfa2e7c9702b673526d7350c9"
+    },
+    {
+      "path": "test1/fact_constraints.py",
+      "source_sha256": "98ec78071dd948dc6af78617fae6409a6079fb2053cdd374ee1e27c223da70fc"
+    },
+    {
+      "path": "test1/mattergen_backend.py",
+      "source_sha256": "6208b65b2eb46f650c9deb5feae9960ca64abfcb4d3043ccf60b1ea365d7d298"
+    },
+    {
+      "path": "test1/HYBRID_RESULTS.md",
+      "source_sha256": "b2c16dfe06f4f2b2e8957afb7c20505166ca0dc26516b367ac8c0d5fceb3a373"
+    },
+    {
+      "path": "test1/text_coverage.py",
+      "source_sha256": "bf722031cf9da9497dd958d8831e9166e9781132cab0063f4264f0103b4eea7b"
+    },
+    {
+      "path": "test1/experimental_ranking.py",
+      "source_sha256": "3b46efa85b88206162c1f2a81f0d43366119ed928e8c34a8d9ec18b7ebd97908"
+    },
+    {
+      "path": "test1/cif_gui.py",
+      "source_sha256": "456b2769d06eb835fd6ac05b1153beb7823613c56acc18cdd9638d450ddad335"
+    },
+    {
+      "path": "test1/benchmark_mp_text_generation.py",
+      "source_sha256": "c57478650a68656719911278daa3adb83eee415f9448cfc9c0004e9d978f3e8e"
+    },
+    {
+      "path": "test1/compare_structures.py",
+      "source_sha256": "b3067e5cee6b5d70195291b8adb9eb742e1778c1ad49a41d532319fdd384c159"
+    },
+    {
+      "path": "test1/input_reading.py",
+      "source_sha256": "70d0254340f70f680f612d0d074de3bad9e0ff03136a3c61c1edcfdb7cf6aac2"
+    },
+    {
+      "path": "test1/mattersim_runtime.py",
+      "source_sha256": "fe5cb9e56c0b3fd8fbc67e329d45eb546d0f1614dc9ef512113616aa8aa9432a"
+    },
+    {
+      "path": "test1/mp_coordination_benchmark.py",
+      "source_sha256": "79725eaec6cf6c49674e48bd3a3efc5246e8482c397cef158e583d356d9c6da8"
+    },
+    {
+      "path": "test1/run_validation.py",
+      "source_sha256": "97af81788a65c0aef6ce2c7e0775073c07330e775dd03bd51b7dc689ea1e2de5"
+    },
+    {
+      "path": "test1/windows_runtime_profile.py",
+      "source_sha256": "cdefa1dee887c461395f3014ec863c1137cc7b547035233ed4a4b325063a05f4"
+    },
+    {
+      "path": "test1/modeling_input.py",
+      "source_sha256": "40f78031db83bb161643e6bbba6610f02d0e4e74ed45af1b1c01cea17e30faea"
+    },
+    {
+      "path": "test1/verify_interactive_modeling.py",
+      "source_sha256": "321e7a7895fc8d7698c5766f56761a3e69ab33bef811ed006443a92140cd5252"
+    },
+    {
+      "path": "test1/verify_candidate_policy_gui.py",
+      "source_sha256": "857fec10826b7828595e74715e3d303ddf845aa0b7187b9b93ac34d45fd8dfdd"
+    },
+    {
+      "path": "test1/verify_visual_options_install.py",
+      "source_sha256": "5103f4857316cc83f45f32993cef16385cb12060698b967c1481b8615e6abf58"
+    },
+    {
+      "path": "test1/symmetry_export.py",
+      "source_sha256": "4276c79434c6f58db86d7f0e46d576528feca9c6929bc6f8b1c0c412c7e74ef4"
+    },
+    {
+      "path": "test1/structure_database.py",
+      "source_sha256": "9cfb56b8942ecd6248d77faa96f57daae7e5c6dc049d1fb8f20afea3429a9f10"
+    },
+    {
+      "path": "test1/compare_experimental_benchmarks.py",
+      "source_sha256": "761fc9ae6e88d71febac7ce56b5bbf8ec97b2422b0e0547baeaf0db4d060d8d4"
+    },
+    {
+      "path": "test1/build_corpus.py",
+      "source_sha256": "492d451027be8201f753a80dbc6936595d79b1a2040b158aaf84bc571495fc8f"
+    },
+    {
+      "path": "test1/verify_gui_redesign.py",
+      "source_sha256": "b6c0159f2e0f23010348b27f6b96bb2454d864af7780e4a72dbe8db1ce344d88"
+    },
+    {
+      "path": "test1/README.md",
+      "source_sha256": "a1bc6aa796e15f4ac2c35d84fce89c2423bafd5e90ca54c349245bce04567976"
+    },
+    {
+      "path": "test1/TEXT_READER_RESULTS.md",
+      "source_sha256": "0b16ad432c94112bf4492ac020a015189faa48f73931127c47b2eadc967b301e"
+    },
+    {
+      "path": "test1/lapidary_full.py",
+      "source_sha256": "9283d318fbe12702ef40ad2930147e6759965de81bc7310277dbe31965b7f2e9"
+    },
+    {
+      "path": "test1/LLM_CONVERTER_RESULTS.md",
+      "source_sha256": "646bbe5eb1b164a189269e5aea4cc7c1856a8f9ca9a861d6684b987865e4ae2b"
+    },
+    {
+      "path": "test1/constraints.py",
+      "source_sha256": "3ca8a58d2a47cdb662526cec2a50d61d105295f20c919b877c539d461057189e"
+    },
+    {
+      "path": "test1/validate_hybrid.py",
+      "source_sha256": "63baceafdff42da2096779d45b3a67e01b9e1b74bf7dd3c6a051dbcb97333fbc"
+    },
+    {
+      "path": "test1/mp_coordination_dataset.py",
+      "source_sha256": "16ea01f805ca597836d5b0fdcefb999c818c93066f7a4435ccca88af480ebef7"
+    },
+    {
+      "path": "test1/platform_runtime.py",
+      "source_sha256": "a1567e5c991262d013677158dcc14226f35b6c67c461fec1fc9de355cbb9e4fd"
+    },
+    {
+      "path": "test1/PYTHON_LIBRARY.md",
+      "source_sha256": "6b4671f9599da9d515e6225feac23fae6fd5c57bf31427a9895c145be2b0ad6a"
+    },
+    {
+      "path": "test1/pipeline_config.py",
+      "source_sha256": "9580ef34787f11750651e8676a03bf93281a8d47c44dfe2f01da101c8e2752af"
+    },
+    {
+      "path": "test1/crystal_facts.py",
+      "source_sha256": "f8c6347e4e94f427daf0496410cda7228400356639ec281ead38e74dcd6490ce"
+    },
+    {
+      "path": "test1/VISUAL_OPTIONS_RESULTS.md",
+      "source_sha256": "3620b18071cd4bb5d79d0ecdd6ef8b55db958a337720a797d820546625e9cdb4"
+    },
+    {
+      "path": "test1/cif_modeler/cli.py",
+      "source_sha256": "04cac74dcddbbd75fb88a49e541cc054b02c8d04326f081363bc0dfbc3072a62"
+    },
+    {
+      "path": "test1/cif_modeler/_backend.py",
+      "source_sha256": "3de576a0f4fd90db4807fab85151b4448c1b3a4a686fefa33c29b893ba93a703"
+    },
+    {
+      "path": "test1/cif_modeler/api.py",
+      "source_sha256": "470759eb680a762402dfcc40ae28443763a7eabe627292a58946fcc0ddea95d6"
+    },
+    {
+      "path": "test1/cif_modeler/__init__.py",
+      "source_sha256": "64ef69e9dcfdf7bf61aac3860f338638d477c959606e020820c49a2791a05d21"
+    },
+    {
+      "path": "test1/cif_modeler/__main__.py",
+      "source_sha256": "9e9135df85cfd92897d315705e939e5ed0f694cd4aa256c07e26cfeeaa4959de"
+    },
+    {
+      "path": "test1/tests/test_cif_builder.py",
+      "source_sha256": "60f4dde9ea1e1f7919d586e26a01ad9907d7176ac8997590bb6ade79c6fe89a1"
+    },
+    {
+      "path": "test1/tests/test_crystal_facts.py",
+      "source_sha256": "f4a1500719c0009dd015e759f2223fc05cdb4ab7362c672aa574da21d34e19f5"
+    },
+    {
+      "path": "test1/tests/test_windows_package_layout.py",
+      "source_sha256": "a93f4c2f7e8a9e262c73e8b94083125355ee985004b1206abe2c09ead0dfdff1"
+    },
+    {
+      "path": "test1/tests/test_reference_cif_reconstruction.py",
+      "source_sha256": "74c1f33b6a8177ff58423909e5694653992027eb317443b173005333726fc6ec"
+    },
+    {
+      "path": "test1/tests/test_tlgebr3_r3m.py",
+      "source_sha256": "c1bd81be96cfe75c33099c16e2c7bb0fb51eb9798ef8fcb954444dc349070daa"
+    },
+    {
+      "path": "test1/tests/test_python_library.py",
+      "source_sha256": "1ed4a8bcf6fae7ec001cffee852d7690b113f979717da9acbe64fc3f13f02abf"
+    },
+    {
+      "path": "test1/tests/test_validated_descriptions.py",
+      "source_sha256": "23e67968eac18723b18b4c1f1ae7f74167888ae9e7e0ad17152852c3c8d2e985"
+    },
+    {
+      "path": "test1/tests/test_chemeleon_backend.py",
+      "source_sha256": "cb7e82da7247212f717da450e5f47b34dd95d8f7722846ad27501f81cc38d316"
+    },
+    {
+      "path": "test1/tests/test_symmetry_export.py",
+      "source_sha256": "600451d68b27a4a01122090a6f2d8881ec1347ef4466ca49e258fa2a128d90fe"
+    },
+    {
+      "path": "test1/tests/test_hybrid_extraction.py",
+      "source_sha256": "8181319df991f11e2f1f46151c0e4bfa04e2b127ce9df2a10bb6415b545c5593"
+    },
+    {
+      "path": "test1/tests/test_coordination_admission.py",
+      "source_sha256": "6055fe562c5288192347ef866058b2ce986e64930aedfc559431e679d444c682"
+    },
+    {
+      "path": "test1/tests/test_missing_search.py",
+      "source_sha256": "72038d49a55871a522afe3d097e5a7f8ec4374afcfd948cd7d063533f5d3a7ce"
+    },
+    {
+      "path": "test1/tests/test_platform_runtime.py",
+      "source_sha256": "e27b9b1bf33e5b698bb52b1af50e9c408914d0e5fa3b4d6625519fda7c816b61"
+    },
+    {
+      "path": "test1/tests/test_extended_library.py",
+      "source_sha256": "1ec73b704e0cdbbce7b8a4f1f9c7201e6787b4895577da2b059429d49eeffdf3"
+    },
+    {
+      "path": "test1/tests/test_lapidary_refiner.py",
+      "source_sha256": "180f6f0b7cc6d4365784602e8ccaa9c545585fa399422966c941c5a6dea932e8"
+    },
+    {
+      "path": "test1/tests/test_candidate_policy.py",
+      "source_sha256": "ae9bc07452fe10b3d7f07fa2fca0f094207dd7f9a06050885926d455808c6480"
+    },
+    {
+      "path": "test1/tests/test_file_workflow.py",
+      "source_sha256": "de4aac7d7f8303fb3e6e160db335b7d9d8e3231e8635df5b3b0e6221acbe63f7"
+    },
+    {
+      "path": "test1/tests/test_robocrys_adapter.py",
+      "source_sha256": "177935642879ba112b4cfa7d651187709ce6e98f73f4f2ccbd44d657a1dce4ee"
+    },
+    {
+      "path": "test1/tests/test_compare_structures.py",
+      "source_sha256": "bde690dc45b0bdec7169371a0e2fc86f43fb9308fa3d8fdfe03f5f170410361e"
+    },
+    {
+      "path": "test1/tests/test_hybrid_pipeline.py",
+      "source_sha256": "d2499cf3ebf1aac9e043b2202a05ca025e1ba8c7a3a9f9ffbd825a267816f34f"
+    },
+    {
+      "path": "test1/tests/test_benchmark.py",
+      "source_sha256": "a245ba2f65d9d4e6033c2dff59b72d7e7d7fcc3bc7e4d4d10b1a1058b642beb8"
+    },
+    {
+      "path": "test1/tests/test_generation_runtime.py",
+      "source_sha256": "533440b6100ffe19d974ad3556a0dfe57a2e6cec39c57f9b7c61bc69c54057b9"
+    },
+    {
+      "path": "test1/tests/test_compare_experimental_benchmarks.py",
+      "source_sha256": "409fbfe950809a307ec8a2ef06d17910250a91ee0617b5950563cb3cb17d0d04"
+    },
+    {
+      "path": "test1/tests/test_crystal_viewer.py",
+      "source_sha256": "25fd4ed4c6e3161daeffcf821a6a47cde9b7499441934da71d0ef8bf12b0f0e9"
+    },
+    {
+      "path": "test1/tests/test_symmetry_admission.py",
+      "source_sha256": "fa20c01875b6e4396a4db85eb22ea657f20af466c9941ec4696060fa60383770"
+    },
+    {
+      "path": "test1/tests/test_sharing_subject_regressions.py",
+      "source_sha256": "926605ffd30bac869393cf24d2d4dab7bae973e5ed41cf727422ec5ad3d00f36"
+    },
+    {
+      "path": "test1/tests/test_semantic_qualifiers.py",
+      "source_sha256": "6a9cb58c99b898e4364bae127b41dc1134fe063ed6c5acd6fec9b621cf332e56"
+    },
+    {
+      "path": "test1/tests/test_reader_diagnostics.py",
+      "source_sha256": "ee18d2f179b9eca133ede385f1530ac1ca5502ae71185fc9e8bfeda24065ae7e"
+    },
+    {
+      "path": "test1/tests/test_llm_converter.py",
+      "source_sha256": "756859436c5ca544e9e142f24503288cb8f86e676cc1622c1f4696abfd85ec61"
+    },
+    {
+      "path": "test1/tests/test_interactive_modeling.py",
+      "source_sha256": "bba22356f775f16780a6431490db1cc4bd8750db7c6cc36131e56035e4abf680"
+    },
+    {
+      "path": "test1/tests/test_mp_coordination_dataset.py",
+      "source_sha256": "ae3006cf558292eb54b839726ffd71c235b45cff243ab4da71db5500c5a3b1f5"
+    },
+    {
+      "path": "test1/tests/test_lapidary_full.py",
+      "source_sha256": "528587926dc72f72a2ce7de57434f6ff3e908ffaf3be9f982c019683145d6a2c"
+    },
+    {
+      "path": "test1/tests/test_experimental_ranking.py",
+      "source_sha256": "ec5cf0543547e65e666797127c7d3ccb534c410cd37463a8e7abc0a162bf887c"
+    },
+    {
+      "path": "test1/tests/test_symmetry_search.py",
+      "source_sha256": "631531009c909ac377158cd437c7c82dfdc60e4d7a02408b0b678b3d0a2865d7"
+    },
+    {
+      "path": "test1/tests/test_site_consistency.py",
+      "source_sha256": "3517aca71e9ab3f54338a1ee20358492f750d830417c51bba786b68b0a82f78d"
+    },
+    {
+      "path": "test1/tests/test_strict_mp_benchmark.py",
+      "source_sha256": "ddb0c6c79a6fde99fd17da2a6c4b4b2a6a44884a6b311eab411219616333e159"
+    },
+    {
+      "path": "test1/tests/test_scientific_validation.py",
+      "source_sha256": "08ef4b00fe1427e020292bd75d73acff9d383b6255ed4958821220b90fb967a5"
+    },
+    {
+      "path": "test1/tests/test_structure_display.py",
+      "source_sha256": "082f133292e7891bcfd06f28440beae08979a0e6fba1ba526a737c59a59bf486"
+    },
+    {
+      "path": "test1/tests/test_mp_spacegroup_regressions.py",
+      "source_sha256": "6395952054bae20471da3c3804c78c21db3ea62ddfbfd21828beef0492915a2e"
+    },
+    {
+      "path": "test1/tests/test_constraint_retrieval.py",
+      "source_sha256": "81017745f55d7258c7dcc55c885288b1a077aa256249730ab67b29c02f5d1540"
+    },
+    {
+      "path": "test1/fixtures/ceo2.json",
+      "source_sha256": "1eaa37bc423e80ee9363800f6477f7ea3b32025f780b16c0bc325746c3d66ab2"
+    },
+    {
+      "path": "test1/fixtures/srtio3.json",
+      "source_sha256": "931f04105d6c93fa2bf30b7dd89411cbe1486337f065c843d8c8e2ae838058dc"
+    },
+    {
+      "path": "test1/fixtures/sr2mnsbo6.json",
+      "source_sha256": "92a416c96d35f179d024466983c3660357d2fc1e88c010d5b04ab238b505f60e"
+    },
+    {
+      "path": "test1/fixtures/caf2.json",
+      "source_sha256": "408bc22b749bf8631ea4af4a44851b11e1d5a83a829aa30435a957ed09c29a99"
+    },
+    {
+      "path": "test1/fixtures/nacl.json",
+      "source_sha256": "d94e0b3d50d7ceca879309b858c636a9e285364e49451c19ff269365f337c067"
+    },
+    {
+      "path": "test1/examples/Sr2MnSbO6.json",
+      "source_sha256": "da16bbe20a6173799ab846e8fdadc61b5938cc206554ca9b2260353bed98fd52"
+    },
+    {
+      "path": "test1/examples/Li2MnBr4_corrected.txt",
+      "source_sha256": "6b116b8cde9425b8bdf998d6fdbe08ebbd8c3d86ebc89300447568c5f4d3eca2"
+    },
+    {
+      "path": "test1/examples/python_library_demo.py",
+      "source_sha256": "618ce9b2d4a3f3c686eeff6c80d63316575621d7f26305f326c98300c1919809"
+    },
+    {
+      "path": "test1/examples/Sr2MnSbO6_original.txt",
+      "source_sha256": "8874c0d92b1451e25b8a119e631b7e34aa7b65b03125b49beb703ead3e46778d"
+    },
+    {
+      "path": "test1/examples/NaCl.json",
+      "source_sha256": "3c10d2813e461726b854e44730ab69879e4a9af3fcad712ec7f5742670dbc277"
+    },
+    {
+      "path": "test1/examples/Li2MnBr4_corrected_prose.txt",
+      "source_sha256": "75993776796ff090fc02937634f6600fb58c193c20c451a72f1af97400192a7c"
+    },
+    {
+      "path": "test1/examples/SrTiO3.json",
+      "source_sha256": "1379616fae1c1bd1dab7d185f49772579269fbd765b343d145730aae6b82a25f"
+    },
+    {
+      "path": "test1/examples/Sr2MnSbO6.txt",
+      "source_sha256": "420767abee471455606b46158033dfcb0d047d30e08c74977abd366459e111fe"
+    },
+    {
+      "path": "test1/examples/CeO2.json",
+      "source_sha256": "3450165da7ca67cbb33e18b05882fad9fd667072587bbcb1cce99961f0704a93"
+    },
+    {
+      "path": "test1/examples/PbS_Pnma_supported.txt",
+      "source_sha256": "4e538816af541ed78ee1922762bc4386bc90091db07cc7ca09a417c3021dca49"
+    },
+    {
+      "path": "test1/examples/generated_txt/CeO2.txt",
+      "source_sha256": "2bcfc0a70c7283df1d9a40a7614f11df5b8b1146fe95e85deccd31d7ccaa07d2"
+    },
+    {
+      "path": "test1/examples/generated_txt/SrTiO3.txt",
+      "source_sha256": "d7cfc5dcabb90b1ef24f74d8ac3da9d772992bebce49daab341e489edf48de2d"
+    },
+    {
+      "path": "test1/examples/generated_txt/MgO.txt",
+      "source_sha256": "35d7008db5392e4f58e244d06c47772c8a192b8a41cb89860586b6e41d7c67d8"
+    },
+    {
+      "path": "test1/examples/generated_txt/Sr2MnSbO6.txt",
+      "source_sha256": "7c7a6c48229de2c3f3d89981d44dc7a5271d30253dc9c28ad81fac07f59ad141"
+    },
+    {
+      "path": "test1/examples/generated_txt/NaCl.txt",
+      "source_sha256": "8c19a39aa3b6836b9cd6647ce13e2b1f51de9403ab72e2d18a7a49b414299c3a"
+    },
+    {
+      "path": "test1/examples/generated_txt/Sr2MnSbO6_x024.txt",
+      "source_sha256": "4688fe202dd45edfa80334c0c7af0ec260843823b7ddd0aa60dc8544ded4ba5c"
+    },
+    {
+      "path": "test1/examples/generated_txt/CaF2.txt",
+      "source_sha256": "6dacaa4d67accc1489531a17337320620153a6f590e70929ded582d035d2b32f"
+    },
+    {
+      "path": "test1/examples/extended_txt/CdI2.txt",
+      "source_sha256": "1c94b72a79894059aebcbfa8722559f5cfd8501b5d91353a962842996adec0cc"
+    },
+    {
+      "path": "test1/examples/extended_txt/ReO3.txt",
+      "source_sha256": "3ac2c90801033dcde21c6f5ec830669b51a24556103ed019eb4c5f375c393a98"
+    },
+    {
+      "path": "test1/examples/extended_txt/TiNiSn.txt",
+      "source_sha256": "1cb6925e8cc2e616240e55943ff6e31fe6202ad00762378fce8a8377c667edbe"
+    },
+    {
+      "path": "test1/examples/extended_txt/C_graphite.txt",
+      "source_sha256": "e1a206a18a1b88893a63b2157c0d9f294857137be5374d27cd1f7613df1e560b"
+    },
+    {
+      "path": "test1/examples/extended_txt/Cu2O.txt",
+      "source_sha256": "aa37c27619df2bc3c239e8b596194bba7bd6727258a876c83ad60f26d89c6d7e"
+    },
+    {
+      "path": "test1/examples/extended_txt/Co2MnSi.txt",
+      "source_sha256": "97a568c7e09653e86074ff3ef00769f2a1e02796be01562c895a90892ebd526e"
+    },
+    {
+      "path": "test1/examples/extended_txt/ZnS_zincblende.txt",
+      "source_sha256": "f893d11262c6b136f356d3e76d220566728ad3d653b2549303335b07788a4788"
+    },
+    {
+      "path": "test1/examples/extended_txt/Cu_fcc.txt",
+      "source_sha256": "fbd66d7a2901dc03126f51a1c6fb3a32628e51c724f10149a80fadd34734daa9"
+    },
+    {
+      "path": "test1/examples/extended_txt/Po_sc.txt",
+      "source_sha256": "f777287663b140a1dc128e719b8f3b8c060c70925d8a3ab76f5d6bd58ce34f40"
+    },
+    {
+      "path": "test1/examples/extended_txt/CaTiO3_Pnma.txt",
+      "source_sha256": "501c71323f0730296d55f86da789e020449cb9b9c77d38633ee08c46e398ea7d"
+    },
+    {
+      "path": "test1/examples/extended_txt/Mg_hcp.txt",
+      "source_sha256": "e8b064c3c8f379776f7713f54d37a0a95995f2cafe6d9f8e6442b4f439c0accc"
+    },
+    {
+      "path": "test1/examples/extended_txt/Li2O.txt",
+      "source_sha256": "76a9a0cf8a70c0464cf88a80f604c40d47ff550c39b9a84bd6a7ca948887acce"
+    },
+    {
+      "path": "test1/examples/extended_txt/TiO2_rutile.txt",
+      "source_sha256": "f4578b8ebf80118eb23c0348a6b12119f538b3207157b5012704d77d26b33eca"
+    },
+    {
+      "path": "test1/examples/extended_txt/CeO2.txt",
+      "source_sha256": "2bcfc0a70c7283df1d9a40a7614f11df5b8b1146fe95e85deccd31d7ccaa07d2"
+    },
+    {
+      "path": "test1/examples/extended_txt/TiO2_anatase.txt",
+      "source_sha256": "c0fa240dfbbcd30c297fec33193194ff6e412260a68d61a9e3003b71e0089daf"
+    },
+    {
+      "path": "test1/examples/extended_txt/SrTiO3.txt",
+      "source_sha256": "d7cfc5dcabb90b1ef24f74d8ac3da9d772992bebce49daab341e489edf48de2d"
+    },
+    {
+      "path": "test1/examples/extended_txt/La2NiO4.txt",
+      "source_sha256": "27b1e0842defe956b735dacc7bd7ca46f055e3c45ab85e5845ffe17cec32309d"
+    },
+    {
+      "path": "test1/examples/extended_txt/FeS2_pyrite.txt",
+      "source_sha256": "06a35683315c5af3903d56cd211d3fa2ba5e25bc5043ac1b954ad82c9cb5a068"
+    },
+    {
+      "path": "test1/examples/extended_txt/MoS2_2H.txt",
+      "source_sha256": "9e4fc5b509cca5de027f9536177c547f05a8e2693c4c92136828abd17b5b3472"
+    },
+    {
+      "path": "test1/examples/extended_txt/FePt_L10.txt",
+      "source_sha256": "286cf8f8f02a8efa4698f45445915d8fe3bc2cacf09593f63d0f9f830c4ede20"
+    },
+    {
+      "path": "test1/examples/extended_txt/CaCO3_calcite.txt",
+      "source_sha256": "e2894370d9af10fbd3742a58f10a7964c3707b1393f33ca28b9c68421f155bfd"
+    },
+    {
+      "path": "test1/examples/extended_txt/Al2O3_corundum.txt",
+      "source_sha256": "66c87f3f1c1e414434dbec2aa98bc0797b26b902d1027799783abde1e97c50d2"
+    },
+    {
+      "path": "test1/examples/extended_txt/Fe_bcc.txt",
+      "source_sha256": "08b5198f3ec5a815bded0eb05127662d93d121e601720316ab853f0e588bf55b"
+    },
+    {
+      "path": "test1/examples/extended_txt/BN_hexagonal.txt",
+      "source_sha256": "5ee78814d77504d31c6675e3c342d84cdaff16b600b668ab130e43e5cb280d6d"
+    },
+    {
+      "path": "test1/examples/extended_txt/NiAs.txt",
+      "source_sha256": "10c2b753eba1740d50e8223d127d9658add9567f32e6451f8108b5b99f0f3c96"
+    },
+    {
+      "path": "test1/examples/extended_txt/Cu3Au_L12.txt",
+      "source_sha256": "19df22af451b5462a35eed59f0b84ace143ff811a2362290cf1156532802fa7b"
+    },
+    {
+      "path": "test1/examples/extended_txt/MgO.txt",
+      "source_sha256": "35d7008db5392e4f58e244d06c47772c8a192b8a41cb89860586b6e41d7c67d8"
+    },
+    {
+      "path": "test1/examples/extended_txt/MgB2.txt",
+      "source_sha256": "1f1e23079ce81017089197bbce24adfa1b2e09d7a4f156893080d7b75d16b0dc"
+    },
+    {
+      "path": "test1/examples/extended_txt/ZnO_wurtzite.txt",
+      "source_sha256": "6de53e6b84cb5b4891ecba0a4529bc5f50898dce013903a658f13c007ee29abb"
+    },
+    {
+      "path": "test1/examples/extended_txt/Si_diamond.txt",
+      "source_sha256": "e80d6df54746856308e37a1d68bc796479a18780ff4c1ccb76dcc4241cc3ea37"
+    },
+    {
+      "path": "test1/examples/extended_txt/Sr2MnSbO6.txt",
+      "source_sha256": "7c7a6c48229de2c3f3d89981d44dc7a5271d30253dc9c28ad81fac07f59ad141"
+    },
+    {
+      "path": "test1/examples/extended_txt/NaCl.txt",
+      "source_sha256": "8c19a39aa3b6836b9cd6647ce13e2b1f51de9403ab72e2d18a7a49b414299c3a"
+    },
+    {
+      "path": "test1/examples/extended_txt/CuFeO2.txt",
+      "source_sha256": "17bb5d6b494e61d1e5686d178c1e4d651c11ca65626ac1fd634c848485f04b07"
+    },
+    {
+      "path": "test1/examples/extended_txt/Sr2MnSbO6_x024.txt",
+      "source_sha256": "4688fe202dd45edfa80334c0c7af0ec260843823b7ddd0aa60dc8544ded4ba5c"
+    },
+    {
+      "path": "test1/examples/extended_txt/MgAl2O4.txt",
+      "source_sha256": "ace011484de8a10a6915ad5266062fcf3f0ad782c8752b75076f58be890e010e"
+    },
+    {
+      "path": "test1/examples/extended_txt/CsCl.txt",
+      "source_sha256": "7a9078602992d31e6d14afe5bc9f051eeb5944452d4712a581f43664b88f1e52"
+    },
+    {
+      "path": "test1/examples/extended_txt/CaF2.txt",
+      "source_sha256": "6dacaa4d67accc1489531a17337320620153a6f590e70929ded582d035d2b32f"
+    },
+    {
+      "path": "test1/reference/Sr2MnSbO6_golden.json",
+      "source_sha256": "10ee8a9f0543844fd5cd9ecc774a099ba62dfde3af730a6f1d09e4352c01cf17"
+    },
+    {
+      "path": "test1/reference/Sr2MnSbO6_golden.cif",
+      "source_sha256": "ce8033cedae0904f8b47b0f9475fc89ed3c783f98ba0b425feafac104787801e"
+    },
+    {
+      "path": "test1/reference/Sr2MnSbO6_raw_gpt.cif",
+      "source_sha256": "b54b84862361d2013d6ae027ba351442555b0621aef6ef40ae6d4db772eb59e9"
+    },
+    {
+      "path": "test1/reference/independent/SrTiO3.cif",
+      "source_sha256": "f2d5992bdb102b0633e1073f8dd05f258ab9f4245ca0181fc3f7e2d206dc2803"
+    },
+    {
+      "path": "test1/reference/independent/manifest.json",
+      "source_sha256": "acaef6f30197070b81308f6035c952fdccf5b123fdcae16545f4326685b84c14"
+    },
+    {
+      "path": "test1/reference/independent/Sr2MnSbO6.cif",
+      "source_sha256": "df5529b5b4e245e77870d783ee473413a321d17a9d57a3dbba686b45041266d6"
+    },
+    {
+      "path": "test1/reference/independent/CaF2.cif",
+      "source_sha256": "72f296a1a2f073054e3f97d39669a307e11df6e315196f720b76c32dfd3bf5fc"
+    },
+    {
+      "path": "test1/reference/independent/CeO2.cif",
+      "source_sha256": "fa19f41e3bb0ad6492c9a4e0baa9be4fdb376865d64f82565706941ad9e04349"
+    },
+    {
+      "path": "test1/reference/independent/NaCl.cif",
+      "source_sha256": "25170c7aafd6cb0abdc15c717f5fa27178fe8473a9e8e3422d8f6a7835c70584"
+    },
+    {
+      "path": "test1/reference/independent/MgO.cif",
+      "source_sha256": "08f30f6e2088596c37af912f5279b8888d31d352bd3621fed02cf97e1436b862"
+    },
+    {
+      "path": "test1/reference/independent/Sr2MnSbO6_x024.cif",
+      "source_sha256": "f6b636807132b62d74f5be96414b28c6df6e658a943147eceed13184e3a1e32d"
+    },
+    {
+      "path": "test1/reference/extended_ase/CdI2.cif",
+      "source_sha256": "a0db8456292a6194fa0aaf0cb0066e409c367b6a08208aa1d7e52f6a29613060"
+    },
+    {
+      "path": "test1/reference/extended_ase/FeS2_pyrite.cif",
+      "source_sha256": "40dbc217d378f71792b2e473453590d7a17275f091860843a1913ec31a49c5cf"
+    },
+    {
+      "path": "test1/reference/extended_ase/C_graphite.cif",
+      "source_sha256": "3ce7da4181e27f4f70812fe3fde40bc362a4e552659a012074a8d49dfe871ee5"
+    },
+    {
+      "path": "test1/reference/extended_ase/SrTiO3.cif",
+      "source_sha256": "ed956bee4b8abb640275ab8d69af12cc548539f6da8a9041377be153cacff624"
+    },
+    {
+      "path": "test1/reference/extended_ase/ZnO_wurtzite.cif",
+      "source_sha256": "7a6a3fa0805acbf04a31e07385db7ab777ae3dd155aa531f0b955d74c910903e"
+    },
+    {
+      "path": "test1/reference/extended_ase/Co2MnSi.cif",
+      "source_sha256": "41c23c7da397860e331142457029b9b2bfef68deabe7359792f66c97f5ebfb28"
+    },
+    {
+      "path": "test1/reference/extended_ase/TiO2_anatase.cif",
+      "source_sha256": "bc593f880136343cb52f04e2bd908416cf2ba049bf9e22a4f59bc2c7f51c55c5"
+    },
+    {
+      "path": "test1/reference/extended_ase/CaTiO3_Pnma.cif",
+      "source_sha256": "72f8ad34052913052fccfb80fad4d4dfc4483d76e459a8a1fcaab2a34f7752e6"
+    },
+    {
+      "path": "test1/reference/extended_ase/input_descriptions.json",
+      "source_sha256": "46065e47116ec37cf5369f3f05168d1ae4ec69517a69837c67d0097a54dbc7ee"
+    },
+    {
+      "path": "test1/reference/extended_ase/manifest.json",
+      "source_sha256": "d774a4f5aba0d55ef48900444f52495212225d75c2429b806d04d16f6128fa94"
+    },
+    {
+      "path": "test1/reference/extended_ase/TiO2_rutile.cif",
+      "source_sha256": "4f769c4eb9d5ba90fa3618adfc409242cd3c434a0805b383b20fdd776455824e"
+    },
+    {
+      "path": "test1/reference/extended_ase/Sr2MnSbO6.cif",
+      "source_sha256": "8b6e52103aa74a45c5b0db97a88b9e6a1c1cc0c420f8505af515067a194743d0"
+    },
+    {
+      "path": "test1/reference/extended_ase/ReO3.cif",
+      "source_sha256": "3a81597f301a7cf626dc7aa97ed546d4ca11c7d45c0bd6631cd7c06871115286"
+    },
+    {
+      "path": "test1/reference/extended_ase/CsCl.cif",
+      "source_sha256": "8f18a564dae43e93fd4db97bcddb88ac7b15bf043c28eb99a154ddc1c9d4ed2a"
+    },
+    {
+      "path": "test1/reference/extended_ase/CuFeO2.cif",
+      "source_sha256": "52ab7ee567d18fcd94cf7ee5d34cb32e221881e2a14a8ef93ffc4bf02e986a4c"
+    },
+    {
+      "path": "test1/reference/extended_ase/ZnS_zincblende.cif",
+      "source_sha256": "a19b55419632e77978cdd991d30064912343088524af8f5249e6fb062aa26e01"
+    },
+    {
+      "path": "test1/reference/extended_ase/CaF2.cif",
+      "source_sha256": "0aba4ade519204bcf16f64b0f778df1641597b813710c0015fe50ff153edbaa1"
+    },
+    {
+      "path": "test1/reference/extended_ase/Si_diamond.cif",
+      "source_sha256": "71b592aea58cb137217df4b844ec564292d0cacf9489f04ce01f7d80f34c2261"
+    },
+    {
+      "path": "test1/reference/extended_ase/Cu2O.cif",
+      "source_sha256": "9714d33205f5dafc6a0d57793a0ad4c97cffc3cd7b9e08ccf03b2a4f793a0bc5"
+    },
+    {
+      "path": "test1/reference/extended_ase/Al2O3_corundum.cif",
+      "source_sha256": "6e5f695a68e115912f76fbe3e2b1adef67515bf60a2786e9c545c57566bd2eef"
+    },
+    {
+      "path": "test1/reference/extended_ase/CeO2.cif",
+      "source_sha256": "5af280addbb97fc227dcb962743a3c371ece813aaecbb22a6ec74bb8cd121056"
+    },
+    {
+      "path": "test1/reference/extended_ase/Po_sc.cif",
+      "source_sha256": "87930a07c0506578c66a300c8f0c975443d229b7e3ca3c2656fa582d9e305c40"
+    },
+    {
+      "path": "test1/reference/extended_ase/NaCl.cif",
+      "source_sha256": "b40c459ed6b0f8b3db510606f17faca80d2793b46fda9a45a0b27f6c2ab2c1c7"
+    },
+    {
+      "path": "test1/reference/extended_ase/MoS2_2H.cif",
+      "source_sha256": "8d4433601a050f71711df42794884f9a2beac1e451da1161e37c68b1bdfa3b78"
+    },
+    {
+      "path": "test1/reference/extended_ase/MgAl2O4.cif",
+      "source_sha256": "9b7acc8e9f2a9cb36c7bfbdb5c15ee6e17b2170474f8080cfd7932d88373a953"
+    },
+    {
+      "path": "test1/reference/extended_ase/NiAs.cif",
+      "source_sha256": "e208330ab1f9023a1bef2b3b4d08cf20afcc0e2a31d412f581427b60715c39fc"
+    },
+    {
+      "path": "test1/reference/extended_ase/MgB2.cif",
+      "source_sha256": "a628afb6e4e426644c7d2fc85ad3a539e4775494e49f9d89881212b91edea245"
+    },
+    {
+      "path": "test1/reference/extended_ase/MgO.cif",
+      "source_sha256": "086879db901ed8c2cc1ac8fdb0160dab80e0cace73a62cefb5eef704fb0a4794"
+    },
+    {
+      "path": "test1/reference/extended_ase/BN_hexagonal.cif",
+      "source_sha256": "69145a94d0da0183d795ac1c4c7a8d7f5c0f40203b76a90e481a8e300c34db9e"
+    },
+    {
+      "path": "test1/reference/extended_ase/Fe_bcc.cif",
+      "source_sha256": "2ada38bd7819568592f9ec52f4c4275153e15b2474cf106731b66a88c0678c34"
+    },
+    {
+      "path": "test1/reference/extended_ase/La2NiO4.cif",
+      "source_sha256": "8710669d63817e2adfdd709bdff27dd62515e717ce224c1098a7d441d95ec3ee"
+    },
+    {
+      "path": "test1/reference/extended_ase/Mg_hcp.cif",
+      "source_sha256": "7a32563963c9595739d46fdc08d14229a599da794a067610999d5f18f4f2189c"
+    },
+    {
+      "path": "test1/reference/extended_ase/Cu_fcc.cif",
+      "source_sha256": "55eb3406be895dd2558406b378fee00c12b80fda236262a25c70d88386170a85"
+    },
+    {
+      "path": "test1/reference/extended_ase/Cu3Au_L12.cif",
+      "source_sha256": "22f9b994f233d3afb6405e479a74e7eae42f5e971918bb38bf0e9f39c8c4794f"
+    },
+    {
+      "path": "test1/reference/extended_ase/FePt_L10.cif",
+      "source_sha256": "9370d5ccaa35d6d33dcdeb06be873081ced5064e79538f41c9ae983d7a462a5f"
+    },
+    {
+      "path": "test1/reference/extended_ase/Li2O.cif",
+      "source_sha256": "ecc00d1d046438646ed43d7b6f042581ac9fedd16d8ab8fc7222a97b1c1eb30d"
+    },
+    {
+      "path": "test1/reference/extended_ase/CaCO3_calcite.cif",
+      "source_sha256": "5996b09daefe3f229a568875aec339c7d1b9f623d468d9905d79bbd970795b58"
+    },
+    {
+      "path": "test1/reference/extended_ase/TiNiSn.cif",
+      "source_sha256": "ea9537ea4228e1abb8aae36405c250de8d2c0440a55e20988d7e240b492cae38"
+    },
+    {
+      "path": "test1/reference/extended_ase/Sr2MnSbO6_x024.cif",
+      "source_sha256": "d8c90fff92076c2fe43571c32ec2574719d31b083aeb34a71f8aac6a0b0784ea"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/SrTiO3.spec.json",
+      "source_sha256": "364f67a89d63769155fa4cfb38b17f6c071a585db05bb758b42555c366804601"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/SrTiO3.cif",
+      "source_sha256": "bc3b1508247840ba6778995ab10f24e3babeb302f86269de8cff6e7e3a591fc4"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/MgO.spec.json",
+      "source_sha256": "0e6fad1adbd3551434e8e9a7e8cc4318bf539b084dc1e504aa3c1289f7ea7d55"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/input_descriptions.json",
+      "source_sha256": "69506fad48d42d80b47afbbf254299e677279c7abc080b160cf0e49791c298f5"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/manifest.json",
+      "source_sha256": "2760c6711818681eb28a196f6395c9a19b43cd9ad78e6f9fd14bb5db91bee275"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/Sr2MnSbO6.cif",
+      "source_sha256": "c0c5e7b287c5bdf1ebe19a351c4920a225eb4e1c2cfd209ffdd007168b555215"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/Sr2MnSbO6.spec.json",
+      "source_sha256": "d26bb1c3e46d39ae490336a4d4813558c8f5b3d4b89278f7d7675d7c418247e6"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/CaF2.cif",
+      "source_sha256": "f833032d027fb96f783c806c8b2fc567cd31af74cdadfa58f73565c4183cae26"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/CeO2.spec.json",
+      "source_sha256": "acfc07f4e497605144e10fe52d91748408a3f4b5145ae22a02e03df9529358a6"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/CeO2.cif",
+      "source_sha256": "f4429cd9a1d47ef199a43d738e479a45f4415fcb0df8f4473915156628e53de1"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/generate_reference.py",
+      "source_sha256": "9f9bbf1ff63da52eeb34f1c5923b35b84c12764ea153adb00dfbeb65ef877fe2"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/NaCl.cif",
+      "source_sha256": "4204922e5ef5fa5e3b2ae691c1372642de6e8d8ccec2b4f658ac5f367389cc6a"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/MgO.cif",
+      "source_sha256": "8008e55747b2feb93c74663f79381c9b8ea0b08a9cf229e7da9ff6cdf1d4bc48"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/Sr2MnSbO6_x024.spec.json",
+      "source_sha256": "1ea8e81c398d75166c4996e52821db202d3b5251586dcba2b90fcc57a6de68fd"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/full_input_descriptions.json",
+      "source_sha256": "5076e20730b32bb8577ac8f531d585d09035c55eabe1877f5bc846e2eafd270a"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/NaCl.spec.json",
+      "source_sha256": "6a6a1a07d5308b4400368d9e49a8e5af2d77f73c714c55f81f06cd1cb0a04ee2"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/CaF2.spec.json",
+      "source_sha256": "89667adf1f38c261c7323135896d986c6f03deb18902223e2637e42152ea64bf"
+    },
+    {
+      "path": "test1/reference/llm_gpt6sol/Sr2MnSbO6_x024.cif",
+      "source_sha256": "b47e0ac242e23616b2f6bafcdf850a2c15b12072a1627c6ce0c7e006ca451380"
+    },
+    {
+      "path": "test1/scripts/smoke_facts_prompt.py",
+      "source_sha256": "c5a73154a1d54157db004304e23db8a3a347ed18c3d03b28ed658a3f2af9d0cc"
+    },
+    {
+      "path": "test1/release_assets/CHANGELOG.md",
+      "source_sha256": "70ff7e8943d1aa130f1eaed7c0cd9cbfcd5ba8dc4e9e0cf3357de956291d238f"
+    },
+    {
+      "path": "test1/release_assets/requirements-tested.txt",
+      "source_sha256": "db66b037c2e646c0034b6ba4072b9ee6f1af23680ae5f293d38d2d31f011eb2e"
+    },
+    {
+      "path": "test1/release_assets/launch.sh",
+      "source_sha256": "41642d0ac2b58deee8bda6dc28bff0b79a8c019550680334e5c78087d5a8267b"
+    },
+    {
+      "path": "test1/release_assets/install.sh",
+      "source_sha256": "3a99d73eea66e161e953c22f5d620f9fef577e9a8111a197ce7532c4b970d1a5"
+    },
+    {
+      "path": "test1/release_assets/FEEDBACK_TEMPLATE.md",
+      "source_sha256": "24b89270ef35db7492347c5a9e149629e92c3992b1286557f03e2b5c9e178bf3"
+    },
+    {
+      "path": "test1/release_assets/README.md",
+      "source_sha256": "14f81ed1cef8b49915f9905c4fab8361861c017a0901f4a165d9e64f5ef074bd"
+    },
+    {
+      "path": "test1/release_assets/smoke_test.py",
+      "source_sha256": "5819c771d8211926acc861041bb13cbd703e7e016db861da36c999944a9cdc02"
+    },
+    {
+      "path": "test1/release_assets/examples/formula_only.txt",
+      "source_sha256": "69abbfb74cad0221c82691f24d31b35127d70e4deb869d2c9d8d8d1b9aa466e3"
+    },
+    {
+      "path": "test1/release_assets/examples/semantic_qualifiers.txt",
+      "source_sha256": "49b0b7f54850866ce1f9b878e0d44e9d30541cafc6631f697a39982ba83a6085"
+    },
+    {
+      "path": "test1/release_assets/examples/NaCl.txt",
+      "source_sha256": "1c193d0a6da3ab48f6852095aac8a170a91ed4d3b49babbb11649c55cff42418"
+    },
+    {
+      "path": "test1/windows_assets/launcher.c",
+      "source_sha256": "c580f31154694d0d4e07ef778bf6ed293e11223b4c6b52465bebb9d0fd263585"
+    },
+    {
+      "path": "test1/windows_assets/windows_launcher.pyw",
+      "source_sha256": "9e44f62ad63d07ea60aca8f01adb19d01757be5ee91358fef2669b2502445ffd"
+    },
+    {
+      "path": "test1/windows_assets/installer.nsi",
+      "source_sha256": "2bbcf8c1174b0c7e8d1bb8edc20fec92e8e90ec0696f616c788589d709651935"
+    },
+    {
+      "path": "test1/windows_assets/使用说明.txt",
+      "source_sha256": "639b55792052635d725ae07fc3354e7db4f0ea756b6f2c197d77218aeac84186"
+    },
+    {
+      "path": "test1/windows_assets/软著准备说明.md",
+      "source_sha256": "cf970da3876117c7fceb43c30bf64589c24e5b336c6034e988b247aa44067b38"
+    },
+    {
+      "path": "test1/windows_assets/版本说明.md",
+      "source_sha256": "658dd4a36031a9457c889dac36b21840742308912272781c28aac86c76be8ce0"
+    },
+    {
+      "path": "test1/windows_assets/windows_selftest.py",
+      "source_sha256": "20dcf28a52a275b1642da0b95479af2794875fe2e5a8b155f19c8d2bf803260c"
+    },
+    {
+      "path": "BaFe2P2O7F2_ideal_model/BaFe2P2O7F2_idealized_Pmmn.cif",
+      "source_sha256": "f223c2d6b6e95530f6ee48096f187a0c909f36f68e57b461157227c68f80493f"
+    },
+    {
+      "path": "BaFe2P2O7F2_ideal_model/generate_model.py",
+      "source_sha256": "30289a76326054e58eacba9500385e05ec98c691a2c115c2ffa2506112f07791"
+    },
+    {
+      "path": "BaFe2P2O7F2_ideal_model/BaFe2P2O7F2_structure.png",
+      "source_sha256": "20d44d5099f7c1d903c688c98c6c128c3a797e4444d14cb7f9d27e48a4122176"
+    },
+    {
+      "path": "BaFe2P2O7F2_ideal_model/model_notes.txt",
+      "source_sha256": "5f682049041229a0c4b901ca2adda4315e0d420c7722c497286abf267797feb6"
+    },
+    {
+      "path": "txt/CuCl",
+      "source_sha256": "a0fbca88d6e09f0af1c0cb7fce05c42ab1a87221387b7f7ebd7d17e13c07a924"
+    },
+    {
+      "path": "txt/Na2FePO4F_mp_unseen_test.txt",
+      "source_sha256": "beca73f3bc0f7375d585ad0096b3d72b678dca393bcaa59cb27f1fc6260b29e7"
+    },
+    {
+      "path": "txt/Sr2MnSbO6",
+      "source_sha256": "8874c0d92b1451e25b8a119e631b7e34aa7b65b03125b49beb703ead3e46778d"
+    },
+    {
+      "path": "txt/PbS",
+      "source_sha256": "5f88102a4192e1eea1f5fd6d0cb99f0c05eed47dafaaefbaf893592026de48b7"
+    },
+    {
+      "path": "txt/.swp",
+      "source_sha256": "fa1b807a15e46f75705fbba0d9b6c1aede3bcd45010562fb860967fbf2cfd596"
+    },
+    {
+      "path": "txt/Li2MnBr4",
+      "source_sha256": "84b414c779d4c05510a12cf7c1f97c0259532fdc0fc7ba92162c3466597d72d8"
+    },
+    {
+      "path": "test1/benchmarks/extended_specs.json",
+      "source_sha256": "f770858db253c172b1073ad90b13fa798094956d97fe287fae96516f1e8a6cc3"
+    },
+    {
+      "path": "test1/benchmarks/generated_specs.json",
+      "source_sha256": "b948d4ded8e25507e79ba14d8d99cdc835cf8105c4d574cef4b0b56a7a3f60c8"
+    },
+    {
+      "path": "test1/benchmarks/extended_descriptions.json",
+      "source_sha256": "46065e47116ec37cf5369f3f05168d1ae4ec69517a69837c67d0097a54dbc7ee"
+    },
+    {
+      "path": "test1/benchmarks/generated_descriptions.json",
+      "source_sha256": "eb173c965e56a45e2b5471c5a53ef0b1daddd39c87a604a99e7b7a63bd54551b"
+    },
+    {
+      "path": "test1/catalog.json",
+      "source_sha256": "76487bfa5a7c9c79b9cb133d3be167d35888a85bf67bde0c765e7e0d68a3a1b5"
+    },
+    {
+      "path": "test1/models/text_reader/field_reader.joblib",
+      "source_sha256": "a00f76caecd12f0bda13a02bc8a9d1d0fbac27428b7cd2699cb4a98ef06631bc"
+    },
+    {
+      "path": "Sr2MnSbO6_ideal_Fm-3m.cif",
+      "source_sha256": "b54b84862361d2013d6ae027ba351442555b0621aef6ef40ae6d4db772eb59e9"
+    },
+    {
+      "path": "test2/build_dataset.py",
+      "source_sha256": "1c92f49ac71b19d9032a1455d6fb85a7201c53809cd2e21fdc423bbe172529c6"
+    },
+    {
+      "path": "test2/fetch_pool.py",
+      "source_sha256": "0e63178a6518e6094d436d31898bb01c3449e67dde490f40fd820ce6fc7300b1"
+    },
+    {
+      "path": "test2/evaluate_hybrid_descriptions.py",
+      "source_sha256": "739cfd4ee283d3583e7daedcd5ceb5a4083366bf44176af6fbfd757a2b4b6a01"
+    },
+    {
+      "path": "test2/compare_description_runs.py",
+      "source_sha256": "ac4891524f49e72bf077fa2d709ccfef7ff8674085f2e150d8c4a01b17163dd5"
+    },
+    {
+      "path": "test2/run_description_tests.py",
+      "source_sha256": "f81f27b3fcb8ea432e0f8a7f4ceb9c8780bfe4512716f3d573901a0e1c6f4cf1"
+    },
+    {
+      "path": "test2/README.md",
+      "source_sha256": "fa9667b12e44cfe090e0c3bd5aa8f861414d799db90b49ba322edc6ff1745171"
+    },
+    {
+      "path": "test2/mp10_2batch/build_dataset_10.py",
+      "source_sha256": "60cd9e78e83d892661d156dfe6faeab8296201565db851b6263e76afab9f9b44"
+    },
+    {
+      "path": "test2/mp10_2batch/fetch_pool.py",
+      "source_sha256": "29d7006d9a27c5945b52fd05dc9ac97f6eaf529ed80b2f92be21b521923f8952"
+    },
+    {
+      "path": "test2/mp10_2batch/README.md",
+      "source_sha256": "86b59dc110d80fd6fa16fbba681f0426b12c7263d4d9f25fe47d67e1e76e8130"
+    },
+    {
+      "path": "test1/软著_V1.0/材料SHA256SUMS",
+      "source_sha256": "5785acf13b31ac5341c66fcc02df9785d32ecea233c098bb01d1a5bf59adadc0"
+    },
+    {
+      "path": "test1/软著_V1.0/06_申请操作指南.md",
+      "source_sha256": "2cef840a5096b33fc1c41d60ee624b414663fbb9da97ab3bd7a878ee2431b45b"
+    },
+    {
+      "path": "test1/软著_V1.0/材料校验报告.json",
+      "source_sha256": "1366f595a33301b8d27e20dbdd99ed528d17bb7bc93985770191bb3787c79997"
+    },
+    {
+      "path": "test1/软著_V1.0/材料文件清单.json",
+      "source_sha256": "ef45788146cd103c8f7b2425ac33e465b1b59d1799e97b06a3acaf75f99a9f38"
+    },
+    {
+      "path": "test1/软著_V1.0/03_说明书目录.md",
+      "source_sha256": "da05d28d70620fbb504c65ccf5d0e151c7823cd96816d5343da3b1c1db901c8e"
+    },
+    {
+      "path": "test1/软著_V1.0/01_申请表信息.md",
+      "source_sha256": "63c55bdbf6c71dda82141ddb48cd7250f0e8f4d5b64071a27bbc065f48f9f405"
+    },
+    {
+      "path": "test1/软著_V1.0/AI辅助开发说明.md",
+      "source_sha256": "a9d7da36cff69387c2a9976dd61c1d327b9498ca46cb9acce69366e39ff6429b"
+    },
+    {
+      "path": "test1/软著_V1.0/申请表待确认事项.md",
+      "source_sha256": "ad5df8414e55eb874552d988dfe1c78103141df37011cc9b245ec948688e134b"
+    },
+    {
+      "path": "test1/软著_V1.0/03_软件使用说明书.pdf",
+      "source_sha256": "a29fdcb9ad1be4da4d6183079ea0ce16e9634066ccf0371f02de2b78ac574d87"
+    },
+    {
+      "path": "test1/软著_V1.0/开发贡献记录.csv",
+      "source_sha256": "45a4e1fc3c9cbcd671c88e489c92001a7e3beebd431e6e58b7b589aabe86f1c8"
+    },
+    {
+      "path": "test1/软著_V1.0/02_源程序鉴别材料.pdf",
+      "source_sha256": "730cf1e088fbb92477b1e48057edc94f91e1351807cbe8e3a10fdb0889ea17c1"
+    },
+    {
+      "path": "test1/软著_V1.0/README.md",
+      "source_sha256": "aa6096b484ef7507cfc796e5740ae5a97b9879b37d684244c9935585fdaa225e"
+    },
+    {
+      "path": "test1/软著_V1.0/02_源码编排说明.md",
+      "source_sha256": "683bc757bc1d6fc50eec13e9f6379f1138abf7e2e0b99f24a6b6a0658b05798c"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/BUILD_FILES.json.gz",
+      "source_sha256": "d155812fa5a3c0b3a8f781317e5d46658573df3dc14b7556ad7e0440970f7cb5"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/原生Windows验收表.md",
+      "source_sha256": "258c814c144a000ea95035670b5d9999059c67945be16bfd8c493f7a039f5bbb"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/V1.0构建记录.json",
+      "source_sha256": "75cd87371a04bbf277fbe80f6d8e1319b50a7454c319184eeebbb6d73b28aedb"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/THIRD_PARTY_NOTICES.txt",
+      "source_sha256": "61f739b4ccf2bb470b128eae90fbe92a918e2893715620b29ce34c3887cf119a"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/源码统计.json",
+      "source_sha256": "45f293f34c3d288e26636f7fca7e9ceb622e6c65567792385c7dee0491d2a242"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/SIZE_OPTIMIZATION.json",
+      "source_sha256": "43ec7bcb0d283896c09d7697792611c8a72626641991a14ca904dfd302517a9b"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/SHA256SUMS",
+      "source_sha256": "c013d989deed2853763956e5a9e7c4ce7bfbe2f90574a693d0deaa6f2a1abd4f"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/V1.0构建记录.md",
+      "source_sha256": "dcc2a4df9c9d1e8a8a4edf34849002fc0c40e644783a3d7a4dee10df8c49eee1"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/V1.0候选自主源码快照.zip",
+      "source_sha256": "8ea17d6ab5670ded75cd75f7de3d293f1e82d268f01a6bf1ff045731018b15d5"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/PDF校验记录.json",
+      "source_sha256": "fea1a1374276d2fa9a8e06035c84ab81e9423c759e8c64b542f90dcbbc2ea3e1"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/原创源码清单.csv",
+      "source_sha256": "269390c407dd55cf9363c2f8c2710c9b586eac5e8bffe0a5c81b03dce60b27bd"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/第三方与排除项.md",
+      "source_sha256": "e10cd8054bf751d0b3917330528b894c4e4f4693f79bdf90e8ea7dc08d20e82c"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/BUILD_MANIFEST.json",
+      "source_sha256": "6d09b4078769aa6ac46bc2c5048b0d0751d8e40ef1aca68df07ca295c485c34c"
+    },
+    {
+      "path": "test1/软著_V1.0/可编辑文档源文件/manual_content.py",
+      "source_sha256": "6c0070f372af81b75b843d5c68c31f744ac375aff58f26eed95011e8b72961b6"
+    },
+    {
+      "path": "test1/软著_V1.0/可编辑文档源文件/材料配置.json",
+      "source_sha256": "ddbfab3d059d54fdfe8b61420ece3bf44bd8f1d03bf35d2c5b118babe3c7609b"
+    },
+    {
+      "path": "test1/软著_V1.0/可编辑文档源文件/build_pdfs.py",
+      "source_sha256": "f5d608ceac224c6c0686f23a2a458116147573c8216e9aba597485d89dee5e1d"
+    },
+    {
+      "path": "test1/软著_V1.0/可编辑文档源文件/说明书页面.json",
+      "source_sha256": "68c11ce83bf5d9a34366830e28e80dacbd7c31cc08b72e057b9234b0b61e7aaa"
+    },
+    {
+      "path": "test1/软著_V1.0/可编辑文档源文件/源码行记录.json",
+      "source_sha256": "ff57f263276f60376464e9954f6ceffc9acfc98798f87ceeade81c8c9f334380"
+    },
+    {
+      "path": "test1/软著_V1.0/可编辑文档源文件/源码页码原行号映射.json",
+      "source_sha256": "4c0c7a65dd56dd8a5ddf4facc0423592b745573833371afd4fce73d29f37f377"
+    },
+    {
+      "path": "test1/软著_V1.0/可编辑文档源文件/validate_materials.py",
+      "source_sha256": "df75b1408531b98ffa2986595dbaeed0c1e2010ec8fa18cfcaec58aa8d1a1179"
+    },
+    {
+      "path": "test1/软著_V1.0/可编辑文档源文件/prepare_project.py",
+      "source_sha256": "b457580d0233f2804d9486eb1e32900e257da55507c155efa24400df2de5232a"
+    },
+    {
+      "path": "test1/软著_V1.0/可编辑文档源文件/PDF排版记录.json",
+      "source_sha256": "438b6b0088aad66d1d7f3d183678817a93af013807582282291b829b2da1942b"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/stage.log",
+      "source_sha256": "db1a0adbb4bc7182c814aa588bb9712c68bbac1d32c94de9ae7342585341ce09"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/runtime_selftest.json",
+      "source_sha256": "52c869ebf666ab0261c663b9ed2c812fd10d642288e46fcf3d1234ac3a8027ab"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/integrity.json",
+      "source_sha256": "496b6d06f97cc95eb1794e7c9b425b8207ba2366dc0de735ea0758e468d9fde7"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/runtime_startup.json",
+      "source_sha256": "1920cabf06ead5faf46f6a0bee94baabd6abbd5e35c6bc1043c9a33623ed986b"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/pytest_v1_0.log",
+      "source_sha256": "ddb93f8324c38961094c629c133a3376390e89599fe7903c755f24d39416778b"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/官方要求核对/software_guide.html",
+      "source_sha256": "073ffbe4642c5c43e1fc28c4de4b45d95458080dd0da065dfa9d57304433131d"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/官方要求核对/1076.txt",
+      "source_sha256": "7c3b04be5491bad730f86772d65fe2299dfd9a8ea86179a849df7e52045f25b3"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/官方要求核对/1079.txt",
+      "source_sha256": "d2a3bb53d2cb3fc696697e39171b65f8e924d04168f2b25a12e6faed5ef1cacf"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/官方要求核对/1057.txt",
+      "source_sha256": "96d0a7bd31cf9beda1745810a2421cfd4ec960a3edae020873d912bf39020821"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/官方要求核对/ccopyright_home.html",
+      "source_sha256": "b47f9bb2e737849a2077a80995049346623580b08feebb007dec3324748c3595"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/官方要求核对/1571.txt",
+      "source_sha256": "aa2a87cf5cf2d57118d88c5739017fdba86c76096cdc9c4b08d43925491c4091"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/官方要求核对/1122.html",
+      "source_sha256": "e2771856214bc267e52cd95131ccd7d8637d0d44c42ea5f1771c0e6cb29e202e"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/官方要求核对/1084.txt",
+      "source_sha256": "93a9bb9da2e057e7cb859767859942ee7fb7ef13793c9b68fabe6db773ac74a5"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/官方要求核对/1122.txt",
+      "source_sha256": "cdbefab568eb877901e5690f1dc6c94eb99ec2b3b9ef5a78e236f0feae967a05"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/官方要求核对/requirements.json",
+      "source_sha256": "1d97406ec8e3983c9f23e2c919ae3fa13c8924eb558f266d95a285f57d7982d5"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/PDF预览/contact_manual_3.png",
+      "source_sha256": "5b8f25307a9c51822ac045803c0b01ab3f2a6b84bb25861f079853c14d1fdc44"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/PDF预览/contact_source_2.png",
+      "source_sha256": "9bb1fbe7d26e5a65cf84e2e81036c47841139df9d189f361620a585f3072b72d"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/PDF预览/contact_manual_2.png",
+      "source_sha256": "ea7af1f9a0f3e1878e52b3c21ee00a3bbe23cf34a31f817ee5a612cdd94fd34c"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/PDF预览/contact_manual_1.png",
+      "source_sha256": "baf287a505318aef266541ccbf7471506a776b0f8912b3853cfe2665b30d8072"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/PDF预览/contact_source_3.png",
+      "source_sha256": "c7df80af84cef6ac4097d9737c373eaa2aa7638626a3dae9222f9dc6b25c1bcc"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/PDF预览/contact_source_1.png",
+      "source_sha256": "26f9da60acb9841dba30c93653c09cb26a9aa30a64bbaf968067d2705ffcf119"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/upgrade_install.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/install_beta6_for_upgrade.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/upgrade_from_beta6.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/installed_verification.json",
+      "source_sha256": "81872be671a68bf9a71545fcae66c15fd24996735e62ae4c5eb3812ab806e3fa"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/home_check.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/normal_launch.json",
+      "source_sha256": "d948b45bebf5997acaf02bd9ba132dc5f4eb77d61c71b0fa894bab8e12725cc5"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/fresh_install.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/running_app_install.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/selftest.log",
+      "source_sha256": "591f3d95062f3f88ef05a4353695a22090f06796f7014211dc6cba914163ee6e"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/launcher.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/installed/normal_launch_screen.png",
+      "source_sha256": "ef82588df368b2e2afa092125d3258f2b26012c9c41bb90d50c35c5f0346b69b"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/02_text.png",
+      "source_sha256": "dc6f120634b2b73325cc167b179026ad28679ecb1be13791ab4330d19950f6fe"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/screenshots.json",
+      "source_sha256": "9516fb279423be3da7154e7b8a18ae2cfa8a41e7c34b111f4dfa81ac972df3d8"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/07_space_group.png",
+      "source_sha256": "433329bb770592efd860b7d23965e2d82b87910868b13f815e403848a12e6264"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/14_report.png",
+      "source_sha256": "0965c7afd17477fd1712b569daff3dda52c1794c0fce7fe2372195e147539152"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/12_complete_cif.png",
+      "source_sha256": "c2c2c84848d950c475e65b916d3b326ca228300c6f74b97fbea0d5cafd8f554e"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/13_structure.png",
+      "source_sha256": "9d23830af43507c5b8c741b5dd6a4195adede526375ef6967673e1352e6e8f94"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/contact.png",
+      "source_sha256": "f5920ece31c6144e17f892d8c65f3384b473c41fa3a51ae3652d96498aeebf4c"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/10_lengths.png",
+      "source_sha256": "0cacafaeae3a56acee278e1add8adc2bce01c22e3f528ec7eade1a1c2a4a47fc"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/09_connections.png",
+      "source_sha256": "7f81ac374e96c4677e3a04f78b895c727b19cb81dafb05323b3fa54d7a07052d"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/08_coordination.png",
+      "source_sha256": "4361a83d8ff2c0377fe2af7930c426ba6548fa8f44262853f9757bcf97a75f44"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/05_formula.png",
+      "source_sha256": "a6b02115921b854943987581fc7d2d8ee5b3e99bd855b446c0a5eb00301e2af0"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/04_review.png",
+      "source_sha256": "e43269a1ca4499eec7471865f568c69ded9afdc5f1b9443ad5ffcae00945861a"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/01_home.png",
+      "source_sha256": "ff22c32b2262a1d770b7152551b3ca6ea7ec96680f070ea7d20a7680df9dcd30"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/11_result.png",
+      "source_sha256": "dcbb06ceb4b8adc004623cafe021a6cbdd20c3135dbc7dc219e13a5c064fd619"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/03_example.png",
+      "source_sha256": "0c9eabfaae29624eb795a080d695b701f54c7102a1aff4fd4bfa5928bc4a8e2d"
+    },
+    {
+      "path": "test1/软著_V1.0/05_版本与构建证据/测试日志/screenshots/06_prototype.png",
+      "source_sha256": "5a5f1948c3c98801a0d7a27c2a2be6a5e8157a66c04679b524d0eee1404fff9a"
+    }
+  ],
+  "credential_scan": {
+    "status": "passed",
+    "known_secret_values_printed": false,
+    "archives_inspected": true
+  },
+  "excluded": [
+    "secrets",
+    "MP databases and downloaded datasets",
+    "GPU model weights",
+    "runtime environments",
+    "vendor checkouts",
+    "historic outputs and backups",
+    "identity documents",
+    "Windows binaries (Release assets)"
+  ]
+}

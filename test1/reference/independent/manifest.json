@@ -1,0 +1,98 @@
+{
+  "generator": "test1/independent_reference.py",
+  "method": "ASE spacegroup.crystal + full conventional-cell coordinates",
+  "builder_used": false,
+  "records": [
+    {
+      "name": "Sr2MnSbO6",
+      "path": "reference/independent/Sr2MnSbO6.cif",
+      "formula": "Sr2MnSbO6",
+      "requested_space_group": {
+        "symbol": "Fm-3m",
+        "number": 225
+      },
+      "lattice_a": 8.0,
+      "atom_count": 40,
+      "provenance": "ASE spacegroup.crystal full conventional cell",
+      "notes": "Ideal ordered double perovskite; a is a synthetic example value."
+    },
+    {
+      "name": "NaCl",
+      "path": "reference/independent/NaCl.cif",
+      "formula": "NaCl",
+      "requested_space_group": {
+        "symbol": "Fm-3m",
+        "number": 225
+      },
+      "lattice_a": 5.64,
+      "atom_count": 8,
+      "provenance": "ASE spacegroup.crystal full conventional cell",
+      "notes": ""
+    },
+    {
+      "name": "MgO",
+      "path": "reference/independent/MgO.cif",
+      "formula": "MgO",
+      "requested_space_group": {
+        "symbol": "Fm-3m",
+        "number": 225
+      },
+      "lattice_a": 4.21,
+      "atom_count": 8,
+      "provenance": "ASE spacegroup.crystal full conventional cell",
+      "notes": ""
+    },
+    {
+      "name": "SrTiO3",
+      "path": "reference/independent/SrTiO3.cif",
+      "formula": "SrTiO3",
+      "requested_space_group": {
+        "symbol": "Pm-3m",
+        "number": 221
+      },
+      "lattice_a": 3.905,
+      "atom_count": 5,
+      "provenance": "ASE spacegroup.crystal full conventional cell",
+      "notes": ""
+    },
+    {
+      "name": "CeO2",
+      "path": "reference/independent/CeO2.cif",
+      "formula": "CeO2",
+      "requested_space_group": {
+        "symbol": "Fm-3m",
+        "number": 225
+      },
+      "lattice_a": 5.411,
+      "atom_count": 12,
+      "provenance": "ASE spacegroup.crystal full conventional cell",
+      "notes": ""
+    },
+    {
+      "name": "CaF2",
+      "path": "reference/independent/CaF2.cif",
+      "formula": "CaF2",
+      "requested_space_group": {
+        "symbol": "Fm-3m",
+        "number": 225
+      },
+      "lattice_a": 5.462,
+      "atom_count": 12,
+      "provenance": "ASE spacegroup.crystal full conventional cell",
+      "notes": ""
+    },
+    {
+      "name": "Sr2MnSbO6_x024",
+      "path": "reference/independent/Sr2MnSbO6_x024.cif",
+      "formula": "Sr2MnSbO6",
+      "requested_space_group": {
+        "symbol": "Fm-3m",
+        "number": 225
+      },
+      "lattice_a": 8.0,
+      "atom_count": 40,
+      "provenance": "ASE spacegroup.crystal full conventional cell",
+      "notes": "Synthetic free-oxygen-coordinate test (x=0.24), not experimental data."
+    }
+  ]
+}

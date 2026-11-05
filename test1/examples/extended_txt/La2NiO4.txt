@@ -1,0 +1,3 @@
+Chemical formula is La2NiO4. It has a k2nif4 structure in space group 139.
+The lattice parameters are a=3.85, c=12.6.
+parameters: z_a=0.36, z_x=0.18;

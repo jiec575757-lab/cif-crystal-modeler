@@ -1,0 +1,13 @@
+{
+  "formula": "SrTiO3",
+  "space_group": "Pm-3m",
+  "prototype": "perovskite",
+  "lattice": 3.905,
+  "constraints": {
+    "coordination": {
+      "Sr": 12,
+      "Ti": 6
+    },
+    "connectivity": "corner-sharing"
+  }
+}

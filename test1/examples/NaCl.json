@@ -1,0 +1,6 @@
+{
+  "formula": "NaCl",
+  "space_group": "Fm-3m",
+  "prototype": "rocksalt",
+  "lattice": {"a": 5.64}
+}

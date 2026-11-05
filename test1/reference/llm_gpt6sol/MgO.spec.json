@@ -1,0 +1,11 @@
+{
+  "name": "MgO",
+  "prototype": "Fm-3m rocksalt; Mg 4a, O 4b",
+  "representative_wyckoff": [
+    "4a",
+    "4b"
+  ],
+  "basis_fractional_coordinates": {"Mg(4a)": [0.0, 0.0, 0.0], "O(4b)": [0.5, 0.5, 0.5]},
+  "source": "independent derivation by designated gpt-6-sol subagent",
+  "experimental_data": false
+}

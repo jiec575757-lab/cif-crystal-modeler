@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cif-modeler"
+version = "1.0.0"
+description = "Text- and keyword-driven CIF modeling with evidence, parameters and structure visualization"
+readme = "PYTHON_LIBRARY.md"
+requires-python = ">=3.11"
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = [
+  "pymatgen==2025.10.7", "bibtexparser==1.4.3", "pyparsing>=3.2,<4",
+  "spglib>=2.6,<3", "numpy>=2.2,<3", "scipy>=1.15,<2", "pyxtal==1.1.2",
+  "ase>=3.26,<4", "requests>=2.32,<3", "scikit-learn==1.6.1", "joblib==1.4.2",
+  "pydantic>=2.10,<3", "matplotlib>=3.10,<4", "plotly>=5.24,<7", "Pillow>=10,<13",
+]
+
+[project.optional-dependencies]
+notebook = ["ipython>=8"]
+feedback = ["robocrys==0.2.13", "smact==4.0.2"]
+viewer = [
+  "crystal-toolkit==2025.12.16", "dash>=3,<4", "dash-mp-components==0.5.3rc3",
+  "ipython>=8,<10", "mp-api==0.45.13", "emmet-core==0.86.3",
+  "pymatgen-io-validation==0.1.2",
+]
+
+[project.scripts]
+cif-modeler = "cif_modeler.cli:main"
+
+[tool.setuptools]
+packages = ["cif_modeler"]
+include-package-data = false

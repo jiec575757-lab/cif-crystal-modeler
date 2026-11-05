@@ -1,0 +1,7 @@
+Chemical formula is NiAs. It has a nias structure in space group 194.
+The lattice parameters are a=3.62, c=5.03.
+role_elements: A=Ni, X=As;
+Coordination numbers are Ni=6.
+coordination_cutoffs: Ni=2.6;
+coordination_neighbors: Ni=As;
+The polyhedra are face-sharing.

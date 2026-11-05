@@ -1,0 +1,3 @@
+Chemical formula is MgAl2O4. It has a spinel structure in space group 227.
+The cubic lattice parameter is a=8.0832 Angstrom.
+parameters: u=0.261;

@@ -1,0 +1,11 @@
+{
+  "name": "CeO2",
+  "prototype": "Fm-3m fluorite; Ce 4a, O 8c",
+  "representative_wyckoff": [
+    "4a",
+    "8c"
+  ],
+  "basis_fractional_coordinates": {"Ce(4a)": [0.0, 0.0, 0.0], "O(8c)": [0.25, 0.25, 0.25]},
+  "source": "independent derivation by designated gpt-6-sol subagent",
+  "experimental_data": false
+}

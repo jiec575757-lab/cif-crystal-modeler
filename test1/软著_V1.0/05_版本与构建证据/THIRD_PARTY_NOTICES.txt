@@ -1,0 +1,228 @@
+CIF Builder bundled software notices
+
+Python 3.13.5: python.org official Windows x64 installer components.
+Python license: runtime/LICENSE.txt. Tcl/Tk license: runtime/tcl/*/license.terms.
+Microsoft VC runtime DLLs are included in the official Python components.
+Dependency license texts and metadata are retained in runtime/Lib/site-packages.
+Exact Windows wheel versions and hashes: app/requirements-windows-lock.txt.
+
+annotated-types 0.8.0
+  License metadata: runtime/Lib/site-packages/annotated_types-0.8.0.dist-info/METADATA
+ase 3.26.0
+  License metadata: runtime/Lib/site-packages/ase-3.26.0.dist-info/METADATA
+asttokens 3.0.2
+  License metadata: runtime/Lib/site-packages/asttokens-3.0.2.dist-info/METADATA
+bibtexparser 1.4.3
+  License metadata: runtime/Lib/site-packages/bibtexparser-1.4.3.dist-info/METADATA
+blake3 1.0.11
+  License metadata: runtime/Lib/site-packages/blake3-1.0.11.dist-info/METADATA
+blinker 1.9.0
+  License metadata: runtime/Lib/site-packages/blinker-1.9.0.dist-info/METADATA
+boto3 1.43.115
+  License metadata: runtime/Lib/site-packages/boto3-1.43.115.dist-info/METADATA
+botocore 1.43.115
+  License metadata: runtime/Lib/site-packages/botocore-1.43.115.dist-info/METADATA
+cachelib 0.17.0
+  License metadata: runtime/Lib/site-packages/cachelib-0.17.0.dist-info/METADATA
+certifi 2026.7.22
+  License metadata: runtime/Lib/site-packages/certifi-2026.7.22.dist-info/METADATA
+charset-normalizer 3.5.2
+  License metadata: runtime/Lib/site-packages/charset_normalizer-3.5.2.dist-info/METADATA
+click 8.5.0
+  License metadata: runtime/Lib/site-packages/click-8.5.0.dist-info/METADATA
+colorama 0.4.6
+  License metadata: runtime/Lib/site-packages/colorama-0.4.6.dist-info/METADATA
+contourpy 1.4.0
+  License metadata: runtime/Lib/site-packages/contourpy-1.4.0.dist-info/METADATA
+crystal_toolkit 2025.12.16
+  License metadata: runtime/Lib/site-packages/crystal_toolkit-2025.12.16.dist-info/METADATA
+cycler 0.12.1
+  License metadata: runtime/Lib/site-packages/cycler-0.12.1.dist-info/METADATA
+dash 3.4.0
+  License metadata: runtime/Lib/site-packages/dash-3.4.0.dist-info/METADATA
+dash_mp_components 0.5.3rc3
+  License metadata: runtime/Lib/site-packages/dash_mp_components-0.5.3rc3.dist-info/METADATA
+Deprecated 3.0.0
+  License metadata: runtime/Lib/site-packages/deprecated-3.0.0.dist-info/METADATA
+emmet-core 0.86.3
+  License metadata: runtime/Lib/site-packages/emmet_core-0.86.3.dist-info/METADATA
+executing 2.3.0
+  License metadata: runtime/Lib/site-packages/executing-2.3.0.dist-info/METADATA
+Flask 3.1.3
+  License metadata: runtime/Lib/site-packages/flask-3.1.3.dist-info/METADATA
+Flask-Caching 2.5.1
+  License metadata: runtime/Lib/site-packages/flask_caching-2.5.1.dist-info/METADATA
+fonttools 4.67.0
+  License metadata: runtime/Lib/site-packages/fonttools-4.67.0.dist-info/METADATA
+frozendict 2.4.7
+  License metadata: runtime/Lib/site-packages/frozendict-2.4.7.dist-info/METADATA
+idna 3.20
+  License metadata: runtime/Lib/site-packages/idna-3.20.dist-info/METADATA
+ImageIO 2.38.1
+  License metadata: runtime/Lib/site-packages/imageio-2.38.1.dist-info/METADATA
+importlib_metadata 9.0.1
+  License metadata: runtime/Lib/site-packages/importlib_metadata-9.0.1.dist-info/METADATA
+inflect 7.5.0
+  License metadata: runtime/Lib/site-packages/inflect-7.5.0.dist-info/METADATA
+ipython 9.17.1
+  License metadata: runtime/Lib/site-packages/ipython-9.17.1.dist-info/METADATA
+ipython_pygments_lexers 1.1.1
+  License metadata: runtime/Lib/site-packages/ipython_pygments_lexers-1.1.1.dist-info/METADATA
+itsdangerous 2.2.0
+  License metadata: runtime/Lib/site-packages/itsdangerous-2.2.0.dist-info/METADATA
+jedi 0.20.1
+  License metadata: runtime/Lib/site-packages/jedi-0.20.1.dist-info/METADATA
+Jinja2 3.1.6
+  License metadata: runtime/Lib/site-packages/jinja2-3.1.6.dist-info/METADATA
+jmespath 1.1.0
+  License metadata: runtime/Lib/site-packages/jmespath-1.1.0.dist-info/METADATA
+joblib 1.4.2
+  License metadata: runtime/Lib/site-packages/joblib-1.4.2.dist-info/METADATA
+kiwisolver 1.5.1
+  License metadata: runtime/Lib/site-packages/kiwisolver-1.5.1.dist-info/METADATA
+latexcodec 3.0.1
+  License metadata: runtime/Lib/site-packages/latexcodec-3.0.1.dist-info/METADATA
+lazy-loader 0.6
+  License metadata: runtime/Lib/site-packages/lazy_loader-0.6.dist-info/METADATA
+lxml 6.1.3
+  License metadata: runtime/Lib/site-packages/lxml-6.1.3.dist-info/METADATA
+MarkupSafe 3.0.4
+  License metadata: runtime/Lib/site-packages/markupsafe-3.0.4.dist-info/METADATA
+matplotlib 3.11.2
+  License metadata: runtime/Lib/site-packages/matplotlib-3.11.2.dist-info/METADATA
+matplotlib-inline 0.2.2
+  License metadata: runtime/Lib/site-packages/matplotlib_inline-0.2.2.dist-info/METADATA
+monty 2026.7.16
+  License metadata: runtime/Lib/site-packages/monty-2026.7.16.dist-info/METADATA
+more-itertools 11.2.1
+  License metadata: runtime/Lib/site-packages/more_itertools-11.2.1.dist-info/METADATA
+mp-api 0.45.13
+  License metadata: runtime/Lib/site-packages/mp_api-0.45.13.dist-info/METADATA
+mpmath 1.3.0
+  License metadata: runtime/Lib/site-packages/mpmath-1.3.0.dist-info/METADATA
+msgpack 1.2.3
+  License metadata: runtime/Lib/site-packages/msgpack-1.2.3.dist-info/METADATA
+narwhals 2.27.1
+  License metadata: runtime/Lib/site-packages/narwhals-2.27.1.dist-info/METADATA
+nest-asyncio 1.6.0
+  License metadata: runtime/Lib/site-packages/nest_asyncio-1.6.0.dist-info/METADATA
+networkx 3.7
+  License metadata: runtime/Lib/site-packages/networkx-3.7.dist-info/METADATA
+numpy 2.3.5
+  License metadata: runtime/Lib/site-packages/numpy-2.3.5.dist-info/METADATA
+orjson 3.13.0
+  License metadata: runtime/Lib/site-packages/orjson-3.13.0.dist-info/METADATA
+packaging 26.3
+  License metadata: runtime/Lib/site-packages/packaging-26.3.dist-info/METADATA
+palettable 3.3.3
+  License metadata: runtime/Lib/site-packages/palettable-3.3.3.dist-info/METADATA
+pandas 3.0.6
+  License metadata: runtime/Lib/site-packages/pandas-3.0.6.dist-info/METADATA
+parso 0.8.7
+  License metadata: runtime/Lib/site-packages/parso-0.8.7.dist-info/METADATA
+pillow 12.0.0
+  License metadata: runtime/Lib/site-packages/pillow-12.0.0.dist-info/METADATA
+plotly 5.24.1
+  License metadata: runtime/Lib/site-packages/plotly-5.24.1.dist-info/METADATA
+prompt_toolkit 3.0.53
+  License metadata: runtime/Lib/site-packages/prompt_toolkit-3.0.53.dist-info/METADATA
+psutil 7.2.2
+  License metadata: runtime/Lib/site-packages/psutil-7.2.2.dist-info/METADATA
+PubChemPy 1.0.5
+  License metadata: runtime/Lib/site-packages/pubchempy-1.0.5.dist-info/METADATA
+pure_eval 0.2.4
+  License metadata: runtime/Lib/site-packages/pure_eval-0.2.4.dist-info/METADATA
+pybtex 0.26.1
+  License metadata: runtime/Lib/site-packages/pybtex-0.26.1.dist-info/METADATA
+pydantic 2.13.5
+  License metadata: runtime/Lib/site-packages/pydantic-2.13.5.dist-info/METADATA
+pydantic-settings 2.6.1
+  License metadata: runtime/Lib/site-packages/pydantic_settings-2.6.1.dist-info/METADATA
+pydantic_core 2.46.5
+  License metadata: runtime/Lib/site-packages/pydantic_core-2.46.5.dist-info/METADATA
+Pygments 2.21.0
+  License metadata: runtime/Lib/site-packages/pygments-2.21.0.dist-info/METADATA
+pymatgen 2025.10.7
+  License metadata: runtime/Lib/site-packages/pymatgen-2025.10.7.dist-info/METADATA
+pymatgen-io-validation 0.1.2
+  License metadata: runtime/Lib/site-packages/pymatgen_io_validation-0.1.2.dist-info/METADATA
+pyocse 0.1.6
+  License metadata: runtime/Lib/site-packages/pyocse-0.1.6.dist-info/METADATA
+pyparsing 3.2.5
+  License metadata: runtime/Lib/site-packages/pyparsing-3.2.5.dist-info/METADATA
+python-dateutil 2.9.0.post0
+  License metadata: runtime/Lib/site-packages/python_dateutil-2.9.0.post0.dist-info/METADATA
+python-dotenv 1.2.4
+  License metadata: runtime/Lib/site-packages/python_dotenv-1.2.4.dist-info/METADATA
+pyxtal 1.1.2
+  License metadata: runtime/Lib/site-packages/pyxtal-1.1.2.dist-info/METADATA
+PyYAML 6.0.3
+  License metadata: runtime/Lib/site-packages/pyyaml-6.0.3.dist-info/METADATA
+requests 2.34.2
+  License metadata: runtime/Lib/site-packages/requests-2.34.2.dist-info/METADATA
+retrying 1.4.2
+  License metadata: runtime/Lib/site-packages/retrying-1.4.2.dist-info/METADATA
+ruamel.yaml 0.19.1
+  License metadata: runtime/Lib/site-packages/ruamel_yaml-0.19.1.dist-info/METADATA
+s3transfer 0.19.3
+  License metadata: runtime/Lib/site-packages/s3transfer-0.19.3.dist-info/METADATA
+scikit-image 0.25.0
+  License metadata: runtime/Lib/site-packages/scikit_image-0.25.0.dist-info/METADATA
+scikit-learn 1.6.1
+  License metadata: runtime/Lib/site-packages/scikit_learn-1.6.1.dist-info/METADATA
+scipy 1.16.3
+  License metadata: runtime/Lib/site-packages/scipy-1.16.3.dist-info/METADATA
+setuptools 84.2.0
+  License metadata: runtime/Lib/site-packages/setuptools-84.2.0.dist-info/METADATA
+shapely 2.2.0
+  License metadata: runtime/Lib/site-packages/shapely-2.2.0.dist-info/METADATA
+six 1.17.0
+  License metadata: runtime/Lib/site-packages/six-1.17.0.dist-info/METADATA
+smart_open 8.0.4
+  License metadata: runtime/Lib/site-packages/smart_open-8.0.4.dist-info/METADATA
+spglib 2.6.0
+  License metadata: runtime/Lib/site-packages/spglib-2.6.0.dist-info/METADATA
+stack-data 0.6.3
+  License metadata: runtime/Lib/site-packages/stack_data-0.6.3.dist-info/METADATA
+sympy 1.14.0
+  License metadata: runtime/Lib/site-packages/sympy-1.14.0.dist-info/METADATA
+tabulate 0.10.0
+  License metadata: runtime/Lib/site-packages/tabulate-0.10.0.dist-info/METADATA
+tenacity 9.2.1
+  License metadata: runtime/Lib/site-packages/tenacity-9.2.1.dist-info/METADATA
+threadpoolctl 3.7.0
+  License metadata: runtime/Lib/site-packages/threadpoolctl-3.7.0.dist-info/METADATA
+tifffile 2026.10.15
+  License metadata: runtime/Lib/site-packages/tifffile-2026.10.15.dist-info/METADATA
+toml 0.10.2
+  License metadata: runtime/Lib/site-packages/toml-0.10.2.dist-info/METADATA
+tqdm 4.70.1
+  License metadata: runtime/Lib/site-packages/tqdm-4.70.1.dist-info/METADATA
+traitlets 5.16.1
+  License metadata: runtime/Lib/site-packages/traitlets-5.16.1.dist-info/METADATA
+typeguard 4.6.0
+  License metadata: runtime/Lib/site-packages/typeguard-4.6.0.dist-info/METADATA
+typing-inspection 0.4.4
+  License metadata: runtime/Lib/site-packages/typing_inspection-0.4.4.dist-info/METADATA
+typing_extensions 4.16.0
+  License metadata: runtime/Lib/site-packages/typing_extensions-4.16.0.dist-info/METADATA
+tzdata 2026.5
+  License metadata: runtime/Lib/site-packages/tzdata-2026.5.dist-info/METADATA
+uncertainties 3.2.3
+  License metadata: runtime/Lib/site-packages/uncertainties-3.2.3.dist-info/METADATA
+urllib3 2.8.0
+  License metadata: runtime/Lib/site-packages/urllib3-2.8.0.dist-info/METADATA
+vasprun-xml 1.0.4
+  License metadata: runtime/Lib/site-packages/vasprun_xml-1.0.4.dist-info/METADATA
+wcwidth 0.9.3
+  License metadata: runtime/Lib/site-packages/wcwidth-0.9.3.dist-info/METADATA
+webcolors 25.10.0
+  License metadata: runtime/Lib/site-packages/webcolors-25.10.0.dist-info/METADATA
+Werkzeug 3.1.9
+  License metadata: runtime/Lib/site-packages/werkzeug-3.1.9.dist-info/METADATA
+wrapt 2.5.1
+  License metadata: runtime/Lib/site-packages/wrapt-2.5.1.dist-info/METADATA
+xmltodict 1.0.4
+  License metadata: runtime/Lib/site-packages/xmltodict-1.0.4.dist-info/METADATA
+zipp 4.1.1
+  License metadata: runtime/Lib/site-packages/zipp-4.1.1.dist-info/METADATA

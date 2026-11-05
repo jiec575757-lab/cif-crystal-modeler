@@ -1,0 +1,3 @@
+Chemical formula is TiNiSn. It has a half heusler structure in space group 216.
+The cubic lattice parameter is a=6.1100 Angstrom.
+role_elements: A=Ti, B=Ni, X=Sn;

@@ -1,0 +1,12 @@
+{
+  "formula": "NaCl",
+  "space_group": "Fm-3m",
+  "prototype": "rocksalt",
+  "lattice": 5.64,
+  "constraints": {
+    "coordination": {
+      "Na": 6,
+      "Cl": 6
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "warnings": [
+    "lattice was not supplied; using prototype example a=b=c=8.0000 Angstrom"
+  ],
+  "checks": {
+    "formula_expected": "MnO6SbSr2",
+    "formula_actual": "MnO6SbSr2",
+    "formula_match": true,
+    "space_group_requested": "Fm-3m",
+    "space_group_detected": "Fm-3m",
+    "space_group_number_detected": 225,
+    "space_group_match": true,
+    "site_count": 40,
+    "composition": {
+      "Sr": 8.0,
+      "Mn": 4.0,
+      "Sb": 4.0,
+      "O": 24.0
+    },
+    "cell": {
+      "a": 8.0,
+      "b": 8.0,
+      "c": 8.0,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0,
+      "volume": 512.0
+    },
+    "nearest_shells": {
+      "Mn": {
+        "O": {
+          "count": 6,
+          "distance": 2.0
+        }
+      },
+      "O": {
+        "Sb": {
+          "count": 1,
+          "distance": 2.0
+        },
+        "Mn": {
+          "count": 1,
+          "distance": 2.0
+        }
+      },
+      "Sb": {
+        "O": {
+          "count": 6,
+          "distance": 2.0
+        }
+      },
+      "Sr": {
+        "O": {
+          "count": 12,
+          "distance": 2.828427
+        }
+      }
+    },
+    "constraint_checks": {
+      "coordination": {
+        "Sr": {
+          "expected": 12,
+          "actual": 12,
+          "match": true
+        },
+        "Mn": {
+          "expected": 6,
+          "actual": 6,
+          "match": true
+        },
+        "Sb": {
+          "expected": 6,
+          "actual": 6,
+          "match": true
+        }
+      },
+      "connectivity": {
+        "requested": "corner-sharing",
+        "oxygen_nearest_shell": {
+          "Sb": {
+            "count": 1,
+            "distance": 2.0
+          },
+          "Mn": {
+            "count": 1,
+            "distance": 2.0
+          }
+        },
+        "corner_bridge_match": true
+      },
+      "ordering": "rock-salt ordered B-site",
+      "tilt": "none"
+    },
+    "round_trip": {
+      "formula_match": true,
+      "space_group_match": true,
+      "site_count": 40
+    }
+  },
+  "spec": {
+    "formula": "Sr2MnSbO6",
+    "space_group": "Fm-3m",
+    "prototype": "double_perovskite",
+    "lattice": {
+      "a": 8.0,
+      "b": 8.0,
+      "c": 8.0,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0
+    },
+    "constraints": {
+      "coordination": {
+        "Sr": 12,
+        "Mn": 6,
+        "Sb": 6
+      },
+      "connectivity": "corner-sharing",
+      "ordering": "rock-salt ordered B-site",
+      "tilt": "none"
+    },
+    "description": "Sr2MnSbO6 is Double perovskite (rock-salt ordered B-site) structured and crystallizes in the cubic Fm-3m space group (No. 225). In the rock-salt ordered double-perovskite arrangement, Sr occupies the 12-coordinate cuboctahedral A-site, while Mn and Sb alternate on octahedral B-sites. Each MnO6 octahedron shares all six corners with SbO6 octahedra, and each SbO6 shares corners with MnO6, forming a three-dimensional corner-sharing network. SrO12 cuboctahedra fill the cavities between these octahedra, bonding to oxygen atoms that bridge Mn-O-Sb linkages. The symmetry implies no octahedral tilting and fully ordered B-site occupancy.",
+    "sites": [
+      {
+        "label": "SrA",
+        "element": "Sr",
+        "frac_coords": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "wyckoff": "8c",
+        "role": "A",
+        "occupancy": 1.0
+      },
+      {
+        "label": "MnB1",
+        "element": "Mn",
+        "frac_coords": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wyckoff": "4a",
+        "role": "B1",
+        "occupancy": 1.0
+      },
+      {
+        "label": "SbB2",
+        "element": "Sb",
+        "frac_coords": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "wyckoff": "4b",
+        "role": "B2",
+        "occupancy": 1.0
+      },
+      {
+        "label": "OX",
+        "element": "O",
+        "frac_coords": [
+          0.25,
+          0.0,
+          0.0
+        ],
+        "wyckoff": "24e",
+        "role": "X",
+        "occupancy": 1.0
+      }
+    ]
+  }
+}

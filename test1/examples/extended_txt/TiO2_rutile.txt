@@ -1,0 +1,7 @@
+Chemical formula is TiO2. It has a rutile structure in space group 136.
+The lattice parameters are a=4.594, c=2.959.
+parameters: u=0.305;
+Coordination numbers are Ti=6.
+coordination_cutoffs: Ti=2.2;
+coordination_neighbors: Ti=O;
+The polyhedra are corner-sharing+edge-sharing.

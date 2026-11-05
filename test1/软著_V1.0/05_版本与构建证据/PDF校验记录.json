@@ -1,0 +1,759 @@
+{
+  "renderer": "/usr/bin/pdftoppm (system Poppler)",
+  "bundled_renderer": "not used; GLIBC_2.38 unavailable on this system",
+  "render_workspace": "/data/zcy/cif_softcopyright_20261104_softcopyright_v1_0_build/verification",
+  "pdfs": [
+    {
+      "file": "02_源程序鉴别材料.pdf",
+      "pages": 60,
+      "size_bytes": 356529,
+      "sha256": "730cf1e088fbb92477b1e48057edc94f91e1351807cbe8e3a10fdb0889ea17c1",
+      "all_pages_rendered": true,
+      "text_and_bounds_verified": true,
+      "all_page_contact_sheets_visually_checked": true,
+      "representative_full_page_checks": [
+        2
+      ],
+      "page_statistics": [
+        {
+          "page": 1,
+          "extracted_nonempty_lines": 64,
+          "characters": 3708,
+          "body_nonempty_display_lines": 59
+        },
+        {
+          "page": 2,
+          "extracted_nonempty_lines": 71,
+          "characters": 3978,
+          "body_nonempty_display_lines": 66
+        },
+        {
+          "page": 3,
+          "extracted_nonempty_lines": 57,
+          "characters": 2822,
+          "body_nonempty_display_lines": 52
+        },
+        {
+          "page": 4,
+          "extracted_nonempty_lines": 59,
+          "characters": 3335,
+          "body_nonempty_display_lines": 54
+        },
+        {
+          "page": 5,
+          "extracted_nonempty_lines": 66,
+          "characters": 4373,
+          "body_nonempty_display_lines": 61
+        },
+        {
+          "page": 6,
+          "extracted_nonempty_lines": 62,
+          "characters": 4005,
+          "body_nonempty_display_lines": 57
+        },
+        {
+          "page": 7,
+          "extracted_nonempty_lines": 60,
+          "characters": 3180,
+          "body_nonempty_display_lines": 55
+        },
+        {
+          "page": 8,
+          "extracted_nonempty_lines": 60,
+          "characters": 3314,
+          "body_nonempty_display_lines": 55
+        },
+        {
+          "page": 9,
+          "extracted_nonempty_lines": 69,
+          "characters": 4085,
+          "body_nonempty_display_lines": 64
+        },
+        {
+          "page": 10,
+          "extracted_nonempty_lines": 59,
+          "characters": 3290,
+          "body_nonempty_display_lines": 54
+        },
+        {
+          "page": 11,
+          "extracted_nonempty_lines": 62,
+          "characters": 3733,
+          "body_nonempty_display_lines": 57
+        },
+        {
+          "page": 12,
+          "extracted_nonempty_lines": 63,
+          "characters": 3786,
+          "body_nonempty_display_lines": 58
+        },
+        {
+          "page": 13,
+          "extracted_nonempty_lines": 69,
+          "characters": 4709,
+          "body_nonempty_display_lines": 64
+        },
+        {
+          "page": 14,
+          "extracted_nonempty_lines": 66,
+          "characters": 4279,
+          "body_nonempty_display_lines": 61
+        },
+        {
+          "page": 15,
+          "extracted_nonempty_lines": 63,
+          "characters": 3269,
+          "body_nonempty_display_lines": 58
+        },
+        {
+          "page": 16,
+          "extracted_nonempty_lines": 61,
+          "characters": 3365,
+          "body_nonempty_display_lines": 56
+        },
+        {
+          "page": 17,
+          "extracted_nonempty_lines": 72,
+          "characters": 4419,
+          "body_nonempty_display_lines": 67
+        },
+        {
+          "page": 18,
+          "extracted_nonempty_lines": 66,
+          "characters": 4013,
+          "body_nonempty_display_lines": 61
+        },
+        {
+          "page": 19,
+          "extracted_nonempty_lines": 64,
+          "characters": 3874,
+          "body_nonempty_display_lines": 59
+        },
+        {
+          "page": 20,
+          "extracted_nonempty_lines": 59,
+          "characters": 3429,
+          "body_nonempty_display_lines": 54
+        },
+        {
+          "page": 21,
+          "extracted_nonempty_lines": 57,
+          "characters": 3156,
+          "body_nonempty_display_lines": 52
+        },
+        {
+          "page": 22,
+          "extracted_nonempty_lines": 57,
+          "characters": 3530,
+          "body_nonempty_display_lines": 52
+        },
+        {
+          "page": 23,
+          "extracted_nonempty_lines": 61,
+          "characters": 3382,
+          "body_nonempty_display_lines": 56
+        },
+        {
+          "page": 24,
+          "extracted_nonempty_lines": 62,
+          "characters": 3659,
+          "body_nonempty_display_lines": 57
+        },
+        {
+          "page": 25,
+          "extracted_nonempty_lines": 55,
+          "characters": 2916,
+          "body_nonempty_display_lines": 50
+        },
+        {
+          "page": 26,
+          "extracted_nonempty_lines": 55,
+          "characters": 3045,
+          "body_nonempty_display_lines": 50
+        },
+        {
+          "page": 27,
+          "extracted_nonempty_lines": 59,
+          "characters": 3635,
+          "body_nonempty_display_lines": 54
+        },
+        {
+          "page": 28,
+          "extracted_nonempty_lines": 63,
+          "characters": 3905,
+          "body_nonempty_display_lines": 58
+        },
+        {
+          "page": 29,
+          "extracted_nonempty_lines": 66,
+          "characters": 3855,
+          "body_nonempty_display_lines": 61
+        },
+        {
+          "page": 30,
+          "extracted_nonempty_lines": 70,
+          "characters": 4422,
+          "body_nonempty_display_lines": 65
+        },
+        {
+          "page": 31,
+          "extracted_nonempty_lines": 61,
+          "characters": 3486,
+          "body_nonempty_display_lines": 56
+        },
+        {
+          "page": 32,
+          "extracted_nonempty_lines": 56,
+          "characters": 3003,
+          "body_nonempty_display_lines": 51
+        },
+        {
+          "page": 33,
+          "extracted_nonempty_lines": 56,
+          "characters": 3060,
+          "body_nonempty_display_lines": 51
+        },
+        {
+          "page": 34,
+          "extracted_nonempty_lines": 59,
+          "characters": 3127,
+          "body_nonempty_display_lines": 54
+        },
+        {
+          "page": 35,
+          "extracted_nonempty_lines": 61,
+          "characters": 3775,
+          "body_nonempty_display_lines": 56
+        },
+        {
+          "page": 36,
+          "extracted_nonempty_lines": 55,
+          "characters": 3632,
+          "body_nonempty_display_lines": 50
+        },
+        {
+          "page": 37,
+          "extracted_nonempty_lines": 56,
+          "characters": 3203,
+          "body_nonempty_display_lines": 51
+        },
+        {
+          "page": 38,
+          "extracted_nonempty_lines": 67,
+          "characters": 3867,
+          "body_nonempty_display_lines": 62
+        },
+        {
+          "page": 39,
+          "extracted_nonempty_lines": 58,
+          "characters": 3296,
+          "body_nonempty_display_lines": 53
+        },
+        {
+          "page": 40,
+          "extracted_nonempty_lines": 65,
+          "characters": 4048,
+          "body_nonempty_display_lines": 60
+        },
+        {
+          "page": 41,
+          "extracted_nonempty_lines": 67,
+          "characters": 3511,
+          "body_nonempty_display_lines": 62
+        },
+        {
+          "page": 42,
+          "extracted_nonempty_lines": 66,
+          "characters": 4264,
+          "body_nonempty_display_lines": 61
+        },
+        {
+          "page": 43,
+          "extracted_nonempty_lines": 62,
+          "characters": 3460,
+          "body_nonempty_display_lines": 57
+        },
+        {
+          "page": 44,
+          "extracted_nonempty_lines": 58,
+          "characters": 3468,
+          "body_nonempty_display_lines": 53
+        },
+        {
+          "page": 45,
+          "extracted_nonempty_lines": 58,
+          "characters": 3210,
+          "body_nonempty_display_lines": 53
+        },
+        {
+          "page": 46,
+          "extracted_nonempty_lines": 68,
+          "characters": 4232,
+          "body_nonempty_display_lines": 63
+        },
+        {
+          "page": 47,
+          "extracted_nonempty_lines": 61,
+          "characters": 3520,
+          "body_nonempty_display_lines": 56
+        },
+        {
+          "page": 48,
+          "extracted_nonempty_lines": 59,
+          "characters": 2681,
+          "body_nonempty_display_lines": 54
+        },
+        {
+          "page": 49,
+          "extracted_nonempty_lines": 66,
+          "characters": 3324,
+          "body_nonempty_display_lines": 61
+        },
+        {
+          "page": 50,
+          "extracted_nonempty_lines": 56,
+          "characters": 2539,
+          "body_nonempty_display_lines": 51
+        },
+        {
+          "page": 51,
+          "extracted_nonempty_lines": 57,
+          "characters": 2462,
+          "body_nonempty_display_lines": 52
+        },
+        {
+          "page": 52,
+          "extracted_nonempty_lines": 56,
+          "characters": 3368,
+          "body_nonempty_display_lines": 51
+        },
+        {
+          "page": 53,
+          "extracted_nonempty_lines": 60,
+          "characters": 3783,
+          "body_nonempty_display_lines": 55
+        },
+        {
+          "page": 54,
+          "extracted_nonempty_lines": 58,
+          "characters": 3310,
+          "body_nonempty_display_lines": 53
+        },
+        {
+          "page": 55,
+          "extracted_nonempty_lines": 61,
+          "characters": 3340,
+          "body_nonempty_display_lines": 56
+        },
+        {
+          "page": 56,
+          "extracted_nonempty_lines": 59,
+          "characters": 3445,
+          "body_nonempty_display_lines": 54
+        },
+        {
+          "page": 57,
+          "extracted_nonempty_lines": 62,
+          "characters": 3746,
+          "body_nonempty_display_lines": 57
+        },
+        {
+          "page": 58,
+          "extracted_nonempty_lines": 60,
+          "characters": 3486,
+          "body_nonempty_display_lines": 55
+        },
+        {
+          "page": 59,
+          "extracted_nonempty_lines": 55,
+          "characters": 3169,
+          "body_nonempty_display_lines": 50
+        },
+        {
+          "page": 60,
+          "extracted_nonempty_lines": 61,
+          "characters": 3160,
+          "body_nonempty_display_lines": 56
+        }
+      ]
+    },
+    {
+      "file": "03_软件使用说明书.pdf",
+      "pages": 60,
+      "size_bytes": 1647965,
+      "sha256": "a29fdcb9ad1be4da4d6183079ea0ce16e9634066ccf0371f02de2b78ac574d87",
+      "all_pages_rendered": true,
+      "text_and_bounds_verified": true,
+      "all_page_contact_sheets_visually_checked": true,
+      "representative_full_page_checks": [
+        45,
+        52
+      ],
+      "page_statistics": [
+        {
+          "page": 1,
+          "extracted_nonempty_lines": 35,
+          "characters": 633,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 2,
+          "extracted_nonempty_lines": 36,
+          "characters": 508,
+          "body_nonempty_display_lines": 32
+        },
+        {
+          "page": 3,
+          "extracted_nonempty_lines": 36,
+          "characters": 485,
+          "body_nonempty_display_lines": 32
+        },
+        {
+          "page": 4,
+          "extracted_nonempty_lines": 36,
+          "characters": 581,
+          "body_nonempty_display_lines": 32
+        },
+        {
+          "page": 5,
+          "extracted_nonempty_lines": 34,
+          "characters": 668,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 6,
+          "extracted_nonempty_lines": 35,
+          "characters": 678,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 7,
+          "extracted_nonempty_lines": 34,
+          "characters": 614,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 8,
+          "extracted_nonempty_lines": 35,
+          "characters": 547,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 9,
+          "extracted_nonempty_lines": 34,
+          "characters": 620,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 10,
+          "extracted_nonempty_lines": 35,
+          "characters": 567,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 11,
+          "extracted_nonempty_lines": 34,
+          "characters": 577,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 12,
+          "extracted_nonempty_lines": 35,
+          "characters": 632,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 13,
+          "extracted_nonempty_lines": 34,
+          "characters": 569,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 14,
+          "extracted_nonempty_lines": 34,
+          "characters": 576,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 15,
+          "extracted_nonempty_lines": 34,
+          "characters": 603,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 16,
+          "extracted_nonempty_lines": 34,
+          "characters": 584,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 17,
+          "extracted_nonempty_lines": 34,
+          "characters": 583,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 18,
+          "extracted_nonempty_lines": 34,
+          "characters": 548,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 19,
+          "extracted_nonempty_lines": 34,
+          "characters": 550,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 20,
+          "extracted_nonempty_lines": 34,
+          "characters": 564,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 21,
+          "extracted_nonempty_lines": 34,
+          "characters": 558,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 22,
+          "extracted_nonempty_lines": 34,
+          "characters": 577,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 23,
+          "extracted_nonempty_lines": 34,
+          "characters": 566,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 24,
+          "extracted_nonempty_lines": 34,
+          "characters": 565,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 25,
+          "extracted_nonempty_lines": 35,
+          "characters": 609,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 26,
+          "extracted_nonempty_lines": 34,
+          "characters": 586,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 27,
+          "extracted_nonempty_lines": 34,
+          "characters": 590,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 28,
+          "extracted_nonempty_lines": 34,
+          "characters": 542,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 29,
+          "extracted_nonempty_lines": 34,
+          "characters": 595,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 30,
+          "extracted_nonempty_lines": 34,
+          "characters": 530,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 31,
+          "extracted_nonempty_lines": 35,
+          "characters": 530,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 32,
+          "extracted_nonempty_lines": 35,
+          "characters": 575,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 33,
+          "extracted_nonempty_lines": 35,
+          "characters": 553,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 34,
+          "extracted_nonempty_lines": 35,
+          "characters": 611,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 35,
+          "extracted_nonempty_lines": 35,
+          "characters": 563,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 36,
+          "extracted_nonempty_lines": 35,
+          "characters": 572,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 37,
+          "extracted_nonempty_lines": 35,
+          "characters": 569,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 38,
+          "extracted_nonempty_lines": 34,
+          "characters": 544,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 39,
+          "extracted_nonempty_lines": 34,
+          "characters": 552,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 40,
+          "extracted_nonempty_lines": 34,
+          "characters": 565,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 41,
+          "extracted_nonempty_lines": 34,
+          "characters": 605,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 42,
+          "extracted_nonempty_lines": 34,
+          "characters": 630,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 43,
+          "extracted_nonempty_lines": 34,
+          "characters": 560,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 44,
+          "extracted_nonempty_lines": 35,
+          "characters": 578,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 45,
+          "extracted_nonempty_lines": 35,
+          "characters": 565,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 46,
+          "extracted_nonempty_lines": 35,
+          "characters": 549,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 47,
+          "extracted_nonempty_lines": 34,
+          "characters": 514,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 48,
+          "extracted_nonempty_lines": 34,
+          "characters": 513,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 49,
+          "extracted_nonempty_lines": 34,
+          "characters": 614,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 50,
+          "extracted_nonempty_lines": 34,
+          "characters": 643,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 51,
+          "extracted_nonempty_lines": 34,
+          "characters": 672,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 52,
+          "extracted_nonempty_lines": 34,
+          "characters": 801,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 53,
+          "extracted_nonempty_lines": 34,
+          "characters": 656,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 54,
+          "extracted_nonempty_lines": 34,
+          "characters": 629,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 55,
+          "extracted_nonempty_lines": 34,
+          "characters": 588,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 56,
+          "extracted_nonempty_lines": 34,
+          "characters": 544,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 57,
+          "extracted_nonempty_lines": 34,
+          "characters": 571,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 58,
+          "extracted_nonempty_lines": 34,
+          "characters": 668,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 59,
+          "extracted_nonempty_lines": 34,
+          "characters": 601,
+          "body_nonempty_display_lines": 30
+        },
+        {
+          "page": 60,
+          "extracted_nonempty_lines": 34,
+          "characters": 580,
+          "body_nonempty_display_lines": 30
+        }
+      ]
+    }
+  ],
+  "source_original_lines_per_page_minimum": 50,
+  "manual_body_display_lines_minimum": 30,
+  "fonts_and_glyphs_verified": true
+}

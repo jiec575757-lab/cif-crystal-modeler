@@ -1,0 +1,7 @@
+Chemical formula is Al2O3. It has a corundum structure in space group 167.
+The lattice parameters are a=4.759, c=12.991.
+parameters: z=0.3522, x=0.306;
+Coordination numbers are Al=6.
+coordination_cutoffs: Al=2.1;
+coordination_neighbors: Al=O;
+The polyhedra are face-sharing.

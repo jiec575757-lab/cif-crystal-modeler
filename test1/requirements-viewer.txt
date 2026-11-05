@@ -1,0 +1,10 @@
+# Interactive Crystal Toolkit viewer (Python 3.11+); core exports work without it.
+crystal-toolkit==2025.12.16
+dash>=3,<4
+dash-mp-components==0.5.3rc3
+# Crystal Toolkit imports IPython even outside notebooks. Keep its MP
+# dependencies compatible with the core pymatgen==2025.10.7 distribution.
+ipython>=8,<10
+mp-api==0.45.13
+emmet-core==0.86.3
+pymatgen-io-validation==0.1.2

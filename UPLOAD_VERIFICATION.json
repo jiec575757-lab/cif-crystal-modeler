@@ -1,0 +1,46 @@
+{
+  "version": "V1.0",
+  "python_syntax": {
+    "passed": 152,
+    "errors": []
+  },
+  "copied_files": 417,
+  "byte_identical_source_copies": 392,
+  "expected_copy_modifications": 26,
+  "windows_assets": [
+    {
+      "name": "CIFBuilder-V1.0-Windows-x64-Setup.exe",
+      "size_bytes": 116672616,
+      "sha256": "f5680add38a422f251016ef48c9c5369d7655481cc19dca1d4bf6de7f1eac0c8"
+    },
+    {
+      "name": "CIFBuilder-V1.0-Windows-x64-Portable.zip",
+      "size_bytes": 186076839,
+      "sha256": "c7b419e151c2417a981f7f72e82722b274cdc8969071e0ecf7fd8283eaad4f7a"
+    }
+  ],
+  "portable_app_credential_scan": {
+    "checked_text_files": 66,
+    "findings": []
+  },
+  "large_file_limit": {
+    "max_git_file_bytes": 5165819,
+    "no_file_exceeds_100_MiB": true
+  },
+  "original_release_not_rebuilt": true,
+  "native_windows_tested": false,
+  "upload_copy_smoke_test": {
+    "command": "python -m pytest -q tests/test_site_consistency.py tests/test_symmetry_export.py tests/test_python_library.py::test_generation_uses_public_api_and_returns_final_cif_and_displays tests/test_python_library.py::test_full_cif_and_visual_options_are_exposed_by_the_library",
+    "working_directory": "test1",
+    "result": "90 passed",
+    "elapsed_seconds": 37.95,
+    "scope": "Software behavior, geometry checks, final CIF readback, public Python API and display export; not structure prediction accuracy."
+  },
+  "python_wheel": {
+    "filename": "cif_modeler-1.0.0-py3-none-any.whl",
+    "size_bytes": 5454946,
+    "sha256": "cf62938e3ae216d8646dcd2695a988ffebbd4e61cd821e3f489f52082a803e79",
+    "build": "passed",
+    "installed_import_and_parse": "passed (Sr2MnSbO6; space group 225)"
+  }
+}

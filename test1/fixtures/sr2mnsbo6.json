@@ -1,0 +1,16 @@
+{
+  "formula": "Sr2MnSbO6",
+  "space_group": "Fm-3m",
+  "prototype": "double_perovskite",
+  "lattice": 8.0,
+  "constraints": {
+    "coordination": {
+      "Sr": 12,
+      "Mn": 6,
+      "Sb": 6
+    },
+    "connectivity": "corner-sharing",
+    "ordering": "rock-salt ordered B-site",
+    "tilt": "none"
+  }
+}

@@ -1,0 +1,1315 @@
+{
+  "outputs": [
+    {
+      "file": "02_源程序鉴别材料.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "complete_source_page": 1,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 59,
+          "body_font_size": 8.2,
+          "minimum_y": 145.39,
+          "files": [
+            "run_cif.py"
+          ]
+        },
+        {
+          "page": 2,
+          "complete_source_page": 2,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 66,
+          "body_font_size": 8.2,
+          "minimum_y": 73.64,
+          "files": [
+            "run_cif.py"
+          ]
+        },
+        {
+          "page": 3,
+          "complete_source_page": 3,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 52,
+          "body_font_size": 8.2,
+          "minimum_y": 217.14,
+          "files": [
+            "run_cif.py",
+            "cif_modeler/__init__.py",
+            "cif_modeler/api.py"
+          ]
+        },
+        {
+          "page": 4,
+          "complete_source_page": 4,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 54,
+          "body_font_size": 8.2,
+          "minimum_y": 196.64,
+          "files": [
+            "cif_modeler/api.py"
+          ]
+        },
+        {
+          "page": 5,
+          "complete_source_page": 5,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 61,
+          "body_font_size": 8.2,
+          "minimum_y": 124.89,
+          "files": [
+            "cif_modeler/api.py"
+          ]
+        },
+        {
+          "page": 6,
+          "complete_source_page": 6,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 57,
+          "body_font_size": 8.2,
+          "minimum_y": 165.89,
+          "files": [
+            "cif_modeler/api.py"
+          ]
+        },
+        {
+          "page": 7,
+          "complete_source_page": 7,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 55,
+          "body_font_size": 8.2,
+          "minimum_y": 186.39,
+          "files": [
+            "cif_modeler/api.py",
+            "modeling_input.py"
+          ]
+        },
+        {
+          "page": 8,
+          "complete_source_page": 8,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 55,
+          "body_font_size": 8.2,
+          "minimum_y": 186.39,
+          "files": [
+            "modeling_input.py"
+          ]
+        },
+        {
+          "page": 9,
+          "complete_source_page": 9,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 64,
+          "body_font_size": 8.2,
+          "minimum_y": 94.14,
+          "files": [
+            "modeling_input.py"
+          ]
+        },
+        {
+          "page": 10,
+          "complete_source_page": 10,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 54,
+          "body_font_size": 8.2,
+          "minimum_y": 196.64,
+          "files": [
+            "modeling_input.py"
+          ]
+        },
+        {
+          "page": 11,
+          "complete_source_page": 11,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 57,
+          "body_font_size": 8.2,
+          "minimum_y": 165.89,
+          "files": [
+            "modeling_input.py"
+          ]
+        },
+        {
+          "page": 12,
+          "complete_source_page": 12,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 58,
+          "body_font_size": 8.2,
+          "minimum_y": 155.64,
+          "files": [
+            "modeling_input.py"
+          ]
+        },
+        {
+          "page": 13,
+          "complete_source_page": 13,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 64,
+          "body_font_size": 8.2,
+          "minimum_y": 94.14,
+          "files": [
+            "modeling_input.py"
+          ]
+        },
+        {
+          "page": 14,
+          "complete_source_page": 14,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 61,
+          "body_font_size": 8.2,
+          "minimum_y": 124.89,
+          "files": [
+            "modeling_input.py"
+          ]
+        },
+        {
+          "page": 15,
+          "complete_source_page": 15,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 58,
+          "body_font_size": 8.2,
+          "minimum_y": 155.64,
+          "files": [
+            "modeling_input.py",
+            "input_reading.py"
+          ]
+        },
+        {
+          "page": 16,
+          "complete_source_page": 16,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 56,
+          "body_font_size": 8.2,
+          "minimum_y": 176.14,
+          "files": [
+            "input_reading.py"
+          ]
+        },
+        {
+          "page": 17,
+          "complete_source_page": 17,
+          "actual_nonempty_source_lines": 51,
+          "body_nonempty_display_lines": 67,
+          "body_font_size": 8.2,
+          "minimum_y": 63.39,
+          "files": [
+            "input_reading.py"
+          ]
+        },
+        {
+          "page": 18,
+          "complete_source_page": 18,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 61,
+          "body_font_size": 8.2,
+          "minimum_y": 124.89,
+          "files": [
+            "input_reading.py"
+          ]
+        },
+        {
+          "page": 19,
+          "complete_source_page": 19,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 59,
+          "body_font_size": 8.2,
+          "minimum_y": 145.39,
+          "files": [
+            "input_reading.py"
+          ]
+        },
+        {
+          "page": 20,
+          "complete_source_page": 20,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 54,
+          "body_font_size": 8.2,
+          "minimum_y": 196.64,
+          "files": [
+            "input_reading.py",
+            "text_normalization.py"
+          ]
+        },
+        {
+          "page": 21,
+          "complete_source_page": 21,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 52,
+          "body_font_size": 8.2,
+          "minimum_y": 217.14,
+          "files": [
+            "text_normalization.py",
+            "semantic_qualifiers.py"
+          ]
+        },
+        {
+          "page": 22,
+          "complete_source_page": 22,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 52,
+          "body_font_size": 8.2,
+          "minimum_y": 217.14,
+          "files": [
+            "semantic_qualifiers.py"
+          ]
+        },
+        {
+          "page": 23,
+          "complete_source_page": 23,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 56,
+          "body_font_size": 8.2,
+          "minimum_y": 176.14,
+          "files": [
+            "semantic_qualifiers.py"
+          ]
+        },
+        {
+          "page": 24,
+          "complete_source_page": 24,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 57,
+          "body_font_size": 8.2,
+          "minimum_y": 165.89,
+          "files": [
+            "semantic_qualifiers.py",
+            "constraints.py"
+          ]
+        },
+        {
+          "page": 25,
+          "complete_source_page": 25,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 50,
+          "body_font_size": 8.2,
+          "minimum_y": 237.64,
+          "files": [
+            "constraints.py"
+          ]
+        },
+        {
+          "page": 26,
+          "complete_source_page": 26,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 50,
+          "body_font_size": 8.2,
+          "minimum_y": 237.64,
+          "files": [
+            "constraints.py"
+          ]
+        },
+        {
+          "page": 27,
+          "complete_source_page": 27,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 54,
+          "body_font_size": 8.2,
+          "minimum_y": 196.64,
+          "files": [
+            "constraints.py"
+          ]
+        },
+        {
+          "page": 28,
+          "complete_source_page": 28,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 58,
+          "body_font_size": 8.2,
+          "minimum_y": 155.64,
+          "files": [
+            "constraints.py"
+          ]
+        },
+        {
+          "page": 29,
+          "complete_source_page": 29,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 61,
+          "body_font_size": 8.2,
+          "minimum_y": 124.89,
+          "files": [
+            "constraints.py"
+          ]
+        },
+        {
+          "page": 30,
+          "complete_source_page": 30,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 65,
+          "body_font_size": 8.2,
+          "minimum_y": 83.89,
+          "files": [
+            "constraints.py"
+          ]
+        },
+        {
+          "page": 31,
+          "complete_source_page": 294,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 56,
+          "body_font_size": 8.2,
+          "minimum_y": 176.14,
+          "files": [
+            "symmetry_export.py",
+            "symmetry_planning.py"
+          ]
+        },
+        {
+          "page": 32,
+          "complete_source_page": 295,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 51,
+          "body_font_size": 8.2,
+          "minimum_y": 227.39,
+          "files": [
+            "symmetry_planning.py"
+          ]
+        },
+        {
+          "page": 33,
+          "complete_source_page": 296,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 51,
+          "body_font_size": 8.2,
+          "minimum_y": 227.39,
+          "files": [
+            "symmetry_planning.py",
+            "symmetry_search.py"
+          ]
+        },
+        {
+          "page": 34,
+          "complete_source_page": 297,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 54,
+          "body_font_size": 8.2,
+          "minimum_y": 196.64,
+          "files": [
+            "symmetry_search.py"
+          ]
+        },
+        {
+          "page": 35,
+          "complete_source_page": 298,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 56,
+          "body_font_size": 8.2,
+          "minimum_y": 176.14,
+          "files": [
+            "symmetry_search.py"
+          ]
+        },
+        {
+          "page": 36,
+          "complete_source_page": 299,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 50,
+          "body_font_size": 8.2,
+          "minimum_y": 237.64,
+          "files": [
+            "symmetry_search.py"
+          ]
+        },
+        {
+          "page": 37,
+          "complete_source_page": 300,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 51,
+          "body_font_size": 8.2,
+          "minimum_y": 227.39,
+          "files": [
+            "symmetry_search.py"
+          ]
+        },
+        {
+          "page": 38,
+          "complete_source_page": 301,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 62,
+          "body_font_size": 8.2,
+          "minimum_y": 114.64,
+          "files": [
+            "symmetry_search.py"
+          ]
+        },
+        {
+          "page": 39,
+          "complete_source_page": 302,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 53,
+          "body_font_size": 8.2,
+          "minimum_y": 206.89,
+          "files": [
+            "symmetry_search.py"
+          ]
+        },
+        {
+          "page": 40,
+          "complete_source_page": 303,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 60,
+          "body_font_size": 8.2,
+          "minimum_y": 135.14,
+          "files": [
+            "symmetry_search.py",
+            "text_coverage.py"
+          ]
+        },
+        {
+          "page": 41,
+          "complete_source_page": 304,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 62,
+          "body_font_size": 8.2,
+          "minimum_y": 114.64,
+          "files": [
+            "text_coverage.py"
+          ]
+        },
+        {
+          "page": 42,
+          "complete_source_page": 305,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 61,
+          "body_font_size": 8.2,
+          "minimum_y": 124.89,
+          "files": [
+            "text_coverage.py"
+          ]
+        },
+        {
+          "page": 43,
+          "complete_source_page": 306,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 57,
+          "body_font_size": 8.2,
+          "minimum_y": 165.89,
+          "files": [
+            "text_coverage.py",
+            "validated_mp_descriptions.py"
+          ]
+        },
+        {
+          "page": 44,
+          "complete_source_page": 307,
+          "actual_nonempty_source_lines": 51,
+          "body_nonempty_display_lines": 53,
+          "body_font_size": 8.2,
+          "minimum_y": 206.89,
+          "files": [
+            "validated_mp_descriptions.py"
+          ]
+        },
+        {
+          "page": 45,
+          "complete_source_page": 308,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 53,
+          "body_font_size": 8.2,
+          "minimum_y": 206.89,
+          "files": [
+            "validated_mp_descriptions.py"
+          ]
+        },
+        {
+          "page": 46,
+          "complete_source_page": 309,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 63,
+          "body_font_size": 8.2,
+          "minimum_y": 104.39,
+          "files": [
+            "validated_mp_descriptions.py"
+          ]
+        },
+        {
+          "page": 47,
+          "complete_source_page": 310,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 56,
+          "body_font_size": 8.2,
+          "minimum_y": 176.14,
+          "files": [
+            "validated_mp_descriptions.py",
+            "windows_assets/installer.nsi"
+          ]
+        },
+        {
+          "page": 48,
+          "complete_source_page": 311,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 54,
+          "body_font_size": 8.2,
+          "minimum_y": 196.64,
+          "files": [
+            "windows_assets/installer.nsi"
+          ]
+        },
+        {
+          "page": 49,
+          "complete_source_page": 312,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 61,
+          "body_font_size": 8.2,
+          "minimum_y": 124.89,
+          "files": [
+            "windows_assets/installer.nsi"
+          ]
+        },
+        {
+          "page": 50,
+          "complete_source_page": 313,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 51,
+          "body_font_size": 8.2,
+          "minimum_y": 227.39,
+          "files": [
+            "windows_assets/installer.nsi",
+            "windows_assets/launcher.c",
+            "windows_launcher.pyw"
+          ]
+        },
+        {
+          "page": 51,
+          "complete_source_page": 314,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 52,
+          "body_font_size": 8.2,
+          "minimum_y": 217.14,
+          "files": [
+            "windows_launcher.pyw",
+            "windows_package_layout.py"
+          ]
+        },
+        {
+          "page": 52,
+          "complete_source_page": 315,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 51,
+          "body_font_size": 8.2,
+          "minimum_y": 227.39,
+          "files": [
+            "windows_package_layout.py"
+          ]
+        },
+        {
+          "page": 53,
+          "complete_source_page": 316,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 55,
+          "body_font_size": 8.2,
+          "minimum_y": 186.39,
+          "files": [
+            "windows_package_layout.py"
+          ]
+        },
+        {
+          "page": 54,
+          "complete_source_page": 317,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 53,
+          "body_font_size": 8.2,
+          "minimum_y": 206.89,
+          "files": [
+            "windows_package_layout.py",
+            "windows_runtime_profile.py"
+          ]
+        },
+        {
+          "page": 55,
+          "complete_source_page": 318,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 56,
+          "body_font_size": 8.2,
+          "minimum_y": 176.14,
+          "files": [
+            "windows_runtime_profile.py",
+            "windows_selftest.py"
+          ]
+        },
+        {
+          "page": 56,
+          "complete_source_page": 319,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 54,
+          "body_font_size": 8.2,
+          "minimum_y": 196.64,
+          "files": [
+            "windows_selftest.py"
+          ]
+        },
+        {
+          "page": 57,
+          "complete_source_page": 320,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 57,
+          "body_font_size": 8.2,
+          "minimum_y": 165.89,
+          "files": [
+            "windows_selftest.py"
+          ]
+        },
+        {
+          "page": 58,
+          "complete_source_page": 321,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 55,
+          "body_font_size": 8.2,
+          "minimum_y": 186.39,
+          "files": [
+            "windows_selftest.py"
+          ]
+        },
+        {
+          "page": 59,
+          "complete_source_page": 322,
+          "actual_nonempty_source_lines": 50,
+          "body_nonempty_display_lines": 50,
+          "body_font_size": 8.2,
+          "minimum_y": 237.64,
+          "files": [
+            "windows_selftest.py"
+          ]
+        },
+        {
+          "page": 60,
+          "complete_source_page": 323,
+          "actual_nonempty_source_lines": 51,
+          "body_nonempty_display_lines": 56,
+          "body_font_size": 8.2,
+          "minimum_y": 176.14,
+          "files": [
+            "windows_selftest.py"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "03_软件使用说明书.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "title": "软件概览与适用范围",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "01_home.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 2,
+          "title": "目录与阅读路线（一）",
+          "body_nonempty_display_lines": 32,
+          "body_font_size": 10.2,
+          "minimum_y": 155.89,
+          "screenshot": null
+        },
+        {
+          "page": 3,
+          "title": "目录与阅读路线（二）",
+          "body_nonempty_display_lines": 32,
+          "body_font_size": 10.2,
+          "minimum_y": 155.89,
+          "screenshot": null
+        },
+        {
+          "page": 4,
+          "title": "目录与阅读路线（三）",
+          "body_nonempty_display_lines": 32,
+          "body_font_size": 10.2,
+          "minimum_y": 155.89,
+          "screenshot": null
+        },
+        {
+          "page": 5,
+          "title": "安装前准备",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 6,
+          "title": "安装器与首次启动",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "01_home.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 7,
+          "title": "免安装包的使用",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 8,
+          "title": "主页、导航与窗口",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "01_home.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 9,
+          "title": "工作区与输出路径",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 10,
+          "title": "文本粘贴建模",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "02_text.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 11,
+          "title": "导入 TXT 文件",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 12,
+          "title": "标准 NaCl 示例",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "03_example.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 13,
+          "title": "十一项结构信息清单",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 14,
+          "title": "化学式识别与多公式警告",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 15,
+          "title": "空间群符号与编号",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 16,
+          "title": "晶格参数、角度与晶胞约定",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 17,
+          "title": "Z、不等价位点与 Wyckoff",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 18,
+          "title": "分数坐标与明确重建",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 19,
+          "title": "配位总数与邻居清单",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 20,
+          "title": "局部几何与畸变多面体",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 21,
+          "title": "共角、共边与共面关系",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 22,
+          "title": "链、层与三维网络",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 23,
+          "title": "键长、分裂、体积与密度",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 24,
+          "title": "占据、元素有序与适用限制",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 25,
+          "title": "有效文本与缺失项查看",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "04_review.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 26,
+          "title": "原文证据、清洗与字符",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 27,
+          "title": "冲突、否定和不确定描述",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 28,
+          "title": "可靠参考 CIF 输入",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 29,
+          "title": "可选大语言模型转换器",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 30,
+          "title": "关键词向导总览",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 31,
+          "title": "向导第1步：化学式",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "05_formula.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 32,
+          "title": "向导第2步：原型选择",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "06_prototype.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 33,
+          "title": "向导第3步：空间群",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "07_space_group.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 34,
+          "title": "向导第4步：局部配位",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "08_coordination.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 35,
+          "title": "向导第5步：连接方式",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "09_connections.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 36,
+          "title": "向导第6步：长度尺度",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "10_lengths.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 37,
+          "title": "确认页与生成设置",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "04_review.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 38,
+          "title": "超时、继续与取消",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 39,
+          "title": "候选生成与检索流程",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 40,
+          "title": "空间群硬约束与兼容 Z",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 41,
+          "title": "候选验收与一致性核对",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 42,
+          "title": "成功、初步模型与组成占位",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 43,
+          "title": "输出文件与任务归档",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 44,
+          "title": "查看晶格与 CIF 参数",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "11_result.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 45,
+          "title": "完整 CIF 查看与复制",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "12_complete_cif.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 46,
+          "title": "静态晶体结构示意图",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 52.0,
+          "screenshot": "13_structure.png",
+          "screenshot_box": [
+            160.49,
+            64.0,
+            274.29,
+            194.29
+          ]
+        },
+        {
+          "page": 47,
+          "title": "原子颜色、大小与键宽",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 48,
+          "title": "配位多面体显示",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 49,
+          "title": "Crystal Toolkit 交互查看",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 50,
+          "title": "离线 HTML 与图片导出",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 51,
+          "title": "Python 库安装与载入 CIF",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 52,
+          "title": "Python 文本生成与状态读取",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 53,
+          "title": "Python 绘图与查看器会话",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 54,
+          "title": "CIF 到事实 JSON 再到文本",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 55,
+          "title": "四阶段往返审计",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 56,
+          "title": "本地结构库与来源管理",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 57,
+          "title": "可选 Chemeleon 与 MatterGen 后端",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 58,
+          "title": "完整实验反馈与续生成链路",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 59,
+          "title": "自检、故障定位与运行记录",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        },
+        {
+          "page": 60,
+          "title": "升级、卸载、许可与版本维护",
+          "body_nonempty_display_lines": 30,
+          "body_font_size": 10.5,
+          "minimum_y": 261.29,
+          "screenshot": null,
+          "screenshot_box": null
+        }
+      ]
+    }
+  ],
+  "fonts": {
+    "CN": "/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf",
+    "ASCII_code": "Courier",
+    "ASCII_body": "Helvetica",
+    "symbols": "DejaVuSans"
+  },
+  "all_characters_have_glyphs": true
+}

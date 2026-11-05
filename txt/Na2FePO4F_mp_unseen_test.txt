@@ -1,0 +1,13 @@
+Na2FePO4F is a sodium iron fluorophosphate with a mixed octahedral and tetrahedral framework, and crystallizes in the orthorhombic Pbcn space group (No. 60). The structure contains two inequivalent Na sites, one inequivalent Fe site, one inequivalent P site, four inequivalent O sites, and two inequivalent F sites.
+
+Fe(1) is six-coordinate, bonded to four O atoms and two F atoms in a distorted FeO4F2 octahedron. The neighbors of Fe(1) consist of one O(1), two O(2), one O(4), one F(1), and one F(2). Each FeO4F2 octahedron shares a triangular face with one neighboring FeO4F2 octahedron; this shared face contains two O(2) atoms and one F(1) atom. The resulting pairs are further linked through shared F(2) corners to form chains.
+
+P(1) is surrounded by four O atoms in a slightly distorted PO4 tetrahedron, with one O(1), one O(2), one O(3), and one O(4) neighbor. Each PO4 tetrahedron shares oxygen corners with four FeO4F2 octahedra. The Fe, P, O, and F subnetwork forms layers, and the Na sites occupy the spaces between these layers.
+
+Na(1) is six-coordinate, with four O atoms and two F atoms in an irregular coordination environment. Na(1) has one O(1), two O(3), one O(4), one F(1), and one F(2) neighbor. Na(2) is seven-coordinate, surrounded by five O atoms and two F atoms. The neighbors of Na(2) consist of one O(1), one O(2), one O(3), two O(4), one F(1), and one F(2). The Na-O and Na-F contacts connect the layers into a three-dimensional network.
+
+O(1) is four-coordinate, bonded to one P(1), one Fe(1), one Na(1), and one Na(2) atom. O(2) is bonded to one P(1), two Fe(1), and one Na(2) atom, giving a total coordination number of four. O(3) is four-coordinate, with one P(1), two Na(1), and one Na(2) neighbor. O(4) is five-coordinate, bonded to one P(1), one Fe(1), one Na(1), and two Na(2) atoms.
+
+F(1) is bonded to two Fe(1), two Na(1), and two Na(2) atoms in a nearly octahedral cation environment. F(2) is also six-coordinate, with two Fe(1), two Na(1), and two Na(2) neighbors in a more distorted octahedral arrangement.
+
+The lattice parameters are a = 5.281 Å, b = 11.954 Å, and c = 14.042 Å, with alpha = 90 degrees, beta = 90 degrees, and gamma = 90 degrees. Fe(1)-O bond lengths range from 2.068 to 2.214 Å. Fe(1)-F bond lengths range from 2.129 to 2.200 Å. P(1)-O bond lengths range from 1.537 to 1.580 Å. Na(1)-O bond lengths range from 2.393 to 2.486 Å, and Na(1)-F bond lengths range from 2.384 to 2.548 Å. Na(2)-O bond lengths range from 2.319 to 2.841 Å, and Na(2)-F bond lengths range from 2.358 to 2.444 Å.

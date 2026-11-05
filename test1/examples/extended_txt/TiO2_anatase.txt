@@ -1,0 +1,7 @@
+Chemical formula is TiO2. It has a anatase structure in space group 141.
+The lattice parameters are a=3.785, c=9.514.
+parameters: z=0.208;
+Coordination numbers are Ti=6.
+coordination_cutoffs: Ti=2.1;
+coordination_neighbors: Ti=O;
+The polyhedra are edge-sharing.

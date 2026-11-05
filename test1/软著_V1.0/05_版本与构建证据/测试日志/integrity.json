@@ -1,0 +1,32 @@
+{
+  "verified_at_utc": "2026-11-04T08:11:17.354669+00:00",
+  "version": "V1.0",
+  "passed": true,
+  "manifest_files_verified": 19792,
+  "source_hashes_verified": 58,
+  "source_package_adjustments": {
+    "run_cif_file.py": [
+      "relative example path",
+      "MatterGen disabled"
+    ]
+  },
+  "dependency_count": 110,
+  "new_pymatgen_core_installed": false,
+  "literal_credential_scan": "no suspicious assignments found in application source",
+  "reference_database_bundled": false,
+  "zip_crc_passed": true,
+  "zip_manifest_content_passed": true,
+  "zip_entries": 19795,
+  "artifacts": {
+    "installer": {
+      "filename": "CIFBuilder-V1.0-Windows-x64-Setup.exe",
+      "size_bytes": 116672616,
+      "sha256": "f5680add38a422f251016ef48c9c5369d7655481cc19dca1d4bf6de7f1eac0c8"
+    },
+    "portable": {
+      "filename": "CIFBuilder-V1.0-Windows-x64-Portable.zip",
+      "size_bytes": 186076839,
+      "sha256": "c7b419e151c2417a981f7f72e82722b274cdc8969071e0ecf7fd8283eaad4f7a"
+    }
+  }
+}

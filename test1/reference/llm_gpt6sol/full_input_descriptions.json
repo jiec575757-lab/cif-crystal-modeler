@@ -1,0 +1,9 @@
+{
+  "Sr2MnSbO6": "Chemical formula is Sr2MnSbO6. cubic Fm-3m #225 double perovskite rock-salt ordered B sites, Sr CN12, Mn CN6 and Sb CN6, three dimensional corner-sharing MnO6/SbO6, no tilt, ideal a=8 Angstrom and oxygen 24e x=0.25.",
+  "NaCl": "Chemical formula is NaCl. rocksalt cubic Fm-3m a=5.64 Angstrom, Na/Cl CN6.",
+  "MgO": "Chemical formula is MgO. rocksalt cubic Fm-3m a=4.21 Angstrom, Mg/O CN6.",
+  "SrTiO3": "Chemical formula is SrTiO3. cubic perovskite Pm-3m a=3.905 Angstrom, Sr CN12 Ti CN6, corner sharing TiO6 no tilt.",
+  "CeO2": "Chemical formula is CeO2. fluorite Fm-3m a=5.411 Angstrom, Ce CN8 O CN4.",
+  "CaF2": "Chemical formula is CaF2. fluorite Fm-3m a=5.462 Angstrom, Ca CN8 F CN4.",
+  "Sr2MnSbO6_x024": "Chemical formula is Sr2MnSbO6. same ordered Fm-3m double perovskite, a=8 Angstrom oxygen 24e x=0.24 (Mn-O 1.92 Angstrom Sb-O 2.08 Angstrom), Sr CN12, B sites CN6, corner-sharing no tilt."
+}

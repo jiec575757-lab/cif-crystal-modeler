@@ -1,0 +1,55 @@
+# Credentials and local user settings
+.env
+.env.*
+!.env.example
+.secrets/
+**/.secrets/
+*.pem
+*.key
+hosts.yml
+
+# Runtime environments, caches, copied third-party sources and model weights
+.venv/
+venv/
+**/.runtime/
+**/vendor/
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+**/*.egg-info/
+**/build/
+**/dist/
+**/backups/
+**/archive/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+test1/models/*
+!test1/models/text_reader/
+test1/models/text_reader/*
+!test1/models/text_reader/field_reader.joblib
+
+# Databases and downloaded/generated material corpora
+**/database/
+**/datasets/
+**/data/mp/
+*.sqlite
+*.sqlite3
+*.db
+**/outputs/
+**/logs/
+**/structures/
+**/descriptions/
+**/_pool.json
+
+# Generated build trees and binaries belong to GitHub Releases
+test1/releases/
+test1/软著_V1.0/05_版本与构建证据/Windows发行包/
+test1/软著_V1.0/04_身份与权属证明/
+*.exe
+*.dll
+*.deb
+*.whl
+*.swp
+.DS_Store

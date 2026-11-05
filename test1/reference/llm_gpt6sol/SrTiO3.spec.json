@@ -1,0 +1,12 @@
+{
+  "name": "SrTiO3",
+  "prototype": "Pm-3m cubic perovskite; Sr 1a, Ti 1b, O 3c",
+  "representative_wyckoff": [
+    "1a",
+    "1b",
+    "3c"
+  ],
+  "basis_fractional_coordinates": {"Sr(1a)": [0.0, 0.0, 0.0], "Ti(1b)": [0.5, 0.5, 0.5], "O(3c)": [0.0, 0.5, 0.5]},
+  "source": "independent derivation by designated gpt-6-sol subagent",
+  "experimental_data": false
+}

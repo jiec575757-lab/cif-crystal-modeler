@@ -1,0 +1,2 @@
+Chemical formula is Si. It has a diamond structure in space group 227.
+The cubic lattice parameter is a=5.4310 Angstrom.

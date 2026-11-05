@@ -1,0 +1,100 @@
+{
+  "software_name": "CIF晶体结构建模软件",
+  "version": "V1.0",
+  "verified_at_utc": "2026-11-04T10:10:12.402404+00:00",
+  "technical_material_checks_passed": true,
+  "official_submission_ready": false,
+  "official_application_submitted": false,
+  "source": {
+    "candidate_files": 64,
+    "total_lines": 17638,
+    "nonempty_lines_including_pyproject": 16203,
+    "source_pdf_eligible_nonempty_lines": 16170,
+    "complete_source_pages": 323,
+    "pdf_selection": "first 30 and final 30 continuous pages",
+    "original_characters_preserved": true,
+    "snapshot_sha256": "8ea17d6ab5670ded75cd75f7de3d293f1e82d268f01a6bf1ff045731018b15d5",
+    "snapshot_and_current_source_files_verified": true,
+    "scope": "candidate autonomous business code; legal ownership and reuse confirmation pending"
+  },
+  "pdfs": [
+    {
+      "file": "02_源程序鉴别材料.pdf",
+      "pages": 60,
+      "size_bytes": 356529,
+      "sha256": "730cf1e088fbb92477b1e48057edc94f91e1351807cbe8e3a10fdb0889ea17c1",
+      "all_pages_rendered": true,
+      "text_and_bounds_verified": true,
+      "all_page_contact_sheets_visually_checked": true,
+      "representative_full_page_checks": [
+        2
+      ]
+    },
+    {
+      "file": "03_软件使用说明书.pdf",
+      "pages": 60,
+      "size_bytes": 1647965,
+      "sha256": "a29fdcb9ad1be4da4d6183079ea0ce16e9634066ccf0371f02de2b78ac574d87",
+      "all_pages_rendered": true,
+      "text_and_bounds_verified": true,
+      "all_page_contact_sheets_visually_checked": true,
+      "representative_full_page_checks": [
+        45,
+        52
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "filename": "CIFBuilder-V1.0-Windows-x64-Setup.exe",
+      "size_bytes": 116672616,
+      "sha256": "f5680add38a422f251016ef48c9c5369d7655481cc19dca1d4bf6de7f1eac0c8",
+      "verified": true
+    },
+    {
+      "filename": "CIFBuilder-V1.0-Windows-x64-Portable.zip",
+      "size_bytes": 186076839,
+      "sha256": "c7b419e151c2417a981f7f72e82722b274cdc8969071e0ecf7fd8283eaad4f7a",
+      "verified": true
+    }
+  ],
+  "source_regression": {
+    "passed": 118,
+    "evidence": "测试日志/pytest_v1_0.log",
+    "meaning": "this selected regression suite, not all historical tests or prediction accuracy"
+  },
+  "wine_installation_validation_passed": true,
+  "release_integrity_passed": true,
+  "not_verified": [
+    "native Windows 10/11 acceptance",
+    "real browser WebGL rendering",
+    "external model full real inference",
+    "rights ownership and legal eligibility"
+  ],
+  "applicant_confirmation_required": [
+    "legal rights holder and identity",
+    "employment/cooperation/commission ownership",
+    "candidate source and third-party/AI contribution scope",
+    "actual completion date and publication state",
+    "final name/version confirmation",
+    "official form and authentic signature/stamp",
+    "current official submission requirements"
+  ],
+  "data_exclusions": [
+    "MP structure database",
+    "API credentials",
+    "personal identity documents",
+    "third-party runtime/library source as autonomous source",
+    "external generator/CLIP model weights"
+  ],
+  "scientific_limits": [
+    "passing regressions does not establish material prediction hit rate",
+    "registration does not certify structural correctness or stability",
+    "full-coordinate reconstruction is not blind prediction"
+  ],
+  "evidence": {
+    "build": "05_版本与构建证据/V1.0构建记录.json",
+    "pdf_qa": "05_版本与构建证据/PDF校验记录.json",
+    "source_mapping": "可编辑文档源文件/源码页码原行号映射.json"
+  }
+}

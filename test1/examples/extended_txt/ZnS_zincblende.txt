@@ -1,0 +1,3 @@
+Chemical formula is ZnS. It has a zincblende structure in space group 216.
+The cubic lattice parameter is a=5.4090 Angstrom.
+role_elements: A=Zn, X=S;

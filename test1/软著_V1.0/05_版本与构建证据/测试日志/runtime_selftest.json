@@ -1,0 +1,70 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "runtime": "Z:\\data\\zcy\\cif_softcopyright_20261104_softcopyright_v1_0_build\\release\\CIFBuilder-V1.0-Windows-x64\\runtime\\python.exe",
+  "version": "V1.0",
+  "folder": "Z:\\data\\zcy\\cif_softcopyright_20261104_softcopyright_v1_0_build\\verification\\selftest",
+  "network_required": false,
+  "reference_database": "isolated empty database",
+  "qualifiers": {
+    "cell_negation": true,
+    "comparison_reference": true,
+    "alternative_distorted_shapes": true,
+    "network_classification": true,
+    "source_evidence": true,
+    "reader_mode": "rules without learned classifier"
+  },
+  "learned_reader": true,
+  "aflow_count": 288,
+  "generation": {
+    "status": "success",
+    "actual_space_group": 225,
+    "cif": "Z:\\data\\zcy\\cif_softcopyright_20261104_softcopyright_v1_0_build\\verification\\selftest\\NaCl 中文 output\\model.cif",
+    "multiprocessing_spawn": true,
+    "unicode_space_path": true
+  },
+  "pyxtal_sampling": {
+    "candidates": 1,
+    "passed": true
+  },
+  "cancel": {
+    "worker_stopped": true,
+    "descendant_stopped": true,
+    "deadline_renewed": true
+  },
+  "facts_workflow": {
+    "synthetic_formula": "CaTiO3",
+    "space_group": 62,
+    "complete_coordinate_reconstruction_four_stages": true,
+    "modeling_without_coordinates_readback": true,
+    "blind_prediction_accuracy_claim": false,
+    "evidence": "Z:\\data\\zcy\\cif_softcopyright_20261104_softcopyright_v1_0_build\\verification\\selftest\\facts_audit\\case.json"
+  },
+  "python_api": {
+    "version": "1.0.0",
+    "load_cif": true
+  },
+  "crystal_toolkit": {
+    "periodic_graph": true,
+    "TiO6_polyhedra": 12,
+    "style_settings": true,
+    "local_http_page_and_layout": true,
+    "javascript_assets_local": 10,
+    "browser_webgl_rendering": "not tested by automated selftest"
+  },
+  "gui": {
+    "text_input": true,
+    "keyword_input": true,
+    "clipboard": true,
+    "keyword_all_six_steps": true,
+    "information_items": 11,
+    "information_popup_single_text": true,
+    "copy_prompt_across_paragraphs": true,
+    "copy_prompt_all_button": true,
+    "complete_cif_display_and_copy": true,
+    "atom_and_bond_settings": true,
+    "tk": "8.6.15",
+    "font": "Noto Sans CJK SC"
+  },
+  "passed": true
+}

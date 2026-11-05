@@ -1,0 +1,40 @@
+data_BaFe2P2O7F2_idealized_model
+# Idealized topology-constrained model generated from a text description.
+# Not an experimentally refined structure and not DFT-relaxed.
+# Lattice parameters and coordinates are modeled; see model_notes.txt.
+_audit_creation_method 'Python symmetry-orbit and bond-length optimization'
+_chemical_formula_sum 'Ba2 Fe4 P4 O14 F4'
+_cell_length_a 6.156613
+_cell_length_b 5.502597
+_cell_length_c 4.599516
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_space_group_name_H-M_alt 'P m m n'
+_space_group_IT_number 59
+_cell_formula_units_Z 2
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 x,y,z
+2 -x,-y,z
+3 x+1/2,-y+1/2,-z
+4 -x+1/2,y+1/2,-z
+5 -x+1/2,-y+1/2,-z
+6 x+1/2,y+1/2,-z
+7 -x,y,z
+8 x,-y,z
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Ba Ba 0.00000000 0.00000000 0.16668678 1
+Fe Fe 0.00000000 0.30274449 0.14468659 1
+P P 0.00000000 0.25712454 0.45977376 1
+O1 O 0.00000000 0.00000000 0.45999287 1
+O2 O 0.17561868 0.00000000 0.36068830 1
+O3 O 0.36042440 0.23526156 0.26509843 1
+F F 0.39320605 0.00000000 0.45998783 1

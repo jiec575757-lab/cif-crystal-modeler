@@ -1,0 +1,3 @@
+Chemical formula is FePt. It has a l10 structure in space group 123.
+The lattice parameters are a=2.8, c=3.67.
+role_elements: A=Fe, B=Pt;

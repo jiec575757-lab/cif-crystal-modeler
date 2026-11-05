@@ -1,0 +1,2 @@
+Chemical formula is Li2O. It has a antifluorite structure in space group 225.
+The cubic lattice parameter is a=4.6200 Angstrom.

@@ -1,0 +1,8 @@
+Chemical formula is Sr2MnSbO6. It has a double perovskite structure in space group Fm-3m.
+The cubic lattice parameter is a=8.0000 Angstrom.
+The oxygen 24e internal parameter is oxygen_x=0.25 (x,0,0).
+Element roles are Sr role A, Mn role B1, Sb role B2, O role X.
+Coordination numbers are Mn=6, Sb=6, Sr=12.
+The polyhedra are corner-sharing.
+The ordering is rock-salt ordered B-site.
+There is no octahedral tilting.

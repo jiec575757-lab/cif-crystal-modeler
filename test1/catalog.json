@@ -1,0 +1,6347 @@
+{
+  "parameterized_families": [
+    "double_perovskite",
+    "perovskite",
+    "rocksalt",
+    "fluorite",
+    "simple_cubic",
+    "bcc",
+    "fcc",
+    "hcp",
+    "diamond",
+    "cscl",
+    "zincblende",
+    "antifluorite",
+    "rutile",
+    "anatase",
+    "wurtzite",
+    "nias",
+    "alb2",
+    "cdi2",
+    "mos2_2h",
+    "graphite",
+    "hexagonal_bn",
+    "reo3",
+    "pyrite",
+    "cuprite",
+    "spinel",
+    "full_heusler",
+    "half_heusler",
+    "l10",
+    "l12",
+    "corundum",
+    "calcite",
+    "delafossite",
+    "k2nif4",
+    "orthorhombic_perovskite"
+  ],
+  "parameterized_family_count": 34,
+  "parameterized_family_details": {
+    "double_perovskite": {
+      "aliases": [
+        "double perovskite",
+        "双钙钛矿",
+        "rock-salt ordered b-site",
+        "rocksalt ordered b-site"
+      ],
+      "space_group": "Fm-3m",
+      "space_group_number": 225,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {
+        "oxygen_x": 0.25
+      },
+      "element_role_ratio": {
+        "A": 2,
+        "B1": 1,
+        "B2": 1,
+        "X": 6
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "wyckoff": "8c"
+        },
+        {
+          "role": "B1",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wyckoff": "4a"
+        },
+        {
+          "role": "B2",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "wyckoff": "4b"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.25,
+            0.0,
+            0.0
+          ],
+          "wyckoff": "24e"
+        }
+      ],
+      "example_lattice": {
+        "a": 8.0,
+        "b": 8.0,
+        "c": 8.0,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "perovskite": {
+      "aliases": [
+        "perovskite",
+        "钙钛矿"
+      ],
+      "space_group": "Pm-3m",
+      "space_group_number": 221,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "B": 1,
+        "X": 3
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wyckoff": "1a"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "wyckoff": "1b"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "wyckoff": "3c"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.9,
+        "b": 3.9,
+        "c": 3.9,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "rocksalt": {
+      "aliases": [
+        "rock salt",
+        "rocksalt",
+        "岩盐"
+      ],
+      "space_group": "Fm-3m",
+      "space_group_number": 225,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "B": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wyckoff": "4a"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "wyckoff": "4b"
+        }
+      ],
+      "example_lattice": {
+        "a": 5.6,
+        "b": 5.6,
+        "c": 5.6,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "fluorite": {
+      "aliases": [
+        "fluorite",
+        "萤石"
+      ],
+      "space_group": "Fm-3m",
+      "space_group_number": 225,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "X": 2
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wyckoff": "4a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "wyckoff": "8c"
+        }
+      ],
+      "example_lattice": {
+        "a": 5.5,
+        "b": 5.5,
+        "c": 5.5,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "simple_cubic": {
+      "aliases": [
+        "simple cubic",
+        "简单立方"
+      ],
+      "space_group": "Pm-3m",
+      "space_group_number": 221,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "1a"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.35,
+        "b": 3.35,
+        "c": 3.35,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "bcc": {
+      "aliases": [
+        "bcc",
+        "body centered cubic",
+        "体心立方"
+      ],
+      "space_group": "Im-3m",
+      "space_group_number": 229,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "2a"
+        }
+      ],
+      "example_lattice": {
+        "a": 2.87,
+        "b": 2.87,
+        "c": 2.87,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "fcc": {
+      "aliases": [
+        "fcc",
+        "face centered cubic",
+        "面心立方"
+      ],
+      "space_group": "Fm-3m",
+      "space_group_number": 225,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "4a"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.615,
+        "b": 3.615,
+        "c": 3.615,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "hcp": {
+      "aliases": [
+        "hcp",
+        "hexagonal close packed",
+        "六方密堆积"
+      ],
+      "space_group": "P6_3/mmc",
+      "space_group_number": 194,
+      "crystal_system": "hexagonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.25
+          ],
+          "wyckoff": "2c"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.21,
+        "b": 3.21,
+        "c": 5.21,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "diamond": {
+      "aliases": [
+        "diamond",
+        "金刚石"
+      ],
+      "space_group": "Fd-3m",
+      "space_group_number": 227,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "8a"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.567,
+        "b": 3.567,
+        "c": 3.567,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "cscl": {
+      "aliases": [
+        "cscl type",
+        "cesium chloride",
+        "氯化铯型"
+      ],
+      "space_group": "Pm-3m",
+      "space_group_number": 221,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "B": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "1a"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "wyckoff": "1b"
+        }
+      ],
+      "example_lattice": {
+        "a": 4.123,
+        "b": 4.123,
+        "c": 4.123,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "zincblende": {
+      "aliases": [
+        "zincblende",
+        "zinc blende",
+        "sphalerite",
+        "闪锌矿"
+      ],
+      "space_group": "F-43m",
+      "space_group_number": 216,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "X": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "4a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "wyckoff": "4c"
+        }
+      ],
+      "example_lattice": {
+        "a": 5.409,
+        "b": 5.409,
+        "c": 5.409,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "antifluorite": {
+      "aliases": [
+        "antifluorite",
+        "anti fluorite",
+        "反萤石"
+      ],
+      "space_group": "Fm-3m",
+      "space_group_number": 225,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 2,
+        "X": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "wyckoff": "8c"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "4a"
+        }
+      ],
+      "example_lattice": {
+        "a": 4.62,
+        "b": 4.62,
+        "c": 4.62,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "rutile": {
+      "aliases": [
+        "rutile",
+        "金红石"
+      ],
+      "space_group": "P4_2/mnm",
+      "space_group_number": 136,
+      "crystal_system": "tetragonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {
+        "u": 0.305
+      },
+      "element_role_ratio": {
+        "A": 1,
+        "X": 2
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "2a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            "u",
+            "u",
+            0
+          ],
+          "wyckoff": "4f"
+        }
+      ],
+      "example_lattice": {
+        "a": 4.594,
+        "b": 4.594,
+        "c": 2.959,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "anatase": {
+      "aliases": [
+        "anatase",
+        "锐钛矿"
+      ],
+      "space_group": "I4_1/amd",
+      "space_group_number": 141,
+      "crystal_system": "tetragonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {
+        "z": 0.208
+      },
+      "element_role_ratio": {
+        "A": 1,
+        "X": 2
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "4a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0,
+            0,
+            "z"
+          ],
+          "wyckoff": "8e"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.785,
+        "b": 3.785,
+        "c": 9.514,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "wurtzite": {
+      "aliases": [
+        "wurtzite",
+        "纤锌矿"
+      ],
+      "space_group": "P6_3mc",
+      "space_group_number": 186,
+      "crystal_system": "hexagonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {
+        "u": 0.382
+      },
+      "element_role_ratio": {
+        "A": 1,
+        "X": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0
+          ],
+          "wyckoff": "2b"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.3333333333333333,
+            0.6666666666666666,
+            "u"
+          ],
+          "wyckoff": "2b"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.2495,
+        "b": 3.2495,
+        "c": 5.2069,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "nias": {
+      "aliases": [
+        "nias type",
+        "nickel arsenide",
+        "砷化镍型"
+      ],
+      "space_group": "P6_3/mmc",
+      "space_group_number": 194,
+      "crystal_system": "hexagonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "X": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "2a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.25
+          ],
+          "wyckoff": "2c"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.62,
+        "b": 3.62,
+        "c": 5.03,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "alb2": {
+      "aliases": [
+        "alb2 type",
+        "aluminum diboride",
+        "二硼化铝型"
+      ],
+      "space_group": "P6/mmm",
+      "space_group_number": 191,
+      "crystal_system": "hexagonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "X": 2
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "1a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.5
+          ],
+          "wyckoff": "2d"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.086,
+        "b": 3.086,
+        "c": 3.524,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "cdi2": {
+      "aliases": [
+        "cdi2 type",
+        "cadmium iodide",
+        "碘化镉型"
+      ],
+      "space_group": "P-3m1",
+      "space_group_number": 164,
+      "crystal_system": "trigonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {
+        "z": 0.25
+      },
+      "element_role_ratio": {
+        "A": 1,
+        "X": 2
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "1a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.3333333333333333,
+            0.6666666666666666,
+            "z"
+          ],
+          "wyckoff": "2d"
+        }
+      ],
+      "example_lattice": {
+        "a": 4.25,
+        "b": 4.25,
+        "c": 6.86,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "mos2_2h": {
+      "aliases": [
+        "mos2 2h",
+        "2h mos2",
+        "molybdenite",
+        "二硫化钼型"
+      ],
+      "space_group": "P6_3/mmc",
+      "space_group_number": 194,
+      "crystal_system": "hexagonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {
+        "z": 0.621
+      },
+      "element_role_ratio": {
+        "A": 1,
+        "X": 2
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.25
+          ],
+          "wyckoff": "2c"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.3333333333333333,
+            0.6666666666666666,
+            "z"
+          ],
+          "wyckoff": "4f"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.16,
+        "b": 3.16,
+        "c": 12.3,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "graphite": {
+      "aliases": [
+        "graphite",
+        "石墨"
+      ],
+      "space_group": "P6_3/mmc",
+      "space_group_number": 194,
+      "crystal_system": "hexagonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0.25
+          ],
+          "wyckoff": "2b"
+        },
+        {
+          "role": "A",
+          "frac_coords": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.25
+          ],
+          "wyckoff": "2c"
+        }
+      ],
+      "example_lattice": {
+        "a": 2.46,
+        "b": 2.46,
+        "c": 6.708,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "hexagonal_bn": {
+      "aliases": [
+        "hexagonal bn",
+        "h bn",
+        "h-bn",
+        "六方氮化硼"
+      ],
+      "space_group": "P6_3/mmc",
+      "space_group_number": 194,
+      "crystal_system": "hexagonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "X": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.25
+          ],
+          "wyckoff": "2c"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.25
+          ],
+          "wyckoff": "2d"
+        }
+      ],
+      "example_lattice": {
+        "a": 2.504,
+        "b": 2.504,
+        "c": 6.66,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "reo3": {
+      "aliases": [
+        "reo3 type",
+        "rhenium trioxide",
+        "三氧化铼型"
+      ],
+      "space_group": "Pm-3m",
+      "space_group_number": 221,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "B": 1,
+        "X": 3
+      },
+      "representative_sites": [
+        {
+          "role": "B",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "1a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.5,
+            0,
+            0
+          ],
+          "wyckoff": "3d"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.748,
+        "b": 3.748,
+        "c": 3.748,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "pyrite": {
+      "aliases": [
+        "pyrite",
+        "黄铁矿"
+      ],
+      "space_group": "Pa-3",
+      "space_group_number": 205,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {
+        "u": 0.385
+      },
+      "element_role_ratio": {
+        "A": 1,
+        "X": 2
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "4a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            "u",
+            "u",
+            "u"
+          ],
+          "wyckoff": "8c"
+        }
+      ],
+      "example_lattice": {
+        "a": 5.417,
+        "b": 5.417,
+        "c": 5.417,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "cuprite": {
+      "aliases": [
+        "cuprite",
+        "赤铜矿"
+      ],
+      "space_group": "Pn-3m",
+      "space_group_number": 224,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 2,
+        "X": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "wyckoff": "4b"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "2a"
+        }
+      ],
+      "example_lattice": {
+        "a": 4.27,
+        "b": 4.27,
+        "c": 4.27,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "spinel": {
+      "aliases": [
+        "normal spinel",
+        "spinel",
+        "正尖晶石",
+        "尖晶石"
+      ],
+      "space_group": "Fd-3m",
+      "space_group_number": 227,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {
+        "u": 0.261
+      },
+      "element_role_ratio": {
+        "A": 1,
+        "B": 2,
+        "X": 4
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "8a"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0.625,
+            0.625,
+            0.625
+          ],
+          "wyckoff": "16d"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            "u+1/8",
+            "u+1/8",
+            "u+1/8"
+          ],
+          "wyckoff": "32e"
+        }
+      ],
+      "example_lattice": {
+        "a": 8.0832,
+        "b": 8.0832,
+        "c": 8.0832,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "full_heusler": {
+      "aliases": [
+        "full heusler",
+        "全赫斯勒",
+        "l21",
+        "l2_1"
+      ],
+      "space_group": "Fm-3m",
+      "space_group_number": 225,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 2,
+        "B": 1,
+        "X": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "wyckoff": "8c"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "4a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "wyckoff": "4b"
+        }
+      ],
+      "example_lattice": {
+        "a": 5.65,
+        "b": 5.65,
+        "c": 5.65,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "half_heusler": {
+      "aliases": [
+        "half heusler",
+        "half-heusler",
+        "半赫斯勒",
+        "c1b",
+        "c1_b"
+      ],
+      "space_group": "F-43m",
+      "space_group_number": 216,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "B": 1,
+        "X": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "4a"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0.25,
+            0.25,
+            0.25
+          ],
+          "wyckoff": "4c"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "wyckoff": "4b"
+        }
+      ],
+      "example_lattice": {
+        "a": 6.11,
+        "b": 6.11,
+        "c": 6.11,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "l10": {
+      "aliases": [
+        "l10",
+        "l1_0",
+        "cuau type",
+        "铜金型"
+      ],
+      "space_group": "P4/mmm",
+      "space_group_number": 123,
+      "crystal_system": "tetragonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "B": 1
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "1a"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "wyckoff": "1d"
+        }
+      ],
+      "example_lattice": {
+        "a": 2.8,
+        "b": 2.8,
+        "c": 3.67,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "l12": {
+      "aliases": [
+        "l12",
+        "l1_2",
+        "cu3au type",
+        "铜三金型"
+      ],
+      "space_group": "Pm-3m",
+      "space_group_number": 221,
+      "crystal_system": "cubic",
+      "independent_lattice_parameters": [
+        "a"
+      ],
+      "internal_parameter_example_defaults": {},
+      "element_role_ratio": {
+        "A": 1,
+        "B": 3
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "1a"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0.5,
+            0.5,
+            0
+          ],
+          "wyckoff": "3c"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.75,
+        "b": 3.75,
+        "c": 3.75,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "corundum": {
+      "aliases": [
+        "corundum",
+        "刚玉"
+      ],
+      "space_group": "R-3c",
+      "space_group_number": 167,
+      "crystal_system": "trigonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {
+        "z": 0.3522,
+        "x": 0.306
+      },
+      "element_role_ratio": {
+        "A": 2,
+        "X": 3
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            "z"
+          ],
+          "wyckoff": "12c"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            "x",
+            0,
+            0.25
+          ],
+          "wyckoff": "18e"
+        }
+      ],
+      "example_lattice": {
+        "a": 4.759,
+        "b": 4.759,
+        "c": 12.991,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "calcite": {
+      "aliases": [
+        "calcite",
+        "方解石"
+      ],
+      "space_group": "R-3c",
+      "space_group_number": 167,
+      "crystal_system": "trigonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {
+        "x": 0.256
+      },
+      "element_role_ratio": {
+        "A": 1,
+        "B": 1,
+        "X": 3
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "6b"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0,
+            0,
+            0.25
+          ],
+          "wyckoff": "6a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            "x",
+            0,
+            0.25
+          ],
+          "wyckoff": "18e"
+        }
+      ],
+      "example_lattice": {
+        "a": 4.99,
+        "b": 4.99,
+        "c": 17.06,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "delafossite": {
+      "aliases": [
+        "delafossite",
+        "铜铁矿"
+      ],
+      "space_group": "R-3m",
+      "space_group_number": 166,
+      "crystal_system": "trigonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {
+        "z": 0.11
+      },
+      "element_role_ratio": {
+        "A": 1,
+        "B": 1,
+        "X": 2
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "3a"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0,
+            0,
+            0.5
+          ],
+          "wyckoff": "3b"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0,
+            0,
+            "z"
+          ],
+          "wyckoff": "6c"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.03,
+        "b": 3.03,
+        "c": 17.1,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 120.0
+      }
+    },
+    "k2nif4": {
+      "aliases": [
+        "k2nif4 type",
+        "ruddlesden popper n=1",
+        "ruddlesden-popper n=1",
+        "层状钙钛矿n=1"
+      ],
+      "space_group": "I4/mmm",
+      "space_group_number": 139,
+      "crystal_system": "tetragonal",
+      "independent_lattice_parameters": [
+        "a",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {
+        "z_a": 0.36,
+        "z_x": 0.18
+      },
+      "element_role_ratio": {
+        "A": 2,
+        "B": 1,
+        "X": 4
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            0,
+            0,
+            "z_a"
+          ],
+          "wyckoff": "4e"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "2a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0,
+            0.5,
+            0
+          ],
+          "wyckoff": "4c"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            0,
+            0,
+            "z_x"
+          ],
+          "wyckoff": "4e"
+        }
+      ],
+      "example_lattice": {
+        "a": 3.85,
+        "b": 3.85,
+        "c": 12.6,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    },
+    "orthorhombic_perovskite": {
+      "aliases": [
+        "orthorhombic perovskite",
+        "pbnm perovskite",
+        "正交钙钛矿"
+      ],
+      "space_group": "Pnma",
+      "space_group_number": 62,
+      "crystal_system": "orthorhombic",
+      "independent_lattice_parameters": [
+        "a",
+        "b",
+        "c"
+      ],
+      "internal_parameter_example_defaults": {
+        "x_a": 0.02,
+        "z_a": 0.99,
+        "x_x1": 0.49,
+        "z_x1": 0.08,
+        "x_x2": 0.28,
+        "y_x2": 0.04,
+        "z_x2": 0.72
+      },
+      "element_role_ratio": {
+        "A": 1,
+        "B": 1,
+        "X": 3
+      },
+      "representative_sites": [
+        {
+          "role": "A",
+          "frac_coords": [
+            "x_a",
+            0.25,
+            "z_a"
+          ],
+          "wyckoff": "4c"
+        },
+        {
+          "role": "B",
+          "frac_coords": [
+            0,
+            0,
+            0
+          ],
+          "wyckoff": "4a"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            "x_x1",
+            0.25,
+            "z_x1"
+          ],
+          "wyckoff": "4c"
+        },
+        {
+          "role": "X",
+          "frac_coords": [
+            "x_x2",
+            "y_x2",
+            "z_x2"
+          ],
+          "wyckoff": "8d"
+        }
+      ],
+      "example_lattice": {
+        "a": 5.4,
+        "b": 7.6,
+        "c": 5.45,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0
+      }
+    }
+  },
+  "coordinate_convention": "Fd-3m and I41/amd template representatives use origin choice 1. Spinel u is supplied in origin choice 2 and converted by +1/8. Trigonal templates use hexagonal axes; orthorhombic perovskite uses Pnma axes.",
+  "example_geometry_is_experimental_data": false,
+  "aflow_database_count": 288,
+  "aflow_unique_prototype_count": 273,
+  "aflow_matches": [
+    {
+      "index": 0,
+      "id": "AB_hP6_154_a_b",
+      "tags": {
+        "pearson": "hP6",
+        "aflow": "AB_hP6_154_a_b",
+        "strukturbericht": "B9",
+        "mineral": "Cinnabar"
+      },
+      "counts": {
+        "Hg": 3.0,
+        "S": 3.0
+      },
+      "space_group_number": 154,
+      "source_formula": "HgS"
+    },
+    {
+      "index": 1,
+      "id": "AB2_tI6_139_a_e",
+      "tags": {
+        "pearson": "tI6",
+        "aflow": "AB2_tI6_139_a_e",
+        "strukturbericht": "C11_b",
+        "mineral": ""
+      },
+      "counts": {
+        "Mo": 1.0,
+        "Si": 2.0
+      },
+      "space_group_number": 139,
+      "source_formula": "Si2Mo"
+    },
+    {
+      "index": 2,
+      "id": "AB11CD3_cP16_221_a_dg_b_c",
+      "tags": {
+        "pearson": "cP16",
+        "aflow": "AB11CD3_cP16_221_a_dg_b_c",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Cr": 1.0,
+        "Fe": 11.0,
+        "Ni": 3.0,
+        "Mo": 1.0
+      },
+      "space_group_number": 221,
+      "source_formula": "CrFe11Ni3Mo"
+    },
+    {
+      "index": 3,
+      "id": "AB_oI4_44_a_b",
+      "tags": {
+        "pearson": "oI4",
+        "aflow": "AB_oI4_44_a_b",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "As": 1.0,
+        "Ga": 1.0
+      },
+      "space_group_number": 44,
+      "source_formula": "GaAs"
+    },
+    {
+      "index": 4,
+      "id": "A_mP4_4_2a",
+      "tags": {
+        "pearson": "mP4",
+        "aflow": "A_mP4_4_2a",
+        "strukturbericht": "None",
+        "mineral": "High Pressure (4-7GPa) Tellurium"
+      },
+      "counts": {
+        "Te": 4.0
+      },
+      "space_group_number": 4,
+      "source_formula": "Te"
+    },
+    {
+      "index": 5,
+      "id": "A_oC8_64_f",
+      "tags": {
+        "pearson": "oC8",
+        "aflow": "A_oC8_64_f",
+        "strukturbericht": "A11",
+        "mineral": "alpha"
+      },
+      "counts": {
+        "Ga": 4.0
+      },
+      "space_group_number": 64,
+      "source_formula": "Ga"
+    },
+    {
+      "index": 6,
+      "id": "A3B4_tI28_141_ad_h",
+      "tags": {
+        "pearson": "tI28",
+        "aflow": "A3B4_tI28_141_ad_h",
+        "strukturbericht": "None",
+        "mineral": "Hausmannite"
+      },
+      "counts": {
+        "Mn": 6.0,
+        "O": 8.0
+      },
+      "space_group_number": 141,
+      "source_formula": "Mn3O4"
+    },
+    {
+      "index": 7,
+      "id": "AB3C_oP20_62_c_cd_a",
+      "tags": {
+        "pearson": "oP20",
+        "aflow": "AB3C_oP20_62_c_cd_a",
+        "strukturbericht": "None",
+        "mineral": "Orthorhombic Perovskite"
+      },
+      "counts": {
+        "Ca": 4.0,
+        "Ti": 4.0,
+        "O": 12.0
+      },
+      "space_group_number": 62,
+      "source_formula": "CaTiO3"
+    },
+    {
+      "index": 8,
+      "id": "A2B3C7D_oP13_47_t_aq_eqrs_h",
+      "tags": {
+        "pearson": "oP13",
+        "aflow": "A2B3C7D_oP13_47_t_aq_eqrs_h",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ba": 2.0,
+        "Y": 1.0,
+        "Cu": 3.0,
+        "O": 7.0
+      },
+      "space_group_number": 47,
+      "source_formula": "Ba2YCu3O7"
+    },
+    {
+      "index": 9,
+      "id": "AB2C4_tI14_139_a_e_ce",
+      "tags": {
+        "pearson": "tI14",
+        "aflow": "AB2C4_tI14_139_a_e_ce",
+        "strukturbericht": "None",
+        "mineral": "(La,Ba)CuO4"
+      },
+      "counts": {
+        "Cu": 1.0,
+        "La": 2.0,
+        "O": 4.0
+      },
+      "space_group_number": 139,
+      "source_formula": "La2CuO4"
+    },
+    {
+      "index": 10,
+      "id": "AB2_oP6_58_a_g",
+      "tags": {
+        "pearson": "oP6",
+        "aflow": "AB2_oP6_58_a_g",
+        "strukturbericht": "C18",
+        "mineral": "Marcasite"
+      },
+      "counts": {
+        "Fe": 2.0,
+        "S": 4.0
+      },
+      "space_group_number": 58,
+      "source_formula": "FeS2"
+    },
+    {
+      "index": 11,
+      "id": "A_tP16_138_j",
+      "tags": {
+        "pearson": "tP16",
+        "aflow": "A_tP16_138_j",
+        "strukturbericht": "A18",
+        "mineral": ""
+      },
+      "counts": {
+        "Cl": 16.0
+      },
+      "space_group_number": 138,
+      "source_formula": "Cl2"
+    },
+    {
+      "index": 12,
+      "id": "A3B_tI16_139_cde_e",
+      "tags": {
+        "pearson": "tI16",
+        "aflow": "A3B_tI16_139_cde_e",
+        "strukturbericht": "D0_23",
+        "mineral": ""
+      },
+      "counts": {
+        "Al": 6.0,
+        "Zr": 2.0
+      },
+      "space_group_number": 139,
+      "source_formula": "ZrAl3"
+    },
+    {
+      "index": 13,
+      "id": "AB2_oP6_58_a_g",
+      "tags": {
+        "pearson": "oP6",
+        "aflow": "AB2_oP6_58_a_g",
+        "strukturbericht": "C35",
+        "mineral": "Hydrophilite"
+      },
+      "counts": {
+        "Ca": 2.0,
+        "Cl": 4.0
+      },
+      "space_group_number": 58,
+      "source_formula": "CaCl2"
+    },
+    {
+      "index": 14,
+      "id": "A2BC4D_tI16_121_d_a_i_b",
+      "tags": {
+        "pearson": "tI16",
+        "aflow": "A2BC4D_tI16_121_d_a_i_b",
+        "strukturbericht": "H2_6",
+        "mineral": "Stannite"
+      },
+      "counts": {
+        "Cu": 2.0,
+        "Fe": 1.0,
+        "S": 4.0,
+        "Sn": 1.0
+      },
+      "space_group_number": 121,
+      "source_formula": "FeCu2SnS4"
+    },
+    {
+      "index": 15,
+      "id": "A6B_hR7_166_g_a",
+      "tags": {
+        "pearson": "hR7",
+        "aflow": "A6B_hR7_166_g_a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "C": 6.0,
+        "Ca": 1.0
+      },
+      "space_group_number": 166,
+      "source_formula": "CaC6"
+    },
+    {
+      "index": 16,
+      "id": "AB3_tI16_140_b_ah",
+      "tags": {
+        "pearson": "tI16",
+        "aflow": "AB3_tI16_140_b_ah",
+        "strukturbericht": "D0_c",
+        "mineral": "Uranium Silicide"
+      },
+      "counts": {
+        "Si": 1.0,
+        "U": 3.0
+      },
+      "space_group_number": 140,
+      "source_formula": "U3Si"
+    },
+    {
+      "index": 17,
+      "id": "AB_hP12_194_af_bf",
+      "tags": {
+        "pearson": "hP12",
+        "aflow": "AB_hP12_194_af_bf",
+        "strukturbericht": "None",
+        "mineral": "Molybdenum Carbide MAX Phase"
+      },
+      "counts": {
+        "Mo": 6.0,
+        "C": 6.0
+      },
+      "space_group_number": 194,
+      "source_formula": "MoC"
+    },
+    {
+      "index": 18,
+      "id": "AB_cF8_216_c_a",
+      "tags": {
+        "pearson": "cF8",
+        "aflow": "AB_cF8_216_c_a",
+        "strukturbericht": "B3",
+        "mineral": "Zincblende, Sphalerite"
+      },
+      "counts": {
+        "S": 1.0,
+        "Zn": 1.0
+      },
+      "space_group_number": 216,
+      "source_formula": "ZnS"
+    },
+    {
+      "index": 19,
+      "id": "AB_cP6_221_c_d",
+      "tags": {
+        "pearson": "cP6",
+        "aflow": "AB_cP6_221_c_d",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Nb": 3.0,
+        "O": 3.0
+      },
+      "space_group_number": 221,
+      "source_formula": "NbO"
+    },
+    {
+      "index": 20,
+      "id": "AB2_cF48_227_c_e",
+      "tags": {
+        "pearson": "cF48",
+        "aflow": "AB2_cF48_227_c_e",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "C": 4.0,
+        "Ti": 8.0
+      },
+      "space_group_number": 227,
+      "source_formula": "Ti2C"
+    },
+    {
+      "index": 21,
+      "id": "A_tP30_136_bf2ij",
+      "tags": {
+        "pearson": "tP30",
+        "aflow": "A_tP30_136_bf2ij",
+        "strukturbericht": "A_b",
+        "mineral": "beta Uranium"
+      },
+      "counts": {
+        "U": 30.0
+      },
+      "space_group_number": 136,
+      "source_formula": "U"
+    },
+    {
+      "index": 22,
+      "id": "AB4_oC20_41_a_2b",
+      "tags": {
+        "pearson": "oC20",
+        "aflow": "AB4_oC20_41_a_2b",
+        "strukturbericht": "D1_c",
+        "mineral": ""
+      },
+      "counts": {
+        "Pt": 2.0,
+        "Sn": 8.0
+      },
+      "space_group_number": 41,
+      "source_formula": "Sn4Pt"
+    },
+    {
+      "index": 23,
+      "id": "A3B2_oP20_56_ce_e",
+      "tags": {
+        "pearson": "oP20",
+        "aflow": "A3B2_oP20_56_ce_e",
+        "strukturbericht": "D5_11",
+        "mineral": "Antimony trioxide"
+      },
+      "counts": {
+        "Sb": 8.0,
+        "O": 12.0
+      },
+      "space_group_number": 56,
+      "source_formula": "Sb2O3"
+    },
+    {
+      "index": 24,
+      "id": "A2B_oP12_62_2c_c",
+      "tags": {
+        "pearson": "oP12",
+        "aflow": "A2B_oP12_62_2c_c",
+        "strukturbericht": "C37",
+        "mineral": ""
+      },
+      "counts": {
+        "Co": 8.0,
+        "Si": 4.0
+      },
+      "space_group_number": 62,
+      "source_formula": "Co2Si"
+    },
+    {
+      "index": 25,
+      "id": "A_tP12_96_ab",
+      "tags": {
+        "pearson": "tP12",
+        "aflow": "A_tP12_96_ab",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Si": 12.0
+      },
+      "space_group_number": 96,
+      "source_formula": "Si"
+    },
+    {
+      "index": 26,
+      "id": "AB2_hP9_180_d_j",
+      "tags": {
+        "pearson": "hP9",
+        "aflow": "AB2_hP9_180_d_j",
+        "strukturbericht": "C40",
+        "mineral": ""
+      },
+      "counts": {
+        "Cr": 3.0,
+        "Si": 6.0
+      },
+      "space_group_number": 180,
+      "source_formula": "CrSi2"
+    },
+    {
+      "index": 27,
+      "id": "A_aP4_2_aci",
+      "tags": {
+        "pearson": "aP4",
+        "aflow": "A_aP4_2_aci",
+        "strukturbericht": "None",
+        "mineral": "High Pressure Californium"
+      },
+      "counts": {
+        "Cf": 4.0
+      },
+      "space_group_number": 2,
+      "source_formula": "Cf"
+    },
+    {
+      "index": 28,
+      "id": "A2BC4_cF56_227_d_a_e",
+      "tags": {
+        "pearson": "cF56",
+        "aflow": "A2BC4_cF56_227_d_a_e",
+        "strukturbericht": "H1_1",
+        "mineral": "Spinel"
+      },
+      "counts": {
+        "Al": 4.0,
+        "Mg": 2.0,
+        "O": 8.0
+      },
+      "space_group_number": 227,
+      "source_formula": "MgAl2O4"
+    },
+    {
+      "index": 29,
+      "id": "AB18C8_cF108_225_a_eh_f",
+      "tags": {
+        "pearson": "cF108",
+        "aflow": "AB18C8_cF108_225_a_eh_f",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Cr": 1.0,
+        "Fe": 18.0,
+        "Ni": 8.0
+      },
+      "space_group_number": 225,
+      "source_formula": "Cr(Fe9Ni4)2"
+    },
+    {
+      "index": 30,
+      "id": "A5B3C_hP18_186_2a3b_2ab_b",
+      "tags": {
+        "pearson": "hP18",
+        "aflow": "A5B3C_hP18_186_2a3b_2ab_b",
+        "strukturbericht": "E9_4",
+        "mineral": "Aluminum carbonitride"
+      },
+      "counts": {
+        "Al": 10.0,
+        "C": 6.0,
+        "N": 2.0
+      },
+      "space_group_number": 186,
+      "source_formula": "Al5C3N"
+    },
+    {
+      "index": 31,
+      "id": "AB3C_hR10_148_c_f_c",
+      "tags": {
+        "pearson": "hR10",
+        "aflow": "AB3C_hR10_148_c_f_c",
+        "strukturbericht": "None",
+        "mineral": "Ilmenite"
+      },
+      "counts": {
+        "Fe": 2.0,
+        "O": 6.0,
+        "Ti": 2.0
+      },
+      "space_group_number": 148,
+      "source_formula": "TiFeO3"
+    },
+    {
+      "index": 32,
+      "id": "A_oP8_62_2c",
+      "tags": {
+        "pearson": "oP8",
+        "aflow": "A_oP8_62_2c",
+        "strukturbericht": "A_c",
+        "mineral": "alpha Np"
+      },
+      "counts": {
+        "Np": 8.0
+      },
+      "space_group_number": 62,
+      "source_formula": "Np"
+    },
+    {
+      "index": 33,
+      "id": "ABC3_hR10_167_a_b_e",
+      "tags": {
+        "pearson": "hR10",
+        "aflow": "ABC3_hR10_167_a_b_e",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Li": 2.0,
+        "Nb": 2.0,
+        "O": 6.0
+      },
+      "space_group_number": 167,
+      "source_formula": "LiNbO3"
+    },
+    {
+      "index": 34,
+      "id": "AB_oC8_63_c_c",
+      "tags": {
+        "pearson": "oC8",
+        "aflow": "AB_oC8_63_c_c",
+        "strukturbericht": "B33",
+        "mineral": ""
+      },
+      "counts": {
+        "B": 2.0,
+        "Cr": 2.0
+      },
+      "space_group_number": 63,
+      "source_formula": "CrB"
+    },
+    {
+      "index": 35,
+      "id": "AB3_oP16_18_ab_3c",
+      "tags": {
+        "pearson": "oP16",
+        "aflow": "AB3_oP16_18_ab_3c",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ba": 4.0,
+        "S": 12.0
+      },
+      "space_group_number": 18,
+      "source_formula": "BaS3"
+    },
+    {
+      "index": 36,
+      "id": "A_mP64_14_16e",
+      "tags": {
+        "pearson": "mP64",
+        "aflow": "A_mP64_14_16e",
+        "strukturbericht": "A_k",
+        "mineral": "red selenium"
+      },
+      "counts": {
+        "Se": 64.0
+      },
+      "space_group_number": 14,
+      "source_formula": "Se"
+    },
+    {
+      "index": 37,
+      "id": "A_tI2_139_a",
+      "tags": {
+        "pearson": "tI2",
+        "aflow": "A_tI2_139_a",
+        "strukturbericht": "A_a",
+        "mineral": "Protactinium"
+      },
+      "counts": {
+        "Pa": 1.0
+      },
+      "space_group_number": 139,
+      "source_formula": "Pa"
+    },
+    {
+      "index": 38,
+      "id": "AB2C_cF16_225_a_c_b",
+      "tags": {
+        "pearson": "cF16",
+        "aflow": "AB2C_cF16_225_a_c_b",
+        "strukturbericht": "L2_1",
+        "mineral": "Heusler"
+      },
+      "counts": {
+        "Al": 1.0,
+        "Cu": 2.0,
+        "Mn": 1.0
+      },
+      "space_group_number": 225,
+      "source_formula": "MnAlCu2"
+    },
+    {
+      "index": 39,
+      "id": "AB_hR6_160_3a_3a",
+      "tags": {
+        "pearson": "hR6",
+        "aflow": "AB_hR6_160_3a_3a",
+        "strukturbericht": "None",
+        "mineral": "Moissanite 9R"
+      },
+      "counts": {
+        "C": 3.0,
+        "Si": 3.0
+      },
+      "space_group_number": 160,
+      "source_formula": "SiC"
+    },
+    {
+      "index": 40,
+      "id": "A12B_tI26_139_fij_a",
+      "tags": {
+        "pearson": "tI26",
+        "aflow": "A12B_tI26_139_fij_a",
+        "strukturbericht": "D2_b",
+        "mineral": ""
+      },
+      "counts": {
+        "Mn": 12.0,
+        "Th": 1.0
+      },
+      "space_group_number": 139,
+      "source_formula": "ThMn12"
+    },
+    {
+      "index": 41,
+      "id": "AB_oP8_62_c_c",
+      "tags": {
+        "pearson": "oP8",
+        "aflow": "AB_oP8_62_c_c",
+        "strukturbericht": "B29",
+        "mineral": ""
+      },
+      "counts": {
+        "Sn": 4.0,
+        "S": 4.0
+      },
+      "space_group_number": 62,
+      "source_formula": "SnS"
+    },
+    {
+      "index": 42,
+      "id": "A2B3_tI80_141_ceh_3h",
+      "tags": {
+        "pearson": "tI80",
+        "aflow": "A2B3_tI80_141_ceh_3h",
+        "strukturbericht": "None",
+        "mineral": "beta indium sulfide"
+      },
+      "counts": {
+        "In": 16.0,
+        "S": 24.0
+      },
+      "space_group_number": 141,
+      "source_formula": "In2S3"
+    },
+    {
+      "index": 43,
+      "id": "A2B_oP12_62_2c_c",
+      "tags": {
+        "pearson": "oP12",
+        "aflow": "A2B_oP12_62_2c_c",
+        "strukturbericht": "C25",
+        "mineral": ""
+      },
+      "counts": {
+        "Hg": 4.0,
+        "Cl": 8.0
+      },
+      "space_group_number": 62,
+      "source_formula": "HgCl2"
+    },
+    {
+      "index": 44,
+      "id": "A_hP4_194_bc",
+      "tags": {
+        "pearson": "hP4",
+        "aflow": "A_hP4_194_bc",
+        "strukturbericht": "A9",
+        "mineral": "Graphite"
+      },
+      "counts": {
+        "C": 4.0
+      },
+      "space_group_number": 194,
+      "source_formula": "C"
+    },
+    {
+      "index": 45,
+      "id": "A3B_cI32_204_g_c",
+      "tags": {
+        "pearson": "cI32",
+        "aflow": "A3B_cI32_204_g_c",
+        "strukturbericht": "D0_2",
+        "mineral": "Skutterudite"
+      },
+      "counts": {
+        "As": 12.0,
+        "Co": 4.0
+      },
+      "space_group_number": 204,
+      "source_formula": "CoAs3"
+    },
+    {
+      "index": 46,
+      "id": "AB2_mC6_12_a_i",
+      "tags": {
+        "pearson": "mC6",
+        "aflow": "AB2_mC6_12_a_i",
+        "strukturbericht": "C34",
+        "mineral": "Calaverite"
+      },
+      "counts": {
+        "Au": 1.0,
+        "Te": 2.0
+      },
+      "space_group_number": 12,
+      "source_formula": "Te2Au"
+    },
+    {
+      "index": 47,
+      "id": "A_hP2_194_c",
+      "tags": {
+        "pearson": "hP2",
+        "aflow": "A_hP2_194_c",
+        "strukturbericht": "A3",
+        "mineral": "Magnesium"
+      },
+      "counts": {
+        "Mg": 2.0
+      },
+      "space_group_number": 194,
+      "source_formula": "Mg"
+    },
+    {
+      "index": 48,
+      "id": "A3B_hP8_194_h_c",
+      "tags": {
+        "pearson": "hP8",
+        "aflow": "A3B_hP8_194_h_c",
+        "strukturbericht": "D0_19",
+        "mineral": ""
+      },
+      "counts": {
+        "Ni": 6.0,
+        "Sn": 2.0
+      },
+      "space_group_number": 194,
+      "source_formula": "Ni3Sn"
+    },
+    {
+      "index": 49,
+      "id": "A6B_cP7_221_f_a",
+      "tags": {
+        "pearson": "cP7",
+        "aflow": "A6B_cP7_221_f_a",
+        "strukturbericht": "D2_1",
+        "mineral": "Calcium hexaboride"
+      },
+      "counts": {
+        "Ca": 1.0,
+        "B": 6.0
+      },
+      "space_group_number": 221,
+      "source_formula": "CaB6"
+    },
+    {
+      "index": 50,
+      "id": "A2B3_hR10_167_c_e",
+      "tags": {
+        "pearson": "hR10",
+        "aflow": "A2B3_hR10_167_c_e",
+        "strukturbericht": "D5_1",
+        "mineral": "Corundum"
+      },
+      "counts": {
+        "Al": 4.0,
+        "O": 6.0
+      },
+      "space_group_number": 167,
+      "source_formula": "Al2O3"
+    },
+    {
+      "index": 51,
+      "id": "A2B_hP9_189_fg_bc",
+      "tags": {
+        "pearson": "hP9",
+        "aflow": "A2B_hP9_189_fg_bc",
+        "strukturbericht": "C22",
+        "mineral": ""
+      },
+      "counts": {
+        "Fe": 6.0,
+        "P": 3.0
+      },
+      "space_group_number": 189,
+      "source_formula": "Fe2P"
+    },
+    {
+      "index": 52,
+      "id": "AB5C_tP7_123_b_ci_a",
+      "tags": {
+        "pearson": "tP7",
+        "aflow": "AB5C_tP7_123_b_ci_a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ho": 1.0,
+        "Ga": 5.0,
+        "Co": 1.0
+      },
+      "space_group_number": 123,
+      "source_formula": "HoGa5Co"
+    },
+    {
+      "index": 53,
+      "id": "A5B2_hR7_166_a2c_c",
+      "tags": {
+        "pearson": "hR7",
+        "aflow": "A5B2_hR7_166_a2c_c",
+        "strukturbericht": "D8_i",
+        "mineral": "Molybdenum Boride"
+      },
+      "counts": {
+        "B": 5.0,
+        "Mo": 2.0
+      },
+      "space_group_number": 166,
+      "source_formula": "B5Mo2"
+    },
+    {
+      "index": 54,
+      "id": "ABCD_oP16_57_d_c_d_d",
+      "tags": {
+        "pearson": "oP16",
+        "aflow": "ABCD_oP16_57_d_c_d_d",
+        "strukturbericht": "F5_9",
+        "mineral": "Potassium thiocyanate"
+      },
+      "counts": {
+        "K": 4.0,
+        "C": 4.0,
+        "S": 4.0,
+        "N": 4.0
+      },
+      "space_group_number": 57,
+      "source_formula": "KCSN"
+    },
+    {
+      "index": 55,
+      "id": "AB4_tI10_87_a_h",
+      "tags": {
+        "pearson": "tI10",
+        "aflow": "AB4_tI10_87_a_h",
+        "strukturbericht": "D1_a",
+        "mineral": ""
+      },
+      "counts": {
+        "Mo": 1.0,
+        "Ni": 4.0
+      },
+      "space_group_number": 87,
+      "source_formula": "Ni4Mo"
+    },
+    {
+      "index": 56,
+      "id": "AB2_oP24_28_acd_2c3d",
+      "tags": {
+        "pearson": "oP24",
+        "aflow": "AB2_oP24_28_acd_2c3d",
+        "strukturbericht": "C46",
+        "mineral": "Krennerite"
+      },
+      "counts": {
+        "Te": 16.0,
+        "Au": 8.0
+      },
+      "space_group_number": 28,
+      "source_formula": "Te2Au"
+    },
+    {
+      "index": 57,
+      "id": "A2B_tI12_140_h_a",
+      "tags": {
+        "pearson": "tI12",
+        "aflow": "A2B_tI12_140_h_a",
+        "strukturbericht": "C16",
+        "mineral": "Khatyrkite"
+      },
+      "counts": {
+        "Al": 4.0,
+        "Cu": 2.0
+      },
+      "space_group_number": 140,
+      "source_formula": "Al2Cu"
+    },
+    {
+      "index": 58,
+      "id": "A2B_oC24_20_abc_c",
+      "tags": {
+        "pearson": "oC24",
+        "aflow": "A2B_oC24_20_abc_c",
+        "strukturbericht": "None",
+        "mineral": "High (Orthorhombic) Tridymite"
+      },
+      "counts": {
+        "O": 8.0,
+        "Si": 4.0
+      },
+      "space_group_number": 20,
+      "source_formula": "SiO2"
+    },
+    {
+      "index": 59,
+      "id": "ABCD_tP8_129_c_b_a_c",
+      "tags": {
+        "pearson": "tP8",
+        "aflow": "ABCD_tP8_129_c_b_a_c",
+        "strukturbericht": "None",
+        "mineral": "Parent of FeAs superconductors"
+      },
+      "counts": {
+        "Zr": 2.0,
+        "Cu": 2.0,
+        "Si": 2.0,
+        "As": 2.0
+      },
+      "space_group_number": 129,
+      "source_formula": "ZrCuSiAs"
+    },
+    {
+      "index": 60,
+      "id": "A_hR3_166_ac",
+      "tags": {
+        "pearson": "hR3",
+        "aflow": "A_hR3_166_ac",
+        "strukturbericht": "C19",
+        "mineral": "alpha Samarium"
+      },
+      "counts": {
+        "Sm": 3.0
+      },
+      "space_group_number": 166,
+      "source_formula": "Sm"
+    },
+    {
+      "index": 61,
+      "id": "A2B_tP12_92_b_a",
+      "tags": {
+        "pearson": "tP12",
+        "aflow": "A2B_tP12_92_b_a",
+        "strukturbericht": "None",
+        "mineral": "low (alpha) Cristobalite"
+      },
+      "counts": {
+        "Si": 4.0,
+        "O": 8.0
+      },
+      "space_group_number": 92,
+      "source_formula": "SiO2"
+    },
+    {
+      "index": 62,
+      "id": "A_mP16_11_8e",
+      "tags": {
+        "pearson": "mP16",
+        "aflow": "A_mP16_11_8e",
+        "strukturbericht": "None",
+        "mineral": "alpha Pu"
+      },
+      "counts": {
+        "Pu": 16.0
+      },
+      "space_group_number": 11,
+      "source_formula": "Pu"
+    },
+    {
+      "index": 63,
+      "id": "AB_hP4_186_b_b",
+      "tags": {
+        "pearson": "hP4",
+        "aflow": "AB_hP4_186_b_b",
+        "strukturbericht": "B4",
+        "mineral": "Wurtzite"
+      },
+      "counts": {
+        "Zn": 2.0,
+        "S": 2.0
+      },
+      "space_group_number": 186,
+      "source_formula": "ZnS"
+    },
+    {
+      "index": 64,
+      "id": "A2B_tI12_141_e_a",
+      "tags": {
+        "pearson": "tI12",
+        "aflow": "A2B_tI12_141_e_a",
+        "strukturbericht": "C5",
+        "mineral": "Anatase"
+      },
+      "counts": {
+        "O": 4.0,
+        "Ti": 2.0
+      },
+      "space_group_number": 141,
+      "source_formula": "TiO2"
+    },
+    {
+      "index": 65,
+      "id": "AB_hP4_186_b_a",
+      "tags": {
+        "pearson": "hP4",
+        "aflow": "AB_hP4_186_b_a",
+        "strukturbericht": "B12",
+        "mineral": ""
+      },
+      "counts": {
+        "B": 2.0,
+        "N": 2.0
+      },
+      "space_group_number": 186,
+      "source_formula": "BN"
+    },
+    {
+      "index": 66,
+      "id": "A12B_cF52_225_i_a",
+      "tags": {
+        "pearson": "cF52",
+        "aflow": "A12B_cF52_225_i_a",
+        "strukturbericht": "D2_f",
+        "mineral": ""
+      },
+      "counts": {
+        "B": 12.0,
+        "U": 1.0
+      },
+      "space_group_number": 225,
+      "source_formula": "UB12"
+    },
+    {
+      "index": 67,
+      "id": "AB27CD3_cP32_221_a_dij_b_c",
+      "tags": {
+        "pearson": "cP32",
+        "aflow": "AB27CD3_cP32_221_a_dij_b_c",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Cr": 1.0,
+        "Fe": 27.0,
+        "Ni": 3.0,
+        "Mo": 1.0
+      },
+      "space_group_number": 221,
+      "source_formula": "CrFe27Ni3Mo"
+    },
+    {
+      "index": 68,
+      "id": "A_tI4_141_a",
+      "tags": {
+        "pearson": "tI4",
+        "aflow": "A_tI4_141_a",
+        "strukturbericht": "A5",
+        "mineral": "beta Sn"
+      },
+      "counts": {
+        "Sn": 2.0
+      },
+      "space_group_number": 141,
+      "source_formula": "Sn"
+    },
+    {
+      "index": 69,
+      "id": "A3B_cI8_229_b_a",
+      "tags": {
+        "pearson": "cI8",
+        "aflow": "A3B_cI8_229_b_a",
+        "strukturbericht": "None",
+        "mineral": "High-temperature superconductor"
+      },
+      "counts": {
+        "H": 3.0,
+        "S": 1.0
+      },
+      "space_group_number": 229,
+      "source_formula": "H3S"
+    },
+    {
+      "index": 70,
+      "id": "A2B2C_oC80_64_efg_efg_df",
+      "tags": {
+        "pearson": "oC80",
+        "aflow": "A2B2C_oC80_64_efg_efg_df",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "B": 16.0,
+        "C": 16.0,
+        "Mg": 8.0
+      },
+      "space_group_number": 64,
+      "source_formula": "Mg(BC)2"
+    },
+    {
+      "index": 71,
+      "id": "A_hR2_166_c",
+      "tags": {
+        "pearson": "hR2",
+        "aflow": "A_hR2_166_c",
+        "strukturbericht": "None",
+        "mineral": "beta oxygen"
+      },
+      "counts": {
+        "O": 2.0
+      },
+      "space_group_number": 166,
+      "source_formula": "O2"
+    },
+    {
+      "index": 72,
+      "id": "A_cP1_221_a",
+      "tags": {
+        "pearson": "cP1",
+        "aflow": "A_cP1_221_a",
+        "strukturbericht": "A_h",
+        "mineral": "alpha Po"
+      },
+      "counts": {
+        "Po": 1.0
+      },
+      "space_group_number": 221,
+      "source_formula": "Po"
+    },
+    {
+      "index": 73,
+      "id": "AB_oP8_62_c_c",
+      "tags": {
+        "pearson": "oP8",
+        "aflow": "AB_oP8_62_c_c",
+        "strukturbericht": "B27",
+        "mineral": "Iron Boride"
+      },
+      "counts": {
+        "Fe": 4.0,
+        "B": 4.0
+      },
+      "space_group_number": 62,
+      "source_formula": "FeB"
+    },
+    {
+      "index": 74,
+      "id": "A7B_cF32_225_bd_a",
+      "tags": {
+        "pearson": "cF32",
+        "aflow": "A7B_cF32_225_bd_a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ca": 7.0,
+        "Ge": 1.0
+      },
+      "space_group_number": 225,
+      "source_formula": "Ca7Ge"
+    },
+    {
+      "index": 75,
+      "id": "ABC4_tI96_142_e_ab_2g",
+      "tags": {
+        "pearson": "tI96",
+        "aflow": "ABC4_tI96_142_e_ab_2g",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "P": 8.0,
+        "Pr": 8.0,
+        "S": 32.0
+      },
+      "space_group_number": 142,
+      "source_formula": "PrPS4"
+    },
+    {
+      "index": 76,
+      "id": "A4B_cI40_197_cde_c",
+      "tags": {
+        "pearson": "cI40",
+        "aflow": "A4B_cI40_197_cde_c",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ga": 16.0,
+        "Ni": 4.0
+      },
+      "space_group_number": 197,
+      "source_formula": "Ga4Ni"
+    },
+    {
+      "index": 77,
+      "id": "A2BC_oC8_38_e_a_b",
+      "tags": {
+        "pearson": "oC8",
+        "aflow": "A2BC_oC8_38_e_a_b",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "C": 2.0,
+        "Ce": 1.0,
+        "Ni": 1.0
+      },
+      "space_group_number": 38,
+      "source_formula": "CeNiC2"
+    },
+    {
+      "index": 78,
+      "id": "AB2_oF72_43_ab_3b",
+      "tags": {
+        "pearson": "oF72",
+        "aflow": "AB2_oF72_43_ab_3b",
+        "strukturbericht": "C44",
+        "mineral": "Germanium disuphide"
+      },
+      "counts": {
+        "Ge": 6.0,
+        "S": 12.0
+      },
+      "space_group_number": 43,
+      "source_formula": "GeS2"
+    },
+    {
+      "index": 79,
+      "id": "AB_mP4_11_e_e",
+      "tags": {
+        "pearson": "mP4",
+        "aflow": "AB_mP4_11_e_e",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ti": 2.0,
+        "Ni": 2.0
+      },
+      "space_group_number": 11,
+      "source_formula": "TiNi"
+    },
+    {
+      "index": 80,
+      "id": "AB_hR2_166_a_b",
+      "tags": {
+        "pearson": "hR2",
+        "aflow": "AB_hR2_166_a_b",
+        "strukturbericht": "L1_1",
+        "mineral": ""
+      },
+      "counts": {
+        "Cu": 1.0,
+        "Pt": 1.0
+      },
+      "space_group_number": 166,
+      "source_formula": "CuPt"
+    },
+    {
+      "index": 81,
+      "id": "AB3C3_cF112_227_c_de_f",
+      "tags": {
+        "pearson": "cF112",
+        "aflow": "AB3C3_cF112_227_c_de_f",
+        "strukturbericht": "E9_3",
+        "mineral": ""
+      },
+      "counts": {
+        "C": 4.0,
+        "Fe": 12.0,
+        "W": 12.0
+      },
+      "space_group_number": 227,
+      "source_formula": "Fe3W3C"
+    },
+    {
+      "index": 82,
+      "id": "AB2_oC24_41_2a_2b",
+      "tags": {
+        "pearson": "oC24",
+        "aflow": "AB2_oC24_41_2a_2b",
+        "strukturbericht": "C_e",
+        "mineral": ""
+      },
+      "counts": {
+        "Pd": 4.0,
+        "Sn": 8.0
+      },
+      "space_group_number": 41,
+      "source_formula": "Sn2Pd"
+    },
+    {
+      "index": 83,
+      "id": "A9B16C7_cF128_225_acd_2f_be",
+      "tags": {
+        "pearson": "cF128",
+        "aflow": "A9B16C7_cF128_225_acd_2f_be",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Cr": 9.0,
+        "Fe": 16.0,
+        "Ni": 7.0
+      },
+      "space_group_number": 225,
+      "source_formula": "Cr9Fe16Ni7"
+    },
+    {
+      "index": 84,
+      "id": "AB_oP8_33_a_a",
+      "tags": {
+        "pearson": "oP8",
+        "aflow": "AB_oP8_33_a_a",
+        "strukturbericht": "None",
+        "mineral": "Modderite"
+      },
+      "counts": {
+        "Co": 4.0,
+        "As": 4.0
+      },
+      "space_group_number": 33,
+      "source_formula": "CoAs"
+    },
+    {
+      "index": 85,
+      "id": "A7B6_hR13_166_ah_3c",
+      "tags": {
+        "pearson": "hR13",
+        "aflow": "A7B6_hR13_166_ah_3c",
+        "strukturbericht": "D8_5",
+        "mineral": "Frank-Kasper $\\mu$ Phase"
+      },
+      "counts": {
+        "Fe": 7.0,
+        "W": 6.0
+      },
+      "space_group_number": 166,
+      "source_formula": "Fe7W6"
+    },
+    {
+      "index": 86,
+      "id": "AB3C4_oP16_31_a_ab_2ab",
+      "tags": {
+        "pearson": "oP16",
+        "aflow": "AB3C4_oP16_31_a_ab_2ab",
+        "strukturbericht": "H2_5",
+        "mineral": "Enargite"
+      },
+      "counts": {
+        "Cu": 6.0,
+        "As": 2.0,
+        "S": 8.0
+      },
+      "space_group_number": 31,
+      "source_formula": "Cu3AsS4"
+    },
+    {
+      "index": 87,
+      "id": "AB2_hP3_191_a_d",
+      "tags": {
+        "pearson": "hP3",
+        "aflow": "AB2_hP3_191_a_d",
+        "strukturbericht": "C32",
+        "mineral": "hexagonal omega structure"
+      },
+      "counts": {
+        "Al": 1.0,
+        "B": 2.0
+      },
+      "space_group_number": 191,
+      "source_formula": "AlB2"
+    },
+    {
+      "index": 88,
+      "id": "AB4C3_cI16_229_a_c_b",
+      "tags": {
+        "pearson": "cI16",
+        "aflow": "AB4C3_cI16_229_a_c_b",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Cr": 1.0,
+        "Fe": 4.0,
+        "Ni": 3.0
+      },
+      "space_group_number": 229,
+      "source_formula": "CrFe4Ni3"
+    },
+    {
+      "index": 89,
+      "id": "AB2_oI6_71_a_g",
+      "tags": {
+        "pearson": "oI6",
+        "aflow": "AB2_oI6_71_a_g",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Mo": 1.0,
+        "Pt": 2.0
+      },
+      "space_group_number": 71,
+      "source_formula": "MoPt2"
+    },
+    {
+      "index": 90,
+      "id": "A_mP32_14_8e",
+      "tags": {
+        "pearson": "mP32",
+        "aflow": "A_mP32_14_8e",
+        "strukturbericht": "A_l",
+        "mineral": "beta Selenium"
+      },
+      "counts": {
+        "Se": 32.0
+      },
+      "space_group_number": 14,
+      "source_formula": "Se"
+    },
+    {
+      "index": 91,
+      "id": "ABC3_hR10_161_a_a_b",
+      "tags": {
+        "pearson": "hR10",
+        "aflow": "ABC3_hR10_161_a_a_b",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Li": 2.0,
+        "Nb": 2.0,
+        "O": 6.0
+      },
+      "space_group_number": 161,
+      "source_formula": "LiNbO3"
+    },
+    {
+      "index": 92,
+      "id": "A_hR1_166_a",
+      "tags": {
+        "pearson": "hR1",
+        "aflow": "A_hR1_166_a",
+        "strukturbericht": "A10",
+        "mineral": "alpha"
+      },
+      "counts": {
+        "Hg": 1.0
+      },
+      "space_group_number": 166,
+      "source_formula": "Hg"
+    },
+    {
+      "index": 93,
+      "id": "A2B_cF24_227_c_a",
+      "tags": {
+        "pearson": "cF24",
+        "aflow": "A2B_cF24_227_c_a",
+        "strukturbericht": "C9",
+        "mineral": "high (beta) Cristobalite"
+      },
+      "counts": {
+        "O": 4.0,
+        "Si": 2.0
+      },
+      "space_group_number": 227,
+      "source_formula": "SiO2"
+    },
+    {
+      "index": 94,
+      "id": "AB_tP4_129_a_c",
+      "tags": {
+        "pearson": "tP4",
+        "aflow": "AB_tP4_129_a_c",
+        "strukturbericht": "B10",
+        "mineral": "lead oxide"
+      },
+      "counts": {
+        "Pb": 2.0,
+        "O": 2.0
+      },
+      "space_group_number": 129,
+      "source_formula": "PbO"
+    },
+    {
+      "index": 95,
+      "id": "AB2_oI6_71_a_i",
+      "tags": {
+        "pearson": "oI6",
+        "aflow": "AB2_oI6_71_a_i",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Re": 1.0,
+        "Si": 2.0
+      },
+      "space_group_number": 71,
+      "source_formula": "ReSi2"
+    },
+    {
+      "index": 96,
+      "id": "AB_hP2_187_d_a",
+      "tags": {
+        "pearson": "hP2",
+        "aflow": "AB_hP2_187_d_a",
+        "strukturbericht": "B_h",
+        "mineral": "Tungsten Carbide"
+      },
+      "counts": {
+        "W": 1.0,
+        "C": 1.0
+      },
+      "space_group_number": 187,
+      "source_formula": "WC"
+    },
+    {
+      "index": 97,
+      "id": "A5B8_cI52_217_ce_cg",
+      "tags": {
+        "pearson": "cI52",
+        "aflow": "A5B8_cI52_217_ce_cg",
+        "strukturbericht": "None",
+        "mineral": "gamma-brass"
+      },
+      "counts": {
+        "Cu": 10.0,
+        "Zn": 16.0
+      },
+      "space_group_number": 217,
+      "source_formula": "Zn8Cu5"
+    },
+    {
+      "index": 98,
+      "id": "A2B_oP12_19_2a_a",
+      "tags": {
+        "pearson": "oP12",
+        "aflow": "A2B_oP12_19_2a_a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ag": 8.0,
+        "Se": 4.0
+      },
+      "space_group_number": 19,
+      "source_formula": "Ag2Se"
+    },
+    {
+      "index": 99,
+      "id": "ABC3_mP10_11_e_e_ef",
+      "tags": {
+        "pearson": "mP10",
+        "aflow": "ABC3_mP10_11_e_e_ef",
+        "strukturbericht": "G0_6",
+        "mineral": "Potassium chlorate"
+      },
+      "counts": {
+        "K": 2.0,
+        "Cl": 2.0,
+        "O": 6.0
+      },
+      "space_group_number": 11,
+      "source_formula": "KClO3"
+    },
+    {
+      "index": 100,
+      "id": "AB_tP4_129_c_c",
+      "tags": {
+        "pearson": "tP4",
+        "aflow": "AB_tP4_129_c_c",
+        "strukturbericht": "B11",
+        "mineral": "gamma CuTi"
+      },
+      "counts": {
+        "Ti": 2.0,
+        "Cu": 2.0
+      },
+      "space_group_number": 129,
+      "source_formula": "TiCu"
+    },
+    {
+      "index": 101,
+      "id": "AB_cP8_198_a_a",
+      "tags": {
+        "pearson": "cP8",
+        "aflow": "AB_cP8_198_a_a",
+        "strukturbericht": "B21",
+        "mineral": "alpha carbon monoxide"
+      },
+      "counts": {
+        "C": 4.0,
+        "O": 4.0
+      },
+      "space_group_number": 198,
+      "source_formula": "CO"
+    },
+    {
+      "index": 102,
+      "id": "AB32C48_cI162_204_a_2efg_2gh",
+      "tags": {
+        "pearson": "cI162",
+        "aflow": "AB32C48_cI162_204_a_2efg_2gh",
+        "strukturbericht": "None",
+        "mineral": "Bergman Structure: Mg32(Al,Zn)49 Bergman"
+      },
+      "counts": {
+        "Al": 1.0,
+        "Mg": 32.0,
+        "Zn": 48.0
+      },
+      "space_group_number": 204,
+      "source_formula": "Mg32AlZn48"
+    },
+    {
+      "index": 103,
+      "id": "A2B_tI6_139_d_a",
+      "tags": {
+        "pearson": "tI6",
+        "aflow": "A2B_tI6_139_d_a",
+        "strukturbericht": "L\\'2",
+        "mineral": ""
+      },
+      "counts": {
+        "H": 2.0,
+        "Th": 1.0
+      },
+      "space_group_number": 139,
+      "source_formula": "ThH2"
+    },
+    {
+      "index": 104,
+      "id": "AB4_cP5_215_a_e",
+      "tags": {
+        "pearson": "cP5",
+        "aflow": "AB4_cP5_215_a_e",
+        "strukturbericht": "None",
+        "mineral": "Iron carbide"
+      },
+      "counts": {
+        "Fe": 4.0,
+        "C": 1.0
+      },
+      "space_group_number": 215,
+      "source_formula": "Fe4C"
+    },
+    {
+      "index": 105,
+      "id": "A3B_cP8_223_c_a",
+      "tags": {
+        "pearson": "cP8",
+        "aflow": "A3B_cP8_223_c_a",
+        "strukturbericht": "A15",
+        "mineral": ""
+      },
+      "counts": {
+        "Cr": 6.0,
+        "Si": 2.0
+      },
+      "space_group_number": 223,
+      "source_formula": "Cr3Si"
+    },
+    {
+      "index": 106,
+      "id": "AB3C4_oP32_33_a_3a_4a",
+      "tags": {
+        "pearson": "oP32",
+        "aflow": "AB3C4_oP32_33_a_3a_4a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "K": 12.0,
+        "As": 4.0,
+        "S": 16.0
+      },
+      "space_group_number": 33,
+      "source_formula": "K3AsS4"
+    },
+    {
+      "index": 107,
+      "id": "ABC2_aP16_1_4a_4a_8a",
+      "tags": {
+        "pearson": "aP16",
+        "aflow": "ABC2_aP16_1_4a_4a_8a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "K": 4.0,
+        "As": 4.0,
+        "Se": 8.0
+      },
+      "space_group_number": 1,
+      "source_formula": "KAsSe2"
+    },
+    {
+      "index": 108,
+      "id": "A4B5_tI18_139_i_ah",
+      "tags": {
+        "pearson": "tI18",
+        "aflow": "A4B5_tI18_139_i_ah",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "V": 4.0,
+        "Zn": 5.0
+      },
+      "space_group_number": 139,
+      "source_formula": "V4Zn5"
+    },
+    {
+      "index": 109,
+      "id": "A_hP1_191_a",
+      "tags": {
+        "pearson": "hP1",
+        "aflow": "A_hP1_191_a",
+        "strukturbericht": "A_f",
+        "mineral": "Hg_xSn"
+      },
+      "counts": {
+        "Sn": 1.0
+      },
+      "space_group_number": 191,
+      "source_formula": "Sn"
+    },
+    {
+      "index": 110,
+      "id": "ABC_hP6_194_c_d_a",
+      "tags": {
+        "pearson": "hP6",
+        "aflow": "ABC_hP6_194_c_d_a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Li": 2.0,
+        "B": 2.0,
+        "C": 2.0
+      },
+      "space_group_number": 194,
+      "source_formula": "LiBC"
+    },
+    {
+      "index": 111,
+      "id": "AB_hR6_160_b_b",
+      "tags": {
+        "pearson": "hR6",
+        "aflow": "AB_hR6_160_b_b",
+        "strukturbericht": "B13",
+        "mineral": "Millerite"
+      },
+      "counts": {
+        "Ni": 3.0,
+        "S": 3.0
+      },
+      "space_group_number": 160,
+      "source_formula": "NiS"
+    },
+    {
+      "index": 112,
+      "id": "A2B_tP6_136_f_a",
+      "tags": {
+        "pearson": "tP6",
+        "aflow": "A2B_tP6_136_f_a",
+        "strukturbericht": "C4",
+        "mineral": "Rutile"
+      },
+      "counts": {
+        "Ti": 2.0,
+        "O": 4.0
+      },
+      "space_group_number": 136,
+      "source_formula": "TiO2"
+    },
+    {
+      "index": 113,
+      "id": "A2B_cP6_224_b_a",
+      "tags": {
+        "pearson": "cP6",
+        "aflow": "A2B_cP6_224_b_a",
+        "strukturbericht": "C3",
+        "mineral": "Cuprite"
+      },
+      "counts": {
+        "Cu": 4.0,
+        "O": 2.0
+      },
+      "space_group_number": 224,
+      "source_formula": "Cu2O"
+    },
+    {
+      "index": 114,
+      "id": "A_hP4_194_ac",
+      "tags": {
+        "pearson": "hP4",
+        "aflow": "A_hP4_194_ac",
+        "strukturbericht": "A3'",
+        "mineral": "alpha La"
+      },
+      "counts": {
+        "La": 4.0
+      },
+      "space_group_number": 194,
+      "source_formula": "La"
+    },
+    {
+      "index": 115,
+      "id": "AB2_hP12_194_f_ah",
+      "tags": {
+        "pearson": "hP12",
+        "aflow": "AB2_hP12_194_f_ah",
+        "strukturbericht": "C14",
+        "mineral": "Hexagonal Laves"
+      },
+      "counts": {
+        "Mg": 4.0,
+        "Zn": 8.0
+      },
+      "space_group_number": 194,
+      "source_formula": "MgZn2"
+    },
+    {
+      "index": 116,
+      "id": "A_mC4_12_i",
+      "tags": {
+        "pearson": "mC4",
+        "aflow": "A_mC4_12_i",
+        "strukturbericht": "None",
+        "mineral": "alpha oxygen"
+      },
+      "counts": {
+        "O": 2.0
+      },
+      "space_group_number": 12,
+      "source_formula": "O2"
+    },
+    {
+      "index": 117,
+      "id": "A2B_mP12_14_2e_e",
+      "tags": {
+        "pearson": "mP12",
+        "aflow": "A2B_mP12_14_2e_e",
+        "strukturbericht": "C43",
+        "mineral": "Baddeleyite"
+      },
+      "counts": {
+        "Zr": 4.0,
+        "O": 8.0
+      },
+      "space_group_number": 14,
+      "source_formula": "ZrO2"
+    },
+    {
+      "index": 118,
+      "id": "A2B_mC48_15_ae3f_2f",
+      "tags": {
+        "pearson": "mC48",
+        "aflow": "A2B_mC48_15_ae3f_2f",
+        "strukturbericht": "None",
+        "mineral": "Coesite"
+      },
+      "counts": {
+        "O": 16.0,
+        "Si": 8.0
+      },
+      "space_group_number": 15,
+      "source_formula": "SiO2"
+    },
+    {
+      "index": 119,
+      "id": "AB5_cF24_216_a_ce",
+      "tags": {
+        "pearson": "cF24",
+        "aflow": "AB5_cF24_216_a_ce",
+        "strukturbericht": "C15_b",
+        "mineral": ""
+      },
+      "counts": {
+        "Au": 1.0,
+        "Be": 5.0
+      },
+      "space_group_number": 216,
+      "source_formula": "Be5Au"
+    },
+    {
+      "index": 120,
+      "id": "ABC6D2_mC40_15_e_e_3f_f",
+      "tags": {
+        "pearson": "mC40",
+        "aflow": "ABC6D2_mC40_15_e_e_3f_f",
+        "strukturbericht": "None",
+        "mineral": "Esseneite"
+      },
+      "counts": {
+        "Ca": 2.0,
+        "Fe": 2.0,
+        "O": 12.0,
+        "Si": 4.0
+      },
+      "space_group_number": 15,
+      "source_formula": "CaFe(SiO3)2"
+    },
+    {
+      "index": 121,
+      "id": "AB2_cF12_225_a_c",
+      "tags": {
+        "pearson": "cF12",
+        "aflow": "AB2_cF12_225_a_c",
+        "strukturbericht": "C1",
+        "mineral": "Fluorite"
+      },
+      "counts": {
+        "Ca": 1.0,
+        "F": 2.0
+      },
+      "space_group_number": 225,
+      "source_formula": "CaF2"
+    },
+    {
+      "index": 122,
+      "id": "A_cF136_227_aeg",
+      "tags": {
+        "pearson": "cF136",
+        "aflow": "A_cF136_227_aeg",
+        "strukturbericht": "None",
+        "mineral": "Clathrate"
+      },
+      "counts": {
+        "Si": 34.0
+      },
+      "space_group_number": 227,
+      "source_formula": "Si"
+    },
+    {
+      "index": 123,
+      "id": "A2B_oI12_72_j_a",
+      "tags": {
+        "pearson": "oI12",
+        "aflow": "A2B_oI12_72_j_a",
+        "strukturbericht": "C42",
+        "mineral": "Silicon Disuphide"
+      },
+      "counts": {
+        "S": 4.0,
+        "Si": 2.0
+      },
+      "space_group_number": 72,
+      "source_formula": "SiS2"
+    },
+    {
+      "index": 124,
+      "id": "A_hR1_166_a",
+      "tags": {
+        "pearson": "hR1",
+        "aflow": "A_hR1_166_a",
+        "strukturbericht": "A_i",
+        "mineral": "beta Polonium"
+      },
+      "counts": {
+        "Po": 1.0
+      },
+      "space_group_number": 166,
+      "source_formula": "Po"
+    },
+    {
+      "index": 125,
+      "id": "AB2_cF96_227_e_cf",
+      "tags": {
+        "pearson": "cF96",
+        "aflow": "AB2_cF96_227_e_cf",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ni": 8.0,
+        "Ti": 16.0
+      },
+      "space_group_number": 227,
+      "source_formula": "Ti2Ni"
+    },
+    {
+      "index": 126,
+      "id": "A4B3_cI112_230_af_g",
+      "tags": {
+        "pearson": "cI112",
+        "aflow": "A4B3_cI112_230_af_g",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ga": 32.0,
+        "Ni": 24.0
+      },
+      "space_group_number": 230,
+      "source_formula": "Ga4Ni3"
+    },
+    {
+      "index": 127,
+      "id": "AB2_hP24_194_ef_fgh",
+      "tags": {
+        "pearson": "hP24",
+        "aflow": "AB2_hP24_194_ef_fgh",
+        "strukturbericht": "C36",
+        "mineral": "Hexagonal Laves"
+      },
+      "counts": {
+        "Mg": 8.0,
+        "Ni": 16.0
+      },
+      "space_group_number": 194,
+      "source_formula": "MgNi2"
+    },
+    {
+      "index": 128,
+      "id": "A_mC34_12_ah3i2j",
+      "tags": {
+        "pearson": "mC34",
+        "aflow": "A_mC34_12_ah3i2j",
+        "strukturbericht": "None",
+        "mineral": "beta Plutonium"
+      },
+      "counts": {
+        "Pu": 17.0
+      },
+      "space_group_number": 12,
+      "source_formula": "Pu"
+    },
+    {
+      "index": 129,
+      "id": "A_cP8_205_c",
+      "tags": {
+        "pearson": "cP8",
+        "aflow": "A_cP8_205_c",
+        "strukturbericht": "None",
+        "mineral": "Cubic alpha N2"
+      },
+      "counts": {
+        "N": 8.0
+      },
+      "space_group_number": 205,
+      "source_formula": "N2"
+    },
+    {
+      "index": 130,
+      "id": "A3BC_tP5_99_bc_a_b",
+      "tags": {
+        "pearson": "tP5",
+        "aflow": "A3BC_tP5_99_bc_a_b",
+        "strukturbericht": "None",
+        "mineral": "Pb(Zr_(1-x)Ti_x)O3"
+      },
+      "counts": {
+        "Zr": 1.0,
+        "Pb": 1.0,
+        "O": 3.0
+      },
+      "space_group_number": 99,
+      "source_formula": "ZrPbO3"
+    },
+    {
+      "index": 131,
+      "id": "AB2_hP6_194_b_f",
+      "tags": {
+        "pearson": "hP6",
+        "aflow": "AB2_hP6_194_b_f",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ca": 2.0,
+        "In": 4.0
+      },
+      "space_group_number": 194,
+      "source_formula": "CaIn2"
+    },
+    {
+      "index": 132,
+      "id": "A2B_hP9_152_c_a",
+      "tags": {
+        "pearson": "hP9",
+        "aflow": "A2B_hP9_152_c_a",
+        "strukturbericht": "None",
+        "mineral": "quartz (alpha)"
+      },
+      "counts": {
+        "Si": 3.0,
+        "O": 6.0
+      },
+      "space_group_number": 152,
+      "source_formula": "SiO2"
+    },
+    {
+      "index": 133,
+      "id": "A3B7_oP40_62_cd_3c2d",
+      "tags": {
+        "pearson": "oP40",
+        "aflow": "A3B7_oP40_62_cd_3c2d",
+        "strukturbericht": "D10_1",
+        "mineral": ""
+      },
+      "counts": {
+        "Cr": 28.0,
+        "C": 12.0
+      },
+      "space_group_number": 62,
+      "source_formula": "Cr7C3"
+    },
+    {
+      "index": 134,
+      "id": "A2B3_tP10_127_g_ah",
+      "tags": {
+        "pearson": "tP10",
+        "aflow": "A2B3_tP10_127_g_ah",
+        "strukturbericht": "D5_a",
+        "mineral": ""
+      },
+      "counts": {
+        "U": 6.0,
+        "Si": 4.0
+      },
+      "space_group_number": 127,
+      "source_formula": "U3Si2"
+    },
+    {
+      "index": 135,
+      "id": "AB_oP8_62_c_c",
+      "tags": {
+        "pearson": "oP8",
+        "aflow": "AB_oP8_62_c_c",
+        "strukturbericht": "B16",
+        "mineral": ""
+      },
+      "counts": {
+        "Ge": 4.0,
+        "S": 4.0
+      },
+      "space_group_number": 62,
+      "source_formula": "GeS"
+    },
+    {
+      "index": 136,
+      "id": "A_tP4_129_ac",
+      "tags": {
+        "pearson": "tP4",
+        "aflow": "A_tP4_129_ac",
+        "strukturbericht": "A_d",
+        "mineral": "beta Np"
+      },
+      "counts": {
+        "Np": 4.0
+      },
+      "space_group_number": 129,
+      "source_formula": "Np"
+    },
+    {
+      "index": 137,
+      "id": "A2B_hP9_147_g_ad",
+      "tags": {
+        "pearson": "hP9",
+        "aflow": "A2B_hP9_147_g_ad",
+        "strukturbericht": "B_b",
+        "mineral": "zeta silver zinc"
+      },
+      "counts": {
+        "Zn": 3.0,
+        "Ag": 6.0
+      },
+      "space_group_number": 147,
+      "source_formula": "ZnAg2"
+    },
+    {
+      "index": 138,
+      "id": "AB_mC8_15_c_e",
+      "tags": {
+        "pearson": "mC8",
+        "aflow": "AB_mC8_15_c_e",
+        "strukturbericht": "B26",
+        "mineral": "Tenorite"
+      },
+      "counts": {
+        "Cu": 2.0,
+        "O": 2.0
+      },
+      "space_group_number": 15,
+      "source_formula": "CuO"
+    },
+    {
+      "index": 139,
+      "id": "A12B_cI26_204_g_a",
+      "tags": {
+        "pearson": "cI26",
+        "aflow": "A12B_cI26_204_g_a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Al": 12.0,
+        "W": 1.0
+      },
+      "space_group_number": 204,
+      "source_formula": "Al12W"
+    },
+    {
+      "index": 140,
+      "id": "A_tP50_134_b2m2n",
+      "tags": {
+        "pearson": "tP50",
+        "aflow": "A_tP50_134_b2m2n",
+        "strukturbericht": "A_g",
+        "mineral": "T-50 Boron"
+      },
+      "counts": {
+        "B": 50.0
+      },
+      "space_group_number": 134,
+      "source_formula": "B"
+    },
+    {
+      "index": 141,
+      "id": "A5B2_hP14_194_abdf_f",
+      "tags": {
+        "pearson": "hP14",
+        "aflow": "A5B2_hP14_194_abdf_f",
+        "strukturbericht": "D8_h",
+        "mineral": "Tungsten boride"
+      },
+      "counts": {
+        "B": 10.0,
+        "W": 4.0
+      },
+      "space_group_number": 194,
+      "source_formula": "B5W2"
+    },
+    {
+      "index": 142,
+      "id": "AB_oF8_69_a_b",
+      "tags": {
+        "pearson": "oF8",
+        "aflow": "AB_oF8_69_a_b",
+        "strukturbericht": "B24",
+        "mineral": ""
+      },
+      "counts": {
+        "F": 1.0,
+        "Tl": 1.0
+      },
+      "space_group_number": 69,
+      "source_formula": "TlF"
+    },
+    {
+      "index": 143,
+      "id": "ABC3_hR10_167_a_b_e",
+      "tags": {
+        "pearson": "hR10",
+        "aflow": "ABC3_hR10_167_a_b_e",
+        "strukturbericht": "G0_1",
+        "mineral": "Calcite"
+      },
+      "counts": {
+        "C": 2.0,
+        "Ca": 2.0,
+        "O": 6.0
+      },
+      "space_group_number": 167,
+      "source_formula": "CaCO3"
+    },
+    {
+      "index": 144,
+      "id": "A4B_cI10_217_c_a",
+      "tags": {
+        "pearson": "cI10",
+        "aflow": "A4B_cI10_217_c_a",
+        "strukturbericht": "None",
+        "mineral": "Silicon tetrafluoride"
+      },
+      "counts": {
+        "F": 4.0,
+        "Si": 1.0
+      },
+      "space_group_number": 217,
+      "source_formula": "SiF4"
+    },
+    {
+      "index": 145,
+      "id": "A2B_oC12_36_2a_a",
+      "tags": {
+        "pearson": "oC12",
+        "aflow": "A2B_oC12_36_2a_a",
+        "strukturbericht": "C24",
+        "mineral": ""
+      },
+      "counts": {
+        "Br": 4.0,
+        "Hg": 2.0
+      },
+      "space_group_number": 36,
+      "source_formula": "HgBr2"
+    },
+    {
+      "index": 146,
+      "id": "A2B_hP12_194_cg_f",
+      "tags": {
+        "pearson": "hP12",
+        "aflow": "A2B_hP12_194_cg_f",
+        "strukturbericht": "C10",
+        "mineral": "beta Tridymite"
+      },
+      "counts": {
+        "Si": 4.0,
+        "O": 8.0
+      },
+      "space_group_number": 194,
+      "source_formula": "SiO2"
+    },
+    {
+      "index": 147,
+      "id": "ABC2_tP4_123_d_a_f",
+      "tags": {
+        "pearson": "tP4",
+        "aflow": "ABC2_tP4_123_d_a_f",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ca": 1.0,
+        "Cu": 1.0,
+        "O": 2.0
+      },
+      "space_group_number": 123,
+      "source_formula": "CaCuO2"
+    },
+    {
+      "index": 148,
+      "id": "AB_cI16_199_a_a",
+      "tags": {
+        "pearson": "cI16",
+        "aflow": "AB_cI16_199_a_a",
+        "strukturbericht": "B_a",
+        "mineral": ""
+      },
+      "counts": {
+        "Co": 4.0,
+        "U": 4.0
+      },
+      "space_group_number": 199,
+      "source_formula": "UCo"
+    },
+    {
+      "index": 149,
+      "id": "AB_tP2_123_a_d",
+      "tags": {
+        "pearson": "tP2",
+        "aflow": "AB_tP2_123_a_d",
+        "strukturbericht": "L1_0",
+        "mineral": "Tetraauricupride"
+      },
+      "counts": {
+        "Cu": 1.0,
+        "Au": 1.0
+      },
+      "space_group_number": 123,
+      "source_formula": "CuAu"
+    },
+    {
+      "index": 150,
+      "id": "ABC2_tI16_122_a_b_d",
+      "tags": {
+        "pearson": "tI16",
+        "aflow": "ABC2_tI16_122_a_b_d",
+        "strukturbericht": "E1_1",
+        "mineral": "Chalcopyrite"
+      },
+      "counts": {
+        "Cu": 2.0,
+        "Fe": 2.0,
+        "S": 4.0
+      },
+      "space_group_number": 122,
+      "source_formula": "FeCuS2"
+    },
+    {
+      "index": 151,
+      "id": "A_oF8_70_a",
+      "tags": {
+        "pearson": "oF8",
+        "aflow": "A_oF8_70_a",
+        "strukturbericht": "None",
+        "mineral": "gamma plutonium"
+      },
+      "counts": {
+        "Pu": 2.0
+      },
+      "space_group_number": 70,
+      "source_formula": "Pu"
+    },
+    {
+      "index": 152,
+      "id": "A_hR12_166_2h",
+      "tags": {
+        "pearson": "hR12",
+        "aflow": "A_hR12_166_2h",
+        "strukturbericht": "None",
+        "mineral": "alpha boron"
+      },
+      "counts": {
+        "B": 12.0
+      },
+      "space_group_number": 166,
+      "source_formula": "B"
+    },
+    {
+      "index": 153,
+      "id": "A3B_hP24_151_3c_2a",
+      "tags": {
+        "pearson": "hP24",
+        "aflow": "A3B_hP24_151_3c_2a",
+        "strukturbericht": "D0_4",
+        "mineral": "Chromium trichloride"
+      },
+      "counts": {
+        "Cr": 6.0,
+        "Cl": 18.0
+      },
+      "space_group_number": 151,
+      "source_formula": "CrCl3"
+    },
+    {
+      "index": 154,
+      "id": "AB2C_oP16_62_c_2c_c",
+      "tags": {
+        "pearson": "oP16",
+        "aflow": "AB2C_oP16_62_c_2c_c",
+        "strukturbericht": "F5_6",
+        "mineral": "Chalcostibite"
+      },
+      "counts": {
+        "Cu": 4.0,
+        "Sb": 4.0,
+        "S": 8.0
+      },
+      "space_group_number": 62,
+      "source_formula": "CuSbS2"
+    },
+    {
+      "index": 155,
+      "id": "AB_tP16_84_cej_k",
+      "tags": {
+        "pearson": "tP16",
+        "aflow": "AB_tP16_84_cej_k",
+        "strukturbericht": "B34",
+        "mineral": ""
+      },
+      "counts": {
+        "Pd": 8.0,
+        "S": 8.0
+      },
+      "space_group_number": 84,
+      "source_formula": "PdS"
+    },
+    {
+      "index": 156,
+      "id": "A2B_oP24_61_2c_c",
+      "tags": {
+        "pearson": "oP24",
+        "aflow": "A2B_oP24_61_2c_c",
+        "strukturbericht": "C21",
+        "mineral": "Brookite"
+      },
+      "counts": {
+        "Ti": 8.0,
+        "O": 16.0
+      },
+      "space_group_number": 61,
+      "source_formula": "TiO2"
+    },
+    {
+      "index": 157,
+      "id": "A3B2_hP5_164_ad_d",
+      "tags": {
+        "pearson": "hP5",
+        "aflow": "A3B2_hP5_164_ad_d",
+        "strukturbericht": "D5_13",
+        "mineral": ""
+      },
+      "counts": {
+        "Al": 3.0,
+        "Ni": 2.0
+      },
+      "space_group_number": 164,
+      "source_formula": "Al3Ni2"
+    },
+    {
+      "index": 158,
+      "id": "ABC_cF12_216_b_c_a",
+      "tags": {
+        "pearson": "cF12",
+        "aflow": "ABC_cF12_216_b_c_a",
+        "strukturbericht": "C1_b",
+        "mineral": "half-Heusler"
+      },
+      "counts": {
+        "Ag": 1.0,
+        "As": 1.0,
+        "Mg": 1.0
+      },
+      "space_group_number": 216,
+      "source_formula": "MgAgAs"
+    },
+    {
+      "index": 159,
+      "id": "ABC4_oP12_16_ag_cd_2u",
+      "tags": {
+        "pearson": "oP12",
+        "aflow": "ABC4_oP12_16_ag_cd_2u",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Al": 2.0,
+        "P": 2.0,
+        "S": 8.0
+      },
+      "space_group_number": 16,
+      "source_formula": "AlPS4"
+    },
+    {
+      "index": 160,
+      "id": "AB_hR26_148_b2f_a2f",
+      "tags": {
+        "pearson": "hR26",
+        "aflow": "AB_hR26_148_b2f_a2f",
+        "strukturbericht": "None",
+        "mineral": "beta-prime palladium aluminum"
+      },
+      "counts": {
+        "Al": 13.0,
+        "Pd": 13.0
+      },
+      "space_group_number": 148,
+      "source_formula": "AlPd"
+    },
+    {
+      "index": 161,
+      "id": "AB2_oP6_58_a_g",
+      "tags": {
+        "pearson": "oP6",
+        "aflow": "AB2_oP6_58_a_g",
+        "strukturbericht": "None",
+        "mineral": "zeta iron carbide"
+      },
+      "counts": {
+        "Fe": 4.0,
+        "C": 2.0
+      },
+      "space_group_number": 58,
+      "source_formula": "Fe2C"
+    },
+    {
+      "index": 162,
+      "id": "A2B_tI24_141_2e_e",
+      "tags": {
+        "pearson": "tI24",
+        "aflow": "A2B_tI24_141_2e_e",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ga": 8.0,
+        "Hf": 4.0
+      },
+      "space_group_number": 141,
+      "source_formula": "HfGa2"
+    },
+    {
+      "index": 163,
+      "id": "AB11_cP36_221_c_agij",
+      "tags": {
+        "pearson": "cP36",
+        "aflow": "AB11_cP36_221_c_agij",
+        "strukturbericht": "D2_e",
+        "mineral": ""
+      },
+      "counts": {
+        "Ba": 3.0,
+        "Hg": 33.0
+      },
+      "space_group_number": 221,
+      "source_formula": "BaHg11"
+    },
+    {
+      "index": 164,
+      "id": "A_cF4_225_a",
+      "tags": {
+        "pearson": "cF4",
+        "aflow": "A_cF4_225_a",
+        "strukturbericht": "A1",
+        "mineral": "Copper"
+      },
+      "counts": {
+        "Cu": 1.0
+      },
+      "space_group_number": 225,
+      "source_formula": "Cu"
+    },
+    {
+      "index": 165,
+      "id": "A_hP6_194_h",
+      "tags": {
+        "pearson": "hP6",
+        "aflow": "A_hP6_194_h",
+        "strukturbericht": "None",
+        "mineral": "Theoretical Carbon Structure"
+      },
+      "counts": {
+        "C": 6.0
+      },
+      "space_group_number": 194,
+      "source_formula": "C"
+    },
+    {
+      "index": 166,
+      "id": "AB3_oC8_65_a_bf",
+      "tags": {
+        "pearson": "oC8",
+        "aflow": "AB3_oC8_65_a_bf",
+        "strukturbericht": "L1_3",
+        "mineral": ""
+      },
+      "counts": {
+        "Cd": 1.0,
+        "Pt": 3.0
+      },
+      "space_group_number": 65,
+      "source_formula": "CdPt3"
+    },
+    {
+      "index": 167,
+      "id": "A2B7_cI54_229_e_afh",
+      "tags": {
+        "pearson": "cI54",
+        "aflow": "A2B7_cI54_229_e_afh",
+        "strukturbericht": "L2_2",
+        "mineral": ""
+      },
+      "counts": {
+        "Sb": 6.0,
+        "Tl": 21.0
+      },
+      "space_group_number": 229,
+      "source_formula": "Tl7Sb2"
+    },
+    {
+      "index": 168,
+      "id": "AB_oP8_57_d_d",
+      "tags": {
+        "pearson": "oP8",
+        "aflow": "AB_oP8_57_d_d",
+        "strukturbericht": "None",
+        "mineral": "TlF-II"
+      },
+      "counts": {
+        "Tl": 4.0,
+        "F": 4.0
+      },
+      "space_group_number": 57,
+      "source_formula": "TlF"
+    },
+    {
+      "index": 169,
+      "id": "AB2CD2_hP36_163_h_i_bf_i",
+      "tags": {
+        "pearson": "hP36",
+        "aflow": "AB2CD2_hP36_163_h_i_bf_i",
+        "strukturbericht": "F5_10",
+        "mineral": "Potassium Silver Cyanide"
+      },
+      "counts": {
+        "K": 6.0,
+        "Ag": 6.0,
+        "C": 12.0,
+        "N": 12.0
+      },
+      "space_group_number": 163,
+      "source_formula": "KAg(CN)2"
+    },
+    {
+      "index": 170,
+      "id": "AB2C_oC16_63_c_2c_c",
+      "tags": {
+        "pearson": "oC16",
+        "aflow": "AB2C_oC16_63_c_2c_c",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Cu": 2.0,
+        "O": 4.0,
+        "Sr": 2.0
+      },
+      "space_group_number": 63,
+      "source_formula": "SrCuO2"
+    },
+    {
+      "index": 171,
+      "id": "A3B5_oC16_65_ah_bej",
+      "tags": {
+        "pearson": "oC16",
+        "aflow": "A3B5_oC16_65_ah_bej",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ga": 3.0,
+        "Pt": 5.0
+      },
+      "space_group_number": 65,
+      "source_formula": "Ga3Pt5"
+    },
+    {
+      "index": 172,
+      "id": "AB_cF8_225_a_b",
+      "tags": {
+        "pearson": "cF8",
+        "aflow": "AB_cF8_225_a_b",
+        "strukturbericht": "B1",
+        "mineral": "Halite, Rock Salt"
+      },
+      "counts": {
+        "Cl": 1.0,
+        "Na": 1.0
+      },
+      "space_group_number": 225,
+      "source_formula": "NaCl"
+    },
+    {
+      "index": 173,
+      "id": "ABC2_hR4_166_a_b_c",
+      "tags": {
+        "pearson": "hR4",
+        "aflow": "ABC2_hR4_166_a_b_c",
+        "strukturbericht": "F5_1",
+        "mineral": "Caswellsilverite"
+      },
+      "counts": {
+        "Cr": 1.0,
+        "Na": 1.0,
+        "S": 2.0
+      },
+      "space_group_number": 166,
+      "source_formula": "NaCrS2"
+    },
+    {
+      "index": 174,
+      "id": "A_oC8_64_f",
+      "tags": {
+        "pearson": "oC8",
+        "aflow": "A_oC8_64_f",
+        "strukturbericht": "A17",
+        "mineral": "black P"
+      },
+      "counts": {
+        "P": 4.0
+      },
+      "space_group_number": 64,
+      "source_formula": "P"
+    },
+    {
+      "index": 175,
+      "id": "A_hP4_194_f",
+      "tags": {
+        "pearson": "hP4",
+        "aflow": "A_hP4_194_f",
+        "strukturbericht": "None",
+        "mineral": "Lonsdaleite"
+      },
+      "counts": {
+        "C": 4.0
+      },
+      "space_group_number": 194,
+      "source_formula": "C"
+    },
+    {
+      "index": 176,
+      "id": "AB2_hP3_164_a_d",
+      "tags": {
+        "pearson": "hP3",
+        "aflow": "AB2_hP3_164_a_d",
+        "strukturbericht": "C6",
+        "mineral": "trigonal omega"
+      },
+      "counts": {
+        "Cd": 1.0,
+        "I": 2.0
+      },
+      "space_group_number": 164,
+      "source_formula": "CdI2"
+    },
+    {
+      "index": 177,
+      "id": "A_cP8_198_2a",
+      "tags": {
+        "pearson": "cP8",
+        "aflow": "A_cP8_198_2a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "N": 8.0
+      },
+      "space_group_number": 198,
+      "source_formula": "N2"
+    },
+    {
+      "index": 178,
+      "id": "A3B_hP24_165_adg_f",
+      "tags": {
+        "pearson": "hP24",
+        "aflow": "A3B_hP24_165_adg_f",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ho": 6.0,
+        "H": 18.0
+      },
+      "space_group_number": 165,
+      "source_formula": "HoH3"
+    },
+    {
+      "index": 179,
+      "id": "A2B_hP9_150_ef_bd",
+      "tags": {
+        "pearson": "hP9",
+        "aflow": "A2B_hP9_150_ef_bd",
+        "strukturbericht": "C22",
+        "mineral": ""
+      },
+      "counts": {
+        "Fe": 6.0,
+        "P": 3.0
+      },
+      "space_group_number": 150,
+      "source_formula": "Fe2P"
+    },
+    {
+      "index": 180,
+      "id": "AB_hR16_148_cf_cf",
+      "tags": {
+        "pearson": "hR16",
+        "aflow": "AB_hR16_148_cf_cf",
+        "strukturbericht": "None",
+        "mineral": "Cubane"
+      },
+      "counts": {
+        "C": 8.0,
+        "H": 8.0
+      },
+      "space_group_number": 148,
+      "source_formula": "HC"
+    },
+    {
+      "index": 181,
+      "id": "ABC_tP6_129_c_a_c",
+      "tags": {
+        "pearson": "tP6",
+        "aflow": "ABC_tP6_129_c_a_c",
+        "strukturbericht": "E0_1",
+        "mineral": "Matlockite"
+      },
+      "counts": {
+        "Pb": 2.0,
+        "Cl": 2.0,
+        "F": 2.0
+      },
+      "space_group_number": 129,
+      "source_formula": "PbClF"
+    },
+    {
+      "index": 182,
+      "id": "A_hP4_186_ab",
+      "tags": {
+        "pearson": "hP4",
+        "aflow": "A_hP4_186_ab",
+        "strukturbericht": "None",
+        "mineral": "graphite"
+      },
+      "counts": {
+        "C": 4.0
+      },
+      "space_group_number": 186,
+      "source_formula": "C"
+    },
+    {
+      "index": 183,
+      "id": "A2B_oP12_62_2c_c",
+      "tags": {
+        "pearson": "oP12",
+        "aflow": "A2B_oP12_62_2c_c",
+        "strukturbericht": "C23",
+        "mineral": "Cotunnite"
+      },
+      "counts": {
+        "Pb": 4.0,
+        "Cl": 8.0
+      },
+      "space_group_number": 62,
+      "source_formula": "PbCl2"
+    },
+    {
+      "index": 184,
+      "id": "AB3_hP8_194_c_bf",
+      "tags": {
+        "pearson": "hP8",
+        "aflow": "AB3_hP8_194_c_bf",
+        "strukturbericht": "D0_18",
+        "mineral": "Sodium arsenide"
+      },
+      "counts": {
+        "Na": 6.0,
+        "As": 2.0
+      },
+      "space_group_number": 194,
+      "source_formula": "Na3As"
+    },
+    {
+      "index": 185,
+      "id": "AB3_tP8_113_a_ce",
+      "tags": {
+        "pearson": "tP8",
+        "aflow": "AB3_tP8_113_a_ce",
+        "strukturbericht": "D0_17",
+        "mineral": "Barium trisulfide"
+      },
+      "counts": {
+        "Ba": 2.0,
+        "S": 6.0
+      },
+      "space_group_number": 113,
+      "source_formula": "BaS3"
+    },
+    {
+      "index": 186,
+      "id": "ABC4_mP12_13_e_a_2g",
+      "tags": {
+        "pearson": "mP12",
+        "aflow": "ABC4_mP12_13_e_a_2g",
+        "strukturbericht": "E1_b",
+        "mineral": "Sylvanite"
+      },
+      "counts": {
+        "Ag": 2.0,
+        "Te": 8.0,
+        "Au": 2.0
+      },
+      "space_group_number": 13,
+      "source_formula": "AgTe4Au"
+    },
+    {
+      "index": 187,
+      "id": "A_oC8_64_f",
+      "tags": {
+        "pearson": "oC8",
+        "aflow": "A_oC8_64_f",
+        "strukturbericht": "A14",
+        "mineral": ""
+      },
+      "counts": {
+        "I": 4.0
+      },
+      "space_group_number": 64,
+      "source_formula": "I"
+    },
+    {
+      "index": 188,
+      "id": "A_mP84_13_21g",
+      "tags": {
+        "pearson": "mP84",
+        "aflow": "A_mP84_13_21g",
+        "strukturbericht": "None",
+        "mineral": "Hittorf"
+      },
+      "counts": {
+        "P": 84.0
+      },
+      "space_group_number": 13,
+      "source_formula": "P"
+    },
+    {
+      "index": 189,
+      "id": "A3B2_cI40_220_d_c",
+      "tags": {
+        "pearson": "cI40",
+        "aflow": "A3B2_cI40_220_d_c",
+        "strukturbericht": "D5_c",
+        "mineral": "Plutonium carbide"
+      },
+      "counts": {
+        "C": 12.0,
+        "Pu": 8.0
+      },
+      "space_group_number": 220,
+      "source_formula": "Pu2C3"
+    },
+    {
+      "index": 190,
+      "id": "AB_tI8_141_a_b",
+      "tags": {
+        "pearson": "tI8",
+        "aflow": "AB_tI8_141_a_b",
+        "strukturbericht": "\"40\"",
+        "mineral": "alpha Niobium phosphide"
+      },
+      "counts": {
+        "Nb": 2.0,
+        "P": 2.0
+      },
+      "space_group_number": 141,
+      "source_formula": "NbP"
+    },
+    {
+      "index": 191,
+      "id": "A_hR105_166_bc9h4i",
+      "tags": {
+        "pearson": "hR105",
+        "aflow": "A_hR105_166_bc9h4i",
+        "strukturbericht": "None",
+        "mineral": "beta Boron"
+      },
+      "counts": {
+        "B": 105.0
+      },
+      "space_group_number": 166,
+      "source_formula": "B"
+    },
+    {
+      "index": 192,
+      "id": "AB3_oP16_62_c_cd",
+      "tags": {
+        "pearson": "oP16",
+        "aflow": "AB3_oP16_62_c_cd",
+        "strukturbericht": "D0_11",
+        "mineral": "Cementite"
+      },
+      "counts": {
+        "Fe": 12.0,
+        "C": 4.0
+      },
+      "space_group_number": 62,
+      "source_formula": "Fe3C"
+    },
+    {
+      "index": 193,
+      "id": "AB_tI16_140_ab_h",
+      "tags": {
+        "pearson": "tI16",
+        "aflow": "AB_tI16_140_ab_h",
+        "strukturbericht": "B37",
+        "mineral": "I4/mcm"
+      },
+      "counts": {
+        "Se": 4.0,
+        "Tl": 4.0
+      },
+      "space_group_number": 140,
+      "source_formula": "TlSe"
+    },
+    {
+      "index": 194,
+      "id": "AB2_cP12_205_a_c",
+      "tags": {
+        "pearson": "cP12",
+        "aflow": "AB2_cP12_205_a_c",
+        "strukturbericht": "C2",
+        "mineral": "Pyrite"
+      },
+      "counts": {
+        "Fe": 4.0,
+        "S": 8.0
+      },
+      "space_group_number": 205,
+      "source_formula": "FeS2"
+    },
+    {
+      "index": 195,
+      "id": "A2B_oC12_63_2c_c",
+      "tags": {
+        "pearson": "oC12",
+        "aflow": "A2B_oC12_63_2c_c",
+        "strukturbericht": "C49",
+        "mineral": "Zirconium Disilicide"
+      },
+      "counts": {
+        "Si": 4.0,
+        "Zr": 2.0
+      },
+      "space_group_number": 63,
+      "source_formula": "ZrSi2"
+    },
+    {
+      "index": 196,
+      "id": "AB_cF16_227_a_b",
+      "tags": {
+        "pearson": "cF16",
+        "aflow": "AB_cF16_227_a_b",
+        "strukturbericht": "B32",
+        "mineral": "Zintl Phase"
+      },
+      "counts": {
+        "Na": 2.0,
+        "Tl": 2.0
+      },
+      "space_group_number": 227,
+      "source_formula": "NaTl"
+    },
+    {
+      "index": 197,
+      "id": "AB3_mC16_12_g_ij",
+      "tags": {
+        "pearson": "mC16",
+        "aflow": "AB3_mC16_12_g_ij",
+        "strukturbericht": "D0_15",
+        "mineral": "Aluminum trichloride"
+      },
+      "counts": {
+        "Al": 2.0,
+        "Cl": 6.0
+      },
+      "space_group_number": 12,
+      "source_formula": "AlCl3"
+    },
+    {
+      "index": 198,
+      "id": "A_hR2_166_c",
+      "tags": {
+        "pearson": "hR2",
+        "aflow": "A_hR2_166_c",
+        "strukturbericht": "None",
+        "mineral": "rhombohedral graphite"
+      },
+      "counts": {
+        "C": 2.0
+      },
+      "space_group_number": 166,
+      "source_formula": "C"
+    },
+    {
+      "index": 199,
+      "id": "AB_oP2_25_b_a",
+      "tags": {
+        "pearson": "oP2",
+        "aflow": "AB_oP2_25_b_a",
+        "strukturbericht": "None",
+        "mineral": "High Pressure Cadmuum Telluride"
+      },
+      "counts": {
+        "Cd": 1.0,
+        "Te": 1.0
+      },
+      "space_group_number": 25,
+      "source_formula": "CdTe"
+    },
+    {
+      "index": 200,
+      "id": "AB_tP8_136_g_f",
+      "tags": {
+        "pearson": "tP8",
+        "aflow": "AB_tP8_136_g_f",
+        "strukturbericht": "None",
+        "mineral": "beta beryllia"
+      },
+      "counts": {
+        "Be": 4.0,
+        "O": 4.0
+      },
+      "space_group_number": 136,
+      "source_formula": "BeO"
+    },
+    {
+      "index": 201,
+      "id": "A_oF128_70_4h",
+      "tags": {
+        "pearson": "oF128",
+        "aflow": "A_oF128_70_4h",
+        "strukturbericht": "A16",
+        "mineral": "alpha"
+      },
+      "counts": {
+        "S": 32.0
+      },
+      "space_group_number": 70,
+      "source_formula": "S"
+    },
+    {
+      "index": 202,
+      "id": "AB5_hP6_191_a_cg",
+      "tags": {
+        "pearson": "hP6",
+        "aflow": "AB5_hP6_191_a_cg",
+        "strukturbericht": "D2_d",
+        "mineral": ""
+      },
+      "counts": {
+        "Ca": 1.0,
+        "Cu": 5.0
+      },
+      "space_group_number": 191,
+      "source_formula": "CaCu5"
+    },
+    {
+      "index": 203,
+      "id": "AB3C6_cI80_206_a_d_e",
+      "tags": {
+        "pearson": "cI80",
+        "aflow": "AB3C6_cI80_206_a_d_e",
+        "strukturbericht": "D5_3",
+        "mineral": "Bixbyite (Mn,Fe)2O4"
+      },
+      "counts": {
+        "Fe": 4.0,
+        "Mn": 12.0,
+        "O": 24.0
+      },
+      "space_group_number": 206,
+      "source_formula": "Mn3FeO6"
+    },
+    {
+      "index": 204,
+      "id": "A_cI58_217_ac2g",
+      "tags": {
+        "pearson": "cI58",
+        "aflow": "A_cI58_217_ac2g",
+        "strukturbericht": "A12",
+        "mineral": "alpha"
+      },
+      "counts": {
+        "Mn": 29.0
+      },
+      "space_group_number": 217,
+      "source_formula": "Mn"
+    },
+    {
+      "index": 205,
+      "id": "A2B_mP12_3_bc3e_2e",
+      "tags": {
+        "pearson": "mP12",
+        "aflow": "A2B_mP12_3_bc3e_2e",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Si": 4.0,
+        "O": 8.0
+      },
+      "space_group_number": 3,
+      "source_formula": "SiO2"
+    },
+    {
+      "index": 206,
+      "id": "AB_hP12_186_a2b_a2b",
+      "tags": {
+        "pearson": "hP12",
+        "aflow": "AB_hP12_186_a2b_a2b",
+        "strukturbericht": "B6",
+        "mineral": "Moissanite-6H"
+      },
+      "counts": {
+        "Si": 6.0,
+        "C": 6.0
+      },
+      "space_group_number": 186,
+      "source_formula": "SiC"
+    },
+    {
+      "index": 207,
+      "id": "A_cI16_206_c",
+      "tags": {
+        "pearson": "cI16",
+        "aflow": "A_cI16_206_c",
+        "strukturbericht": "None",
+        "mineral": "BC8"
+      },
+      "counts": {
+        "Si": 8.0
+      },
+      "space_group_number": 206,
+      "source_formula": "Si"
+    },
+    {
+      "index": 208,
+      "id": "AB3_cF16_225_a_bc",
+      "tags": {
+        "pearson": "cF16",
+        "aflow": "AB3_cF16_225_a_bc",
+        "strukturbericht": "D0_3",
+        "mineral": "alpha bismuth trifluoride"
+      },
+      "counts": {
+        "Bi": 1.0,
+        "F": 3.0
+      },
+      "space_group_number": 225,
+      "source_formula": "BiF3"
+    },
+    {
+      "index": 209,
+      "id": "sigma_tP30_136_bf2ij",
+      "tags": {
+        "pearson": "tP30",
+        "aflow": "sigma_tP30_136_bf2ij",
+        "strukturbericht": "D8_b",
+        "mineral": "sigma phase CrFe, different elements used to distinguish Wyckoff positions"
+      },
+      "counts": {
+        "Cr": 8.0,
+        "Fe": 8.0,
+        "Ni": 8.0,
+        "Pd": 2.0,
+        "Rh": 4.0
+      },
+      "space_group_number": 136,
+      "source_formula": "Cr4Fe4Ni4PdRh2"
+    },
+    {
+      "index": 210,
+      "id": "A_tI8_139_h",
+      "tags": {
+        "pearson": "tI8",
+        "aflow": "A_tI8_139_h",
+        "strukturbericht": "None",
+        "mineral": "Theoretical Carbon Structure"
+      },
+      "counts": {
+        "C": 4.0
+      },
+      "space_group_number": 139,
+      "source_formula": "C"
+    },
+    {
+      "index": 211,
+      "id": "AB2_hP6_194_c_ad",
+      "tags": {
+        "pearson": "hP6",
+        "aflow": "AB2_hP6_194_c_ad",
+        "strukturbericht": "B8_2",
+        "mineral": ""
+      },
+      "counts": {
+        "In": 2.0,
+        "Ni": 4.0
+      },
+      "space_group_number": 194,
+      "source_formula": "InNi2"
+    },
+    {
+      "index": 212,
+      "id": "A3B_oP8_59_bf_a",
+      "tags": {
+        "pearson": "oP8",
+        "aflow": "A3B_oP8_59_bf_a",
+        "strukturbericht": "D0_a",
+        "mineral": "beta Cu3Ti"
+      },
+      "counts": {
+        "Ti": 2.0,
+        "Cu": 6.0
+      },
+      "space_group_number": 59,
+      "source_formula": "TiCu3"
+    },
+    {
+      "index": 213,
+      "id": "A_mC12_5_3c",
+      "tags": {
+        "pearson": "mC12",
+        "aflow": "A_mC12_5_3c",
+        "strukturbericht": "A19",
+        "mineral": ""
+      },
+      "counts": {
+        "Po": 6.0
+      },
+      "space_group_number": 5,
+      "source_formula": "Po"
+    },
+    {
+      "index": 214,
+      "id": "A2B_aP6_2_2i_i",
+      "tags": {
+        "pearson": "aP6",
+        "aflow": "A2B_aP6_2_2i_i",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "P": 2.0,
+        "I": 4.0
+      },
+      "space_group_number": 2,
+      "source_formula": "PI2"
+    },
+    {
+      "index": 215,
+      "id": "AB12C3_cI32_229_a_h_b",
+      "tags": {
+        "pearson": "cI32",
+        "aflow": "AB12C3_cI32_229_a_h_b",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Cr": 1.0,
+        "Fe": 12.0,
+        "Ni": 3.0
+      },
+      "space_group_number": 229,
+      "source_formula": "Cr(Fe4Ni)3"
+    },
+    {
+      "index": 216,
+      "id": "ABC_cP12_198_a_a_a",
+      "tags": {
+        "pearson": "cP12",
+        "aflow": "ABC_cP12_198_a_a_a",
+        "strukturbericht": "F0_1",
+        "mineral": "Ullmanite"
+      },
+      "counts": {
+        "Ni": 4.0,
+        "Sb": 4.0,
+        "S": 4.0
+      },
+      "space_group_number": 198,
+      "source_formula": "NiSbS"
+    },
+    {
+      "index": 217,
+      "id": "A_cP46_223_dik",
+      "tags": {
+        "pearson": "cP46",
+        "aflow": "A_cP46_223_dik",
+        "strukturbericht": "None",
+        "mineral": "Clathrate"
+      },
+      "counts": {
+        "Si": 46.0
+      },
+      "space_group_number": 223,
+      "source_formula": "Si"
+    },
+    {
+      "index": 218,
+      "id": "A2B_mC144_9_24a_12a",
+      "tags": {
+        "pearson": "mC144",
+        "aflow": "A2B_mC144_9_24a_12a",
+        "strukturbericht": "None",
+        "mineral": "Low Tridymite"
+      },
+      "counts": {
+        "O": 48.0,
+        "Si": 24.0
+      },
+      "space_group_number": 9,
+      "source_formula": "SiO2"
+    },
+    {
+      "index": 219,
+      "id": "A2B3_hR5_166_c_ac",
+      "tags": {
+        "pearson": "hR5",
+        "aflow": "A2B3_hR5_166_c_ac",
+        "strukturbericht": "C33",
+        "mineral": ""
+      },
+      "counts": {
+        "Bi": 2.0,
+        "Te": 3.0
+      },
+      "space_group_number": 166,
+      "source_formula": "Bi2Te3"
+    },
+    {
+      "index": 220,
+      "id": "A8B_tI18_139_hi_a",
+      "tags": {
+        "pearson": "tI18",
+        "aflow": "A8B_tI18_139_hi_a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Pt": 8.0,
+        "Ti": 1.0
+      },
+      "space_group_number": 139,
+      "source_formula": "TiPt8"
+    },
+    {
+      "index": 221,
+      "id": "AB_tP4_131_c_e",
+      "tags": {
+        "pearson": "tP4",
+        "aflow": "AB_tP4_131_c_e",
+        "strukturbericht": "B17",
+        "mineral": ""
+      },
+      "counts": {
+        "Pt": 2.0,
+        "S": 2.0
+      },
+      "space_group_number": 131,
+      "source_formula": "PtS"
+    },
+    {
+      "index": 222,
+      "id": "AB_oP8_62_c_c",
+      "tags": {
+        "pearson": "oP8",
+        "aflow": "AB_oP8_62_c_c",
+        "strukturbericht": "B31",
+        "mineral": ""
+      },
+      "counts": {
+        "Mn": 4.0,
+        "P": 4.0
+      },
+      "space_group_number": 62,
+      "source_formula": "MnP"
+    },
+    {
+      "index": 223,
+      "id": "AB4C_tI12_82_c_g_a",
+      "tags": {
+        "pearson": "tI12",
+        "aflow": "AB4C_tI12_82_c_g_a",
+        "strukturbericht": "H0_7",
+        "mineral": ""
+      },
+      "counts": {
+        "B": 1.0,
+        "O": 4.0,
+        "P": 1.0
+      },
+      "space_group_number": 82,
+      "source_formula": "BPO4"
+    },
+    {
+      "index": 224,
+      "id": "A3B_hP4_191_bc_a",
+      "tags": {
+        "pearson": "hP4",
+        "aflow": "A3B_hP4_191_bc_a",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Li": 3.0,
+        "N": 1.0
+      },
+      "space_group_number": 191,
+      "source_formula": "Li3N"
+    },
+    {
+      "index": 225,
+      "id": "AB_hP4_194_c_a",
+      "tags": {
+        "pearson": "hP4",
+        "aflow": "AB_hP4_194_c_a",
+        "strukturbericht": "B8_1",
+        "mineral": ""
+      },
+      "counts": {
+        "Ni": 2.0,
+        "As": 2.0
+      },
+      "space_group_number": 194,
+      "source_formula": "NiAs"
+    },
+    {
+      "index": 226,
+      "id": "AB2_aP12_1_4a_8a",
+      "tags": {
+        "pearson": "aP12",
+        "aflow": "AB2_aP12_1_4a_8a",
+        "strukturbericht": "None",
+        "mineral": "pyrite"
+      },
+      "counts": {
+        "Fe": 4.0,
+        "S": 8.0
+      },
+      "space_group_number": 1,
+      "source_formula": "FeS2"
+    },
+    {
+      "index": 227,
+      "id": "AB_oP4_59_a_b",
+      "tags": {
+        "pearson": "oP4",
+        "aflow": "AB_oP4_59_a_b",
+        "strukturbericht": "None",
+        "mineral": "Vulcanite"
+      },
+      "counts": {
+        "Cu": 2.0,
+        "Te": 2.0
+      },
+      "space_group_number": 59,
+      "source_formula": "CuTe"
+    },
+    {
+      "index": 228,
+      "id": "AB3C4_cP8_215_a_c_e",
+      "tags": {
+        "pearson": "cP8",
+        "aflow": "AB3C4_cP8_215_a_c_e",
+        "strukturbericht": "None",
+        "mineral": "Lavarevi\\'{c}ite"
+      },
+      "counts": {
+        "Cu": 3.0,
+        "As": 1.0,
+        "S": 4.0
+      },
+      "space_group_number": 215,
+      "source_formula": "Cu3AsS4"
+    },
+    {
+      "index": 229,
+      "id": "A2B_oC12_38_de_ab",
+      "tags": {
+        "pearson": "oC12",
+        "aflow": "A2B_oC12_38_de_ab",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Au": 4.0,
+        "V": 2.0
+      },
+      "space_group_number": 38,
+      "source_formula": "VAu2"
+    },
+    {
+      "index": 230,
+      "id": "AB3C_cP5_221_a_c_b",
+      "tags": {
+        "pearson": "cP5",
+        "aflow": "AB3C_cP5_221_a_c_b",
+        "strukturbericht": "E2_1",
+        "mineral": "(Cubic) Perovskite"
+      },
+      "counts": {
+        "Ca": 1.0,
+        "Ti": 1.0,
+        "O": 3.0
+      },
+      "space_group_number": 221,
+      "source_formula": "CaTiO3"
+    },
+    {
+      "index": 231,
+      "id": "A2BC4_tI14_82_bc_a_g",
+      "tags": {
+        "pearson": "tI14",
+        "aflow": "A2BC4_tI14_82_bc_a_g",
+        "strukturbericht": "E3",
+        "mineral": ""
+      },
+      "counts": {
+        "Al": 2.0,
+        "Cd": 1.0,
+        "S": 4.0
+      },
+      "space_group_number": 82,
+      "source_formula": "Al2CdS4"
+    },
+    {
+      "index": 232,
+      "id": "A4B_tI10_139_de_a",
+      "tags": {
+        "pearson": "tI10",
+        "aflow": "A4B_tI10_139_de_a",
+        "strukturbericht": "D1_3",
+        "mineral": ""
+      },
+      "counts": {
+        "Al": 4.0,
+        "Ba": 1.0
+      },
+      "space_group_number": 139,
+      "source_formula": "BaAl4"
+    },
+    {
+      "index": 233,
+      "id": "A_oC4_63_c",
+      "tags": {
+        "pearson": "oC4",
+        "aflow": "A_oC4_63_c",
+        "strukturbericht": "A20",
+        "mineral": "alpha U"
+      },
+      "counts": {
+        "U": 2.0
+      },
+      "space_group_number": 63,
+      "source_formula": "U"
+    },
+    {
+      "index": 234,
+      "id": "A2B5_mC28_15_f_e2f",
+      "tags": {
+        "pearson": "mC28",
+        "aflow": "A2B5_mC28_15_f_e2f",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "B": 4.0,
+        "Pd": 10.0
+      },
+      "space_group_number": 15,
+      "source_formula": "B2Pd5"
+    },
+    {
+      "index": 235,
+      "id": "AB3C4_hP16_194_c_af_ef",
+      "tags": {
+        "pearson": "hP16",
+        "aflow": "AB3C4_hP16_194_c_af_ef",
+        "strukturbericht": "None",
+        "mineral": "MAX Phase"
+      },
+      "counts": {
+        "Ti": 8.0,
+        "Al": 2.0,
+        "N": 6.0
+      },
+      "space_group_number": 194,
+      "source_formula": "Ti4AlN3"
+    },
+    {
+      "index": 236,
+      "id": "AB2_hP6_194_c_f",
+      "tags": {
+        "pearson": "hP6",
+        "aflow": "AB2_hP6_194_c_f",
+        "strukturbericht": "C7",
+        "mineral": "Molybdenite"
+      },
+      "counts": {
+        "Mo": 2.0,
+        "S": 4.0
+      },
+      "space_group_number": 194,
+      "source_formula": "MoS2"
+    },
+    {
+      "index": 237,
+      "id": "A2B_hP18_180_fi_bd",
+      "tags": {
+        "pearson": "hP18",
+        "aflow": "A2B_hP18_180_fi_bd",
+        "strukturbericht": "C_a",
+        "mineral": ""
+      },
+      "counts": {
+        "Mg": 12.0,
+        "Ni": 6.0
+      },
+      "space_group_number": 180,
+      "source_formula": "Mg2Ni"
+    },
+    {
+      "index": 238,
+      "id": "A_cI2_229_a",
+      "tags": {
+        "pearson": "cI2",
+        "aflow": "A_cI2_229_a",
+        "strukturbericht": "A2",
+        "mineral": "Tungsten"
+      },
+      "counts": {
+        "W": 1.0
+      },
+      "space_group_number": 229,
+      "source_formula": "W"
+    },
+    {
+      "index": 239,
+      "id": "A4B_oP20_62_2cd_c",
+      "tags": {
+        "pearson": "oP20",
+        "aflow": "A4B_oP20_62_2cd_c",
+        "strukturbericht": "None",
+        "mineral": "Magnesium tetraboride"
+      },
+      "counts": {
+        "Mg": 4.0,
+        "B": 16.0
+      },
+      "space_group_number": 62,
+      "source_formula": "MgB4"
+    },
+    {
+      "index": 240,
+      "id": "AB_cP2_221_b_a",
+      "tags": {
+        "pearson": "cP2",
+        "aflow": "AB_cP2_221_b_a",
+        "strukturbericht": "B2",
+        "mineral": ""
+      },
+      "counts": {
+        "Cs": 1.0,
+        "Cl": 1.0
+      },
+      "space_group_number": 221,
+      "source_formula": "CsCl"
+    },
+    {
+      "index": 241,
+      "id": "AB_cP8_198_a_a",
+      "tags": {
+        "pearson": "cP8",
+        "aflow": "AB_cP8_198_a_a",
+        "strukturbericht": "B20",
+        "mineral": ""
+      },
+      "counts": {
+        "Fe": 4.0,
+        "Si": 4.0
+      },
+      "space_group_number": 198,
+      "source_formula": "FeSi"
+    },
+    {
+      "index": 242,
+      "id": "AB3_hP8_182_c_g",
+      "tags": {
+        "pearson": "hP8",
+        "aflow": "AB3_hP8_182_c_g",
+        "strukturbericht": "None",
+        "mineral": "Upper Bainite"
+      },
+      "counts": {
+        "Fe": 6.0,
+        "C": 2.0
+      },
+      "space_group_number": 182,
+      "source_formula": "Fe3C"
+    },
+    {
+      "index": 243,
+      "id": "A5B2_mC14_12_a2i_i",
+      "tags": {
+        "pearson": "mC14",
+        "aflow": "A5B2_mC14_12_a2i_i",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Au": 5.0,
+        "Mn": 2.0
+      },
+      "space_group_number": 12,
+      "source_formula": "Mn2Au5"
+    },
+    {
+      "index": 244,
+      "id": "AB_hP8_194_ad_f",
+      "tags": {
+        "pearson": "hP8",
+        "aflow": "AB_hP8_194_ad_f",
+        "strukturbericht": "B_i",
+        "mineral": ""
+      },
+      "counts": {
+        "Ti": 4.0,
+        "As": 4.0
+      },
+      "space_group_number": 194,
+      "source_formula": "TiAs"
+    },
+    {
+      "index": 245,
+      "id": "A_cF8_227_a",
+      "tags": {
+        "pearson": "cF8",
+        "aflow": "A_cF8_227_a",
+        "strukturbericht": "A4",
+        "mineral": "diamond"
+      },
+      "counts": {
+        "C": 2.0
+      },
+      "space_group_number": 227,
+      "source_formula": "C"
+    },
+    {
+      "index": 246,
+      "id": "AB3_cP4_221_a_c",
+      "tags": {
+        "pearson": "cP4",
+        "aflow": "AB3_cP4_221_a_c",
+        "strukturbericht": "L1_2",
+        "mineral": ""
+      },
+      "counts": {
+        "Cu": 3.0,
+        "Au": 1.0
+      },
+      "space_group_number": 221,
+      "source_formula": "Cu3Au"
+    },
+    {
+      "index": 247,
+      "id": "AB_cP16_205_c_c",
+      "tags": {
+        "pearson": "cP16",
+        "aflow": "AB_cP16_205_c_c",
+        "strukturbericht": "None",
+        "mineral": "SC16 CuCl, stable at 5GPa"
+      },
+      "counts": {
+        "Cu": 8.0,
+        "Cl": 8.0
+      },
+      "space_group_number": 205,
+      "source_formula": "CuCl"
+    },
+    {
+      "index": 248,
+      "id": "A6B23_cF116_225_e_acfh",
+      "tags": {
+        "pearson": "cF116",
+        "aflow": "A6B23_cF116_225_e_acfh",
+        "strukturbericht": "D8_4",
+        "mineral": ""
+      },
+      "counts": {
+        "C": 6.0,
+        "Cr": 23.0
+      },
+      "space_group_number": 225,
+      "source_formula": "Cr23C6"
+    },
+    {
+      "index": 249,
+      "id": "A3B2_hR5_155_e_c",
+      "tags": {
+        "pearson": "hR5",
+        "aflow": "A3B2_hR5_155_e_c",
+        "strukturbericht": "D5_e",
+        "mineral": "Hazelwoodite"
+      },
+      "counts": {
+        "Ni": 3.0,
+        "S": 2.0
+      },
+      "space_group_number": 155,
+      "source_formula": "Ni3S2"
+    },
+    {
+      "index": 250,
+      "id": "A2B_hP6_191_h_e",
+      "tags": {
+        "pearson": "hP6",
+        "aflow": "A2B_hP6_191_h_e",
+        "strukturbericht": "C_h",
+        "mineral": ""
+      },
+      "counts": {
+        "Cu": 4.0,
+        "Te": 2.0
+      },
+      "space_group_number": 191,
+      "source_formula": "Cu2Te"
+    },
+    {
+      "index": 251,
+      "id": "AB3_hR8_155_c_de",
+      "tags": {
+        "pearson": "hR8",
+        "aflow": "AB3_hR8_155_c_de",
+        "strukturbericht": "D0_14",
+        "mineral": ""
+      },
+      "counts": {
+        "Al": 2.0,
+        "F": 6.0
+      },
+      "space_group_number": 155,
+      "source_formula": "AlF3"
+    },
+    {
+      "index": 252,
+      "id": "AB_oC8_65_j_g",
+      "tags": {
+        "pearson": "oC8",
+        "aflow": "AB_oC8_65_j_g",
+        "strukturbericht": "None",
+        "mineral": "alpha iridium vanadium"
+      },
+      "counts": {
+        "Ir": 2.0,
+        "V": 2.0
+      },
+      "space_group_number": 65,
+      "source_formula": "VIr"
+    },
+    {
+      "index": 253,
+      "id": "A4B3_cI14_229_c_b",
+      "tags": {
+        "pearson": "cI14",
+        "aflow": "A4B3_cI14_229_c_b",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "O": 4.0,
+        "Pt": 3.0
+      },
+      "space_group_number": 229,
+      "source_formula": "Pt3O4"
+    },
+    {
+      "index": 254,
+      "id": "A2B_hP9_180_j_c",
+      "tags": {
+        "pearson": "hP9",
+        "aflow": "A2B_hP9_180_j_c",
+        "strukturbericht": "C8",
+        "mineral": "quartz (beta)"
+      },
+      "counts": {
+        "Si": 3.0,
+        "O": 6.0
+      },
+      "space_group_number": 180,
+      "source_formula": "SiO2"
+    },
+    {
+      "index": 255,
+      "id": "A3B_cP4_221_d_a",
+      "tags": {
+        "pearson": "cP4",
+        "aflow": "A3B_cP4_221_d_a",
+        "strukturbericht": "D0_9",
+        "mineral": "alpha Rhenium trioxide"
+      },
+      "counts": {
+        "Re": 1.0,
+        "O": 3.0
+      },
+      "space_group_number": 221,
+      "source_formula": "ReO3"
+    },
+    {
+      "index": 256,
+      "id": "AB_oP4_51_e_f",
+      "tags": {
+        "pearson": "oP4",
+        "aflow": "AB_oP4_51_e_f",
+        "strukturbericht": "B19",
+        "mineral": "beta-prime cadmium gold"
+      },
+      "counts": {
+        "Cd": 2.0,
+        "Au": 2.0
+      },
+      "space_group_number": 51,
+      "source_formula": "CdAu"
+    },
+    {
+      "index": 257,
+      "id": "A2B_oF24_70_e_a",
+      "tags": {
+        "pearson": "oF24",
+        "aflow": "A2B_oF24_70_e_a",
+        "strukturbericht": "C54",
+        "mineral": "Titanium Disilicide"
+      },
+      "counts": {
+        "Si": 4.0,
+        "Ti": 2.0
+      },
+      "space_group_number": 70,
+      "source_formula": "TiSi2"
+    },
+    {
+      "index": 258,
+      "id": "AB3_tP4_123_a_ce",
+      "tags": {
+        "pearson": "tP4",
+        "aflow": "AB3_tP4_123_a_ce",
+        "strukturbericht": "L6_0",
+        "mineral": ""
+      },
+      "counts": {
+        "Ti": 3.0,
+        "Cu": 1.0
+      },
+      "space_group_number": 123,
+      "source_formula": "Ti3Cu"
+    },
+    {
+      "index": 259,
+      "id": "A2B_tP36_96_3b_ab",
+      "tags": {
+        "pearson": "tP36",
+        "aflow": "A2B_tP36_96_3b_ab",
+        "strukturbericht": "None",
+        "mineral": "Keatite"
+      },
+      "counts": {
+        "Si": 12.0,
+        "O": 24.0
+      },
+      "space_group_number": 96,
+      "source_formula": "SiO2"
+    },
+    {
+      "index": 260,
+      "id": "AB_tI16_141_e_e",
+      "tags": {
+        "pearson": "tI16",
+        "aflow": "AB_tI16_141_e_e",
+        "strukturbericht": "B_g",
+        "mineral": "delta Molybdenum Boride"
+      },
+      "counts": {
+        "B": 4.0,
+        "Mo": 4.0
+      },
+      "space_group_number": 141,
+      "source_formula": "BMo"
+    },
+    {
+      "index": 261,
+      "id": "AB_hP12_194_df_ce",
+      "tags": {
+        "pearson": "hP12",
+        "aflow": "AB_hP12_194_df_ce",
+        "strukturbericht": "B18",
+        "mineral": "Covellite"
+      },
+      "counts": {
+        "Cu": 6.0,
+        "S": 6.0
+      },
+      "space_group_number": 194,
+      "source_formula": "CuS"
+    },
+    {
+      "index": 262,
+      "id": "ABC2_hP8_194_d_a_f",
+      "tags": {
+        "pearson": "hP8",
+        "aflow": "ABC2_hP8_194_d_a_f",
+        "strukturbericht": "None",
+        "mineral": "H-Phase"
+      },
+      "counts": {
+        "Al": 2.0,
+        "Cr": 4.0,
+        "C": 2.0
+      },
+      "space_group_number": 194,
+      "source_formula": "AlCr2C"
+    },
+    {
+      "index": 263,
+      "id": "A3B_cP16_198_b_a",
+      "tags": {
+        "pearson": "cP16",
+        "aflow": "A3B_cP16_198_b_a",
+        "strukturbericht": "D1",
+        "mineral": "Ammonia"
+      },
+      "counts": {
+        "H": 12.0,
+        "N": 4.0
+      },
+      "space_group_number": 198,
+      "source_formula": "H3N"
+    },
+    {
+      "index": 264,
+      "id": "A3B4C_cP8_215_d_e_a",
+      "tags": {
+        "pearson": "cP8",
+        "aflow": "A3B4C_cP8_215_d_e_a",
+        "strukturbericht": "H2_4",
+        "mineral": "Sulvanite"
+      },
+      "counts": {
+        "V": 1.0,
+        "Cu": 3.0,
+        "S": 4.0
+      },
+      "space_group_number": 215,
+      "source_formula": "VCu3S4"
+    },
+    {
+      "index": 265,
+      "id": "AB2_hP9_162_ad_k",
+      "tags": {
+        "pearson": "hP9",
+        "aflow": "AB2_hP9_162_ad_k",
+        "strukturbericht": "None",
+        "mineral": "beta Vanadium nitride"
+      },
+      "counts": {
+        "V": 6.0,
+        "N": 3.0
+      },
+      "space_group_number": 162,
+      "source_formula": "V2N"
+    },
+    {
+      "index": 266,
+      "id": "ABC_hP3_187_a_d_f",
+      "tags": {
+        "pearson": "hP3",
+        "aflow": "ABC_hP3_187_a_d_f",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Ba": 1.0,
+        "Sb": 1.0,
+        "Pt": 1.0
+      },
+      "space_group_number": 187,
+      "source_formula": "BaSbPt"
+    },
+    {
+      "index": 267,
+      "id": "A3B_tI8_139_bd_a",
+      "tags": {
+        "pearson": "tI8",
+        "aflow": "A3B_tI8_139_bd_a",
+        "strukturbericht": "D0_22",
+        "mineral": ""
+      },
+      "counts": {
+        "Al": 3.0,
+        "Ti": 1.0
+      },
+      "space_group_number": 139,
+      "source_formula": "TiAl3"
+    },
+    {
+      "index": 268,
+      "id": "A3B2_oP20_62_3c_2c",
+      "tags": {
+        "pearson": "oP20",
+        "aflow": "A3B2_oP20_62_3c_2c",
+        "strukturbericht": "D5_8",
+        "mineral": "Stibnite"
+      },
+      "counts": {
+        "Sb": 8.0,
+        "S": 12.0
+      },
+      "space_group_number": 62,
+      "source_formula": "Sb2S3"
+    },
+    {
+      "index": 269,
+      "id": "A_hP3_152_a",
+      "tags": {
+        "pearson": "hP3",
+        "aflow": "A_hP3_152_a",
+        "strukturbericht": "A8",
+        "mineral": "alpha Selenium"
+      },
+      "counts": {
+        "Se": 3.0
+      },
+      "space_group_number": 152,
+      "source_formula": "Se"
+    },
+    {
+      "index": 270,
+      "id": "A3BC_mC10_8_ab_a_a",
+      "tags": {
+        "pearson": "mC10",
+        "aflow": "A3BC_mC10_8_ab_a_a",
+        "strukturbericht": "None",
+        "mineral": "Pb (Zr_0.50 Ti_0.48) O_3"
+      },
+      "counts": {
+        "O": 3.0,
+        "Pb": 1.0,
+        "Zr": 1.0
+      },
+      "space_group_number": 8,
+      "source_formula": "ZrPbO3"
+    },
+    {
+      "index": 271,
+      "id": "A_tP4_136_f",
+      "tags": {
+        "pearson": "tP4",
+        "aflow": "A_tP4_136_f",
+        "strukturbericht": "None",
+        "mineral": "gamma nitrogen"
+      },
+      "counts": {
+        "N": 4.0
+      },
+      "space_group_number": 136,
+      "source_formula": "N2"
+    },
+    {
+      "index": 272,
+      "id": "AB3_hR8_148_c_f",
+      "tags": {
+        "pearson": "hR8",
+        "aflow": "AB3_hR8_148_c_f",
+        "strukturbericht": "D0_5",
+        "mineral": "Bismuth triodide"
+      },
+      "counts": {
+        "Bi": 2.0,
+        "I": 6.0
+      },
+      "space_group_number": 148,
+      "source_formula": "BiI3"
+    },
+    {
+      "index": 273,
+      "id": "AB_hP6_191_f_ad",
+      "tags": {
+        "pearson": "hP6",
+        "aflow": "AB_hP6_191_f_ad",
+        "strukturbericht": "B35",
+        "mineral": ""
+      },
+      "counts": {
+        "Co": 3.0,
+        "Sn": 3.0
+      },
+      "space_group_number": 191,
+      "source_formula": "CoSn"
+    },
+    {
+      "index": 274,
+      "id": "AB_hP4_194_c_d",
+      "tags": {
+        "pearson": "hP4",
+        "aflow": "AB_hP4_194_c_d",
+        "strukturbericht": "B_k",
+        "mineral": "Boron Nitride"
+      },
+      "counts": {
+        "B": 2.0,
+        "N": 2.0
+      },
+      "space_group_number": 194,
+      "source_formula": "BN"
+    },
+    {
+      "index": 275,
+      "id": "A2B_cF24_227_d_a",
+      "tags": {
+        "pearson": "cF24",
+        "aflow": "A2B_cF24_227_d_a",
+        "strukturbericht": "C15",
+        "mineral": "Cubic Laves"
+      },
+      "counts": {
+        "Cu": 4.0,
+        "Mg": 2.0
+      },
+      "space_group_number": 227,
+      "source_formula": "MgCu2"
+    },
+    {
+      "index": 276,
+      "id": "ABC_oP6_59_a_a_a",
+      "tags": {
+        "pearson": "oP6",
+        "aflow": "ABC_oP6_59_a_a_a",
+        "strukturbericht": "None",
+        "mineral": "Cyanogen Chloride"
+      },
+      "counts": {
+        "C": 2.0,
+        "N": 2.0,
+        "Cl": 2.0
+      },
+      "space_group_number": 59,
+      "source_formula": "CNCl"
+    },
+    {
+      "index": 277,
+      "id": "A4BC_tI24_141_h_b_a",
+      "tags": {
+        "pearson": "tI24",
+        "aflow": "A4BC_tI24_141_h_b_a",
+        "strukturbericht": "None",
+        "mineral": "Zircon"
+      },
+      "counts": {
+        "O": 8.0,
+        "Si": 2.0,
+        "Zr": 2.0
+      },
+      "space_group_number": 141,
+      "source_formula": "ZrSiO4"
+    },
+    {
+      "index": 278,
+      "id": "A_cI16_220_c",
+      "tags": {
+        "pearson": "cI16",
+        "aflow": "A_cI16_220_c",
+        "strukturbericht": "None",
+        "mineral": "High pressure (38.9 GPa) phase of lithium"
+      },
+      "counts": {
+        "Li": 8.0
+      },
+      "space_group_number": 220,
+      "source_formula": "Li"
+    },
+    {
+      "index": 279,
+      "id": "A_cP20_213_cd",
+      "tags": {
+        "pearson": "cP20",
+        "aflow": "A_cP20_213_cd",
+        "strukturbericht": "A13",
+        "mineral": "beta"
+      },
+      "counts": {
+        "Mn": 20.0
+      },
+      "space_group_number": 213,
+      "source_formula": "Mn"
+    },
+    {
+      "index": 280,
+      "id": "AB_oP16_61_c_c",
+      "tags": {
+        "pearson": "oP16",
+        "aflow": "AB_oP16_61_c_c",
+        "strukturbericht": "B_e",
+        "mineral": ""
+      },
+      "counts": {
+        "Cd": 8.0,
+        "Sb": 8.0
+      },
+      "space_group_number": 61,
+      "source_formula": "CdSb"
+    },
+    {
+      "index": 281,
+      "id": "A_tI4_139_e",
+      "tags": {
+        "pearson": "tI4",
+        "aflow": "A_tI4_139_e",
+        "strukturbericht": "None",
+        "mineral": "BCT5"
+      },
+      "counts": {
+        "Si": 2.0
+      },
+      "space_group_number": 139,
+      "source_formula": "Si"
+    },
+    {
+      "index": 282,
+      "id": "A_hR2_166_c",
+      "tags": {
+        "pearson": "hR2",
+        "aflow": "A_hR2_166_c",
+        "strukturbericht": "A7",
+        "mineral": "alpha As"
+      },
+      "counts": {
+        "As": 2.0
+      },
+      "space_group_number": 166,
+      "source_formula": "As"
+    },
+    {
+      "index": 283,
+      "id": "AB_hP8_186_ab_ab",
+      "tags": {
+        "pearson": "hP8",
+        "aflow": "AB_hP8_186_ab_ab",
+        "strukturbericht": "B5",
+        "mineral": "Moissanite-4H"
+      },
+      "counts": {
+        "Si": 4.0,
+        "C": 4.0
+      },
+      "space_group_number": 186,
+      "source_formula": "SiC"
+    },
+    {
+      "index": 284,
+      "id": "AB4C_hP6_191_a_h_b",
+      "tags": {
+        "pearson": "hP6",
+        "aflow": "AB4C_hP6_191_a_h_b",
+        "strukturbericht": "None",
+        "mineral": ""
+      },
+      "counts": {
+        "Mg": 1.0,
+        "Al": 1.0,
+        "B": 4.0
+      },
+      "space_group_number": 191,
+      "source_formula": "MgAlB4"
+    },
+    {
+      "index": 285,
+      "id": "A2B_tP6_129_ac_c",
+      "tags": {
+        "pearson": "tP6",
+        "aflow": "A2B_tP6_129_ac_c",
+        "strukturbericht": "C38",
+        "mineral": ""
+      },
+      "counts": {
+        "Cu": 4.0,
+        "Sb": 2.0
+      },
+      "space_group_number": 129,
+      "source_formula": "Cu2Sb"
+    },
+    {
+      "index": 286,
+      "id": "A4B5_tI18_87_h_ah",
+      "tags": {
+        "pearson": "tI18",
+        "aflow": "A4B5_tI18_87_h_ah",
+        "strukturbericht": "None",
+        "mineral": "Titanium telluride"
+      },
+      "counts": {
+        "Te": 4.0,
+        "Ti": 5.0
+      },
+      "space_group_number": 87,
+      "source_formula": "Ti5Te4"
+    },
+    {
+      "index": 287,
+      "id": "A_tI2_139_a",
+      "tags": {
+        "pearson": "tI2",
+        "aflow": "A_tI2_139_a",
+        "strukturbericht": "A6",
+        "mineral": "Indium"
+      },
+      "counts": {
+        "In": 1.0
+      },
+      "space_group_number": 139,
+      "source_formula": "In"
+    }
+  ]
+}

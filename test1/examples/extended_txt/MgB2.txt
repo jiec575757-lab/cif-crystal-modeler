@@ -1,0 +1,2 @@
+Chemical formula is MgB2. It has a alb2 structure in space group 191.
+The lattice parameters are a=3.086, c=3.524.

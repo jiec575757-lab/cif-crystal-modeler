@@ -1,0 +1,2 @@
+Chemical formula is Mg. It has a hcp structure in space group 194.
+The lattice parameters are a=3.21, c=5.21.

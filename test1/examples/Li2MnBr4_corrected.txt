@@ -1,0 +1,21 @@
+Formula: Li2MnBr4
+Space group: Cmmm (No. 65)
+Lattice: a=7.77102660, b=11.00702197, c=3.86419556, alpha=90.00000000, beta=90.00000000, gamma=90.00000000; lengths in Angstrom.
+Site constraint: Br1 element=Br Wyckoff=4h CN=4 neighbors=Li:2,Mn:2 bonds=Li:2.75265-2.75265,Mn:2.69056-2.69056;
+Site constraint: Br2 element=Br Wyckoff=4i CN=5 neighbors=Li:4,Mn:1 bonds=Li:2.74086-2.74086,Mn:2.68105-2.68105;
+Site constraint: Li1 element=Li Wyckoff=4f CN=6 neighbors=Br:6 bonds=Br:2.74086-2.75265;
+Site constraint: Mn1 element=Mn Wyckoff=2a CN=6 neighbors=Br:6 bonds=Br:2.68105-2.69056;
+Sharing constraint: Br1 partner=Br ligand=Li counts=corner-sharing:10;
+Sharing constraint: Br1 partner=Br ligand=Mn counts=corner-sharing:8,edge-sharing:1;
+Sharing constraint: Br2 partner=Br ligand=Li counts=corner-sharing:12,edge-sharing:4;
+Sharing constraint: Br2 partner=Br ligand=Mn counts=corner-sharing:5;
+Sharing constraint: Li1 partner=Li ligand=Br counts=corner-sharing:6,edge-sharing:4;
+Sharing constraint: Li1 partner=Mn ligand=Br counts=edge-sharing:4;
+Sharing constraint: Mn1 partner=Li ligand=Br counts=edge-sharing:8;
+Sharing constraint: Mn1 partner=Mn ligand=Br counts=edge-sharing:2;
+Network constraint: Br ligand=Li mode=corner-sharing dimension=3;
+Network constraint: Br ligand=Mn mode=corner-sharing dimension=1;
+Network constraint: Br ligand=Mn mode=edge-sharing dimension=0;
+Network constraint: Li ligand=Br mode=corner-sharing dimension=3;
+Network constraint: Li ligand=Br mode=edge-sharing dimension=2;
+Network constraint: Mn ligand=Br mode=edge-sharing dimension=1;

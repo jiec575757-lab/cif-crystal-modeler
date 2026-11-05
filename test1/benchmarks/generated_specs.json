@@ -1,0 +1,115 @@
+{
+  "Sr2MnSbO6": {
+    "formula": "Sr2MnSbO6",
+    "prototype": "double_perovskite",
+    "space_group": "Fm-3m",
+    "lattice": 8.0,
+    "constraints": {
+      "coordination": {
+        "Sr": 12,
+        "Mn": 6,
+        "Sb": 6
+      },
+      "connectivity": "corner-sharing",
+      "tilt": "none",
+      "ordering": "rock-salt ordered B-site"
+    },
+    "oxygen_x": 0.25,
+    "element_roles": {
+      "Sr": "A",
+      "Mn": "B1",
+      "Sb": "B2",
+      "O": "X"
+    }
+  },
+  "NaCl": {
+    "formula": "NaCl",
+    "prototype": "rocksalt",
+    "space_group": "Fm-3m",
+    "lattice": 5.64,
+    "constraints": {
+      "coordination": {
+        "Na": 6,
+        "Cl": 6
+      }
+    }
+  },
+  "MgO": {
+    "formula": "MgO",
+    "prototype": "rocksalt",
+    "space_group": "Fm-3m",
+    "lattice": 4.21,
+    "constraints": {
+      "coordination": {
+        "Mg": 6,
+        "O": 6
+      }
+    }
+  },
+  "SrTiO3": {
+    "formula": "SrTiO3",
+    "prototype": "perovskite",
+    "space_group": "Pm-3m",
+    "lattice": 3.905,
+    "constraints": {
+      "coordination": {
+        "Sr": 12,
+        "Ti": 6
+      },
+      "connectivity": "corner-sharing",
+      "tilt": "none"
+    },
+    "element_roles": {
+      "Sr": "A",
+      "Ti": "B",
+      "O": "X"
+    }
+  },
+  "CeO2": {
+    "formula": "CeO2",
+    "prototype": "fluorite",
+    "space_group": "Fm-3m",
+    "lattice": 5.411,
+    "constraints": {
+      "coordination": {
+        "Ce": 8,
+        "O": 4
+      }
+    }
+  },
+  "CaF2": {
+    "formula": "CaF2",
+    "prototype": "fluorite",
+    "space_group": "Fm-3m",
+    "lattice": 5.462,
+    "constraints": {
+      "coordination": {
+        "Ca": 8,
+        "F": 4
+      }
+    }
+  },
+  "Sr2MnSbO6_x024": {
+    "formula": "Sr2MnSbO6",
+    "prototype": "double_perovskite",
+    "space_group": "Fm-3m",
+    "lattice": 8.0,
+    "constraints": {
+      "coordination": {
+        "Sr": 12,
+        "Mn": 6,
+        "Sb": 6
+      },
+      "connectivity": "corner-sharing",
+      "tilt": "none",
+      "ordering": "rock-salt ordered B-site"
+    },
+    "oxygen_x": 0.24,
+    "element_roles": {
+      "Sr": "A",
+      "Mn": "B1",
+      "Sb": "B2",
+      "O": "X"
+    }
+  }
+}

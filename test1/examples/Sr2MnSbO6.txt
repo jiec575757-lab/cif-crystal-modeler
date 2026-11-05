@@ -1,0 +1,1 @@
+Sr2MnSbO6 has a double perovskite structure in space group Fm-3m. The cubic lattice parameter is a=8.0000 Angstrom. Coordination numbers are Mn=6, Sb=6, Sr=12. The polyhedra are corner-sharing. The ordering is rock-salt ordered B-site. There is no octahedral tilting.

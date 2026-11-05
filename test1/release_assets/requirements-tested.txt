@@ -1,0 +1,16 @@
+# 本次验证环境的直接依赖版本；不包含 MatterGen / MatterSim。
+pymatgen==2025.10.7
+# pymatgen 的 AFLOW/文献校验仍使用 bibtexparser 1.x 的 bparser 模块。
+bibtexparser==1.4.3
+# 保持 bibtexparser 1.x 的 pyparsing 兼容接口，避免新版本大量弃用提示。
+pyparsing==3.2.5
+spglib==2.6.0
+numpy==2.3.5
+scipy==1.16.3
+pyxtal==1.1.2
+ase==3.26.0
+requests==2.34.2
+scikit-learn==1.6.1
+joblib==1.4.2
+pydantic==2.13.5
+Pillow==12.0.0

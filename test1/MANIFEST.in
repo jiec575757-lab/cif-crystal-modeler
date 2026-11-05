@@ -1,0 +1,3 @@
+include _python_library_build.py
+include PYTHON_LIBRARY.md
+prune tests

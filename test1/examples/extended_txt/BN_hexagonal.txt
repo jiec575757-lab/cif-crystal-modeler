@@ -1,0 +1,3 @@
+Chemical formula is BN. It has a hexagonal bn structure in space group 194.
+The lattice parameters are a=2.504, c=6.66.
+role_elements: A=B, X=N;

@@ -1,0 +1,7 @@
+Chemical formula is CdI2. It has a cdi2 structure in space group 164.
+The lattice parameters are a=4.25, c=6.86.
+parameters: z=0.25;
+Coordination numbers are Cd=6.
+coordination_cutoffs: Cd=3.1;
+coordination_neighbors: Cd=I;
+The polyhedra are edge-sharing.

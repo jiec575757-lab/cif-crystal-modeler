@@ -1,0 +1,4 @@
+Chemical formula is CuFeO2. It has a delafossite structure in space group 166.
+The lattice parameters are a=3.03, c=17.1.
+role_elements: A=Cu, B=Fe, X=O;
+parameters: z=0.11;

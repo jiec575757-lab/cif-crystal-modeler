@@ -1,0 +1,233 @@
+{
+  "software_name": "CIF晶体结构建模软件",
+  "display_version": "V1.0",
+  "windows_file_version": "1.0.0.0",
+  "python_api_version": "1.0.0",
+  "frozen_from": "0.1.0-beta.7",
+  "material_prepared_at_utc": "2026-11-04T08:39:08.609697+00:00",
+  "freeze_date": "2026-11-04",
+  "actual_legal_completion_date": "待申请人确认",
+  "rights_holder": "待申请人确认",
+  "backup_before_freeze": "/data/zcy/cif_softcopyright_20261104_softcopyright_v1_0_backup",
+  "build_workspace": "/data/zcy/cif_softcopyright_20261104_softcopyright_v1_0_build",
+  "artifacts": {
+    "installer": {
+      "filename": "CIFBuilder-V1.0-Windows-x64-Setup.exe",
+      "size_bytes": 116672616,
+      "sha256": "f5680add38a422f251016ef48c9c5369d7655481cc19dca1d4bf6de7f1eac0c8"
+    },
+    "portable": {
+      "filename": "CIFBuilder-V1.0-Windows-x64-Portable.zip",
+      "size_bytes": 186076839,
+      "sha256": "c7b419e151c2417a981f7f72e82722b274cdc8969071e0ecf7fd8283eaad4f7a"
+    }
+  },
+  "source_regression": {
+    "passed": 118,
+    "evidence": "测试日志/pytest_v1_0.log",
+    "meaning": "this selected regression suite, not all historical tests or prediction accuracy"
+  },
+  "release_integrity": {
+    "verified_at_utc": "2026-11-04T08:11:17.354669+00:00",
+    "version": "V1.0",
+    "passed": true,
+    "manifest_files_verified": 19792,
+    "source_hashes_verified": 58,
+    "source_package_adjustments": {
+      "run_cif_file.py": [
+        "relative example path",
+        "MatterGen disabled"
+      ]
+    },
+    "dependency_count": 110,
+    "new_pymatgen_core_installed": false,
+    "literal_credential_scan": "no suspicious assignments found in application source",
+    "reference_database_bundled": false,
+    "zip_crc_passed": true,
+    "zip_manifest_content_passed": true,
+    "zip_entries": 19795,
+    "artifacts": {
+      "installer": {
+        "filename": "CIFBuilder-V1.0-Windows-x64-Setup.exe",
+        "size_bytes": 116672616,
+        "sha256": "f5680add38a422f251016ef48c9c5369d7655481cc19dca1d4bf6de7f1eac0c8"
+      },
+      "portable": {
+        "filename": "CIFBuilder-V1.0-Windows-x64-Portable.zip",
+        "size_bytes": 186076839,
+        "sha256": "c7b419e151c2417a981f7f72e82722b274cdc8969071e0ecf7fd8283eaad4f7a"
+      }
+    }
+  },
+  "installed_validation": {
+    "verified_at_utc": "2026-11-04T08:33:40.825136+00:00",
+    "passed": true,
+    "environment": "Windows x64 binaries under Wine 11 on Linux",
+    "version": "V1.0",
+    "installer_sha256": "f5680add38a422f251016ef48c9c5369d7655481cc19dca1d4bf6de7f1eac0c8",
+    "installed_file_hashes_verified": 19792,
+    "normal_launcher_gui": {
+      "opened": true,
+      "title": "CIF晶体结构建模软件 V1.0 · 选择建模方式",
+      "pid": 336
+    },
+    "running_app_install_refused": true,
+    "upgrade_old_files_removed": true,
+    "user_data_preserved": true,
+    "beta7_to_v1_0_upgrade": true,
+    "v1_0_reinstall": true,
+    "installed_selftest": {
+      "platform": "Windows-10-10.0.19045-SP0",
+      "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+      "runtime": "C:\\CIFBuilderV1Test\\runtime\\python.exe",
+      "version": "V1.0",
+      "folder": "Z:\\data\\zcy\\cif_softcopyright_20261104_softcopyright_v1_0_build\\verification\\installed\\selftest",
+      "network_required": false,
+      "reference_database": "isolated empty database",
+      "qualifiers": {
+        "cell_negation": true,
+        "comparison_reference": true,
+        "alternative_distorted_shapes": true,
+        "network_classification": true,
+        "source_evidence": true,
+        "reader_mode": "rules without learned classifier"
+      },
+      "learned_reader": true,
+      "aflow_count": 288,
+      "generation": {
+        "status": "success",
+        "actual_space_group": 225,
+        "cif": "Z:\\data\\zcy\\cif_softcopyright_20261104_softcopyright_v1_0_build\\verification\\installed\\selftest\\NaCl 中文 output\\model.cif",
+        "multiprocessing_spawn": true,
+        "unicode_space_path": true
+      },
+      "pyxtal_sampling": {
+        "candidates": 1,
+        "passed": true
+      },
+      "cancel": {
+        "worker_stopped": true,
+        "descendant_stopped": true,
+        "deadline_renewed": true
+      },
+      "facts_workflow": {
+        "synthetic_formula": "CaTiO3",
+        "space_group": 62,
+        "complete_coordinate_reconstruction_four_stages": true,
+        "modeling_without_coordinates_readback": true,
+        "blind_prediction_accuracy_claim": false,
+        "evidence": "Z:\\data\\zcy\\cif_softcopyright_20261104_softcopyright_v1_0_build\\verification\\installed\\selftest\\facts_audit\\case.json"
+      },
+      "python_api": {
+        "version": "1.0.0",
+        "load_cif": true
+      },
+      "crystal_toolkit": {
+        "periodic_graph": true,
+        "TiO6_polyhedra": 12,
+        "style_settings": true,
+        "local_http_page_and_layout": true,
+        "javascript_assets_local": 10,
+        "browser_webgl_rendering": "not tested by automated selftest"
+      },
+      "gui": {
+        "text_input": true,
+        "keyword_input": true,
+        "clipboard": true,
+        "keyword_all_six_steps": true,
+        "information_items": 11,
+        "information_popup_single_text": true,
+        "copy_prompt_across_paragraphs": true,
+        "copy_prompt_all_button": true,
+        "complete_cif_display_and_copy": true,
+        "atom_and_bond_settings": true,
+        "tk": "8.6.15",
+        "font": "Noto Sans CJK SC"
+      },
+      "passed": true
+    },
+    "optional_backend_interfaces_importable": true,
+    "elapsed_seconds": 228.21,
+    "native_windows_tested": false,
+    "browser_webgl_rendering_tested": false
+  },
+  "source_snapshot": {
+    "file_count": 64,
+    "total_lines": 17638,
+    "nonempty_lines": 16203,
+    "source_pdf_eligible_nonempty_lines": 16170,
+    "scope": "allowlisted candidate application source; ownership confirmation pending",
+    "source_order": [
+      "run_cif.py",
+      "cif_modeler/__init__.py",
+      "cif_modeler/api.py",
+      "modeling_input.py",
+      "input_reading.py",
+      "text_normalization.py",
+      "semantic_qualifiers.py",
+      "constraints.py",
+      "cif_builder.py",
+      "modeling_engine.py",
+      "audit_cif_facts.py",
+      "build_windows.py",
+      "candidate_policy.py",
+      "chemeleon_backend.py",
+      "cif_gui.py",
+      "cif_modeler/__main__.py",
+      "cif_modeler/_backend.py",
+      "cif_modeler/cli.py",
+      "compare_structures.py",
+      "constraint_retrieval.py",
+      "coordinate_reconstruction.py",
+      "crystal_facts.py",
+      "crystal_viewer.py",
+      "crystallographic_consistency.py",
+      "experimental_ranking.py",
+      "fact_constraints.py",
+      "fact_text.py",
+      "generation_runtime.py",
+      "gui_copy.py",
+      "gui_runtime.py",
+      "gui_theme.py",
+      "hybrid_pipeline.py",
+      "hybrid_text.py",
+      "lapidary_full.py",
+      "lapidary_loop.py",
+      "lapidary_refiner.py",
+      "llm_converter.py",
+      "mattergen_backend.py",
+      "mattergen_runtime.py",
+      "mattersim_runtime.py",
+      "missing_search.py",
+      "modeling_catalog.py",
+      "pipeline_config.py",
+      "platform_runtime.py",
+      "prototype_candidates.py",
+      "prototype_library.py",
+      "pyproject.toml",
+      "relaxation_backend.py",
+      "robocrys_adapter.py",
+      "run_cif_file.py",
+      "structure_database.py",
+      "structure_display.py",
+      "structure_features.py",
+      "symmetry_export.py",
+      "symmetry_planning.py",
+      "symmetry_search.py",
+      "text_coverage.py",
+      "validated_mp_descriptions.py",
+      "windows_assets/installer.nsi",
+      "windows_assets/launcher.c",
+      "windows_launcher.pyw",
+      "windows_package_layout.py",
+      "windows_runtime_profile.py",
+      "windows_selftest.py"
+    ],
+    "snapshot_sha256": "8ea17d6ab5670ded75cd75f7de3d293f1e82d268f01a6bf1ff045731018b15d5",
+    "blank_lines_omitted_in_pdf": true
+  },
+  "native_windows_tested": false,
+  "browser_webgl_tested": false,
+  "external_generator_inference_tested_in_this_release": false,
+  "official_application_submitted": false
+}

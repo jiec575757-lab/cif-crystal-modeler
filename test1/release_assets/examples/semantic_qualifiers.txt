@@ -1,0 +1,4 @@
+Formula: MgO
+The lattice uses the primitive cell, not the conventional cell.
+Mg1 is four-coordinate, geometry tetrahedral or square planar, strongly distorted with respect to the closest reference motif trigonal pyramidal.
+Bonding dimensionality: intercalated ion - 3D framework with mobile ions.

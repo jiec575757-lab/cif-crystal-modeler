@@ -1,0 +1,512 @@
+{
+  "Sr2MnSbO6": {
+    "formula": "Sr2MnSbO6",
+    "prototype": "double_perovskite",
+    "space_group": "Fm-3m",
+    "lattice": 8.0,
+    "constraints": {
+      "coordination": {
+        "Sr": 12,
+        "Mn": 6,
+        "Sb": 6
+      },
+      "connectivity": "corner-sharing",
+      "tilt": "none",
+      "ordering": "rock-salt ordered B-site"
+    },
+    "oxygen_x": 0.25,
+    "element_roles": {
+      "Sr": "A",
+      "Mn": "B1",
+      "Sb": "B2",
+      "O": "X"
+    }
+  },
+  "NaCl": {
+    "formula": "NaCl",
+    "prototype": "rocksalt",
+    "space_group": "Fm-3m",
+    "lattice": 5.64,
+    "constraints": {
+      "coordination": {
+        "Na": 6,
+        "Cl": 6
+      }
+    }
+  },
+  "MgO": {
+    "formula": "MgO",
+    "prototype": "rocksalt",
+    "space_group": "Fm-3m",
+    "lattice": 4.21,
+    "constraints": {
+      "coordination": {
+        "Mg": 6,
+        "O": 6
+      }
+    }
+  },
+  "SrTiO3": {
+    "formula": "SrTiO3",
+    "prototype": "perovskite",
+    "space_group": "Pm-3m",
+    "lattice": 3.905,
+    "constraints": {
+      "coordination": {
+        "Sr": 12,
+        "Ti": 6
+      },
+      "connectivity": "corner-sharing",
+      "tilt": "none"
+    },
+    "element_roles": {
+      "Sr": "A",
+      "Ti": "B",
+      "O": "X"
+    }
+  },
+  "CeO2": {
+    "formula": "CeO2",
+    "prototype": "fluorite",
+    "space_group": "Fm-3m",
+    "lattice": 5.411,
+    "constraints": {
+      "coordination": {
+        "Ce": 8,
+        "O": 4
+      }
+    }
+  },
+  "CaF2": {
+    "formula": "CaF2",
+    "prototype": "fluorite",
+    "space_group": "Fm-3m",
+    "lattice": 5.462,
+    "constraints": {
+      "coordination": {
+        "Ca": 8,
+        "F": 4
+      }
+    }
+  },
+  "Sr2MnSbO6_x024": {
+    "formula": "Sr2MnSbO6",
+    "prototype": "double_perovskite",
+    "space_group": "Fm-3m",
+    "lattice": 8.0,
+    "constraints": {
+      "coordination": {
+        "Sr": 12,
+        "Mn": 6,
+        "Sb": 6
+      },
+      "connectivity": "corner-sharing",
+      "tilt": "none",
+      "ordering": "rock-salt ordered B-site"
+    },
+    "oxygen_x": 0.24,
+    "element_roles": {
+      "Sr": "A",
+      "Mn": "B1",
+      "Sb": "B2",
+      "O": "X"
+    }
+  },
+  "Po_sc": {
+    "formula": "Po",
+    "prototype": "simple_cubic",
+    "space_group": 221,
+    "lattice": 3.35
+  },
+  "Fe_bcc": {
+    "formula": "Fe",
+    "prototype": "bcc",
+    "space_group": 229,
+    "lattice": 2.87
+  },
+  "Cu_fcc": {
+    "formula": "Cu",
+    "prototype": "fcc",
+    "space_group": 225,
+    "lattice": 3.615
+  },
+  "Mg_hcp": {
+    "formula": "Mg",
+    "prototype": "hcp",
+    "space_group": 194,
+    "lattice": {
+      "a": 3.21,
+      "c": 5.21
+    }
+  },
+  "Si_diamond": {
+    "formula": "Si",
+    "prototype": "diamond",
+    "space_group": 227,
+    "lattice": 5.431
+  },
+  "CsCl": {
+    "formula": "CsCl",
+    "prototype": "cscl",
+    "space_group": 221,
+    "lattice": 4.123,
+    "role_elements": {
+      "A": "Cs",
+      "B": "Cl"
+    }
+  },
+  "ZnS_zincblende": {
+    "formula": "ZnS",
+    "prototype": "zincblende",
+    "space_group": 216,
+    "lattice": 5.409,
+    "role_elements": {
+      "A": "Zn",
+      "X": "S"
+    }
+  },
+  "Li2O": {
+    "formula": "Li2O",
+    "prototype": "antifluorite",
+    "space_group": 225,
+    "lattice": 4.62
+  },
+  "TiO2_rutile": {
+    "formula": "TiO2",
+    "prototype": "rutile",
+    "space_group": 136,
+    "lattice": {
+      "a": 4.594,
+      "c": 2.959
+    },
+    "parameters": {
+      "u": 0.305
+    },
+    "constraints": {
+      "coordination": {
+        "Ti": 6
+      },
+      "coordination_cutoff": {
+        "Ti": 2.2
+      },
+      "coordination_neighbors": {
+        "Ti": "O"
+      },
+      "connectivity": "corner-sharing+edge-sharing"
+    }
+  },
+  "TiO2_anatase": {
+    "formula": "TiO2",
+    "prototype": "anatase",
+    "space_group": 141,
+    "lattice": {
+      "a": 3.785,
+      "c": 9.514
+    },
+    "parameters": {
+      "z": 0.208
+    },
+    "constraints": {
+      "coordination": {
+        "Ti": 6
+      },
+      "coordination_cutoff": {
+        "Ti": 2.1
+      },
+      "coordination_neighbors": {
+        "Ti": "O"
+      },
+      "connectivity": "edge-sharing"
+    }
+  },
+  "ZnO_wurtzite": {
+    "formula": "ZnO",
+    "prototype": "wurtzite",
+    "space_group": 186,
+    "lattice": {
+      "a": 3.2495,
+      "c": 5.2069
+    },
+    "parameters": {
+      "u": 0.382
+    },
+    "role_elements": {
+      "A": "Zn",
+      "X": "O"
+    },
+    "constraints": {
+      "coordination": {
+        "Zn": 4
+      },
+      "coordination_cutoff": {
+        "Zn": 2.1
+      },
+      "coordination_neighbors": {
+        "Zn": "O"
+      }
+    }
+  },
+  "NiAs": {
+    "formula": "NiAs",
+    "prototype": "nias",
+    "space_group": 194,
+    "lattice": {
+      "a": 3.62,
+      "c": 5.03
+    },
+    "role_elements": {
+      "A": "Ni",
+      "X": "As"
+    },
+    "constraints": {
+      "coordination": {
+        "Ni": 6
+      },
+      "coordination_cutoff": {
+        "Ni": 2.6
+      },
+      "coordination_neighbors": {
+        "Ni": "As"
+      },
+      "connectivity": "face-sharing"
+    }
+  },
+  "MgB2": {
+    "formula": "MgB2",
+    "prototype": "alb2",
+    "space_group": 191,
+    "lattice": {
+      "a": 3.086,
+      "c": 3.524
+    }
+  },
+  "CdI2": {
+    "formula": "CdI2",
+    "prototype": "cdi2",
+    "space_group": 164,
+    "lattice": {
+      "a": 4.25,
+      "c": 6.86
+    },
+    "parameters": {
+      "z": 0.25
+    },
+    "constraints": {
+      "coordination": {
+        "Cd": 6
+      },
+      "coordination_cutoff": {
+        "Cd": 3.1
+      },
+      "coordination_neighbors": {
+        "Cd": "I"
+      },
+      "connectivity": "edge-sharing"
+    }
+  },
+  "MoS2_2H": {
+    "formula": "MoS2",
+    "prototype": "mos2_2h",
+    "space_group": 194,
+    "lattice": {
+      "a": 3.16,
+      "c": 12.3
+    },
+    "parameters": {
+      "z": 0.621
+    }
+  },
+  "C_graphite": {
+    "formula": "C",
+    "prototype": "graphite",
+    "space_group": 194,
+    "lattice": {
+      "a": 2.46,
+      "c": 6.708
+    }
+  },
+  "BN_hexagonal": {
+    "formula": "BN",
+    "prototype": "hexagonal_bn",
+    "space_group": 194,
+    "lattice": {
+      "a": 2.504,
+      "c": 6.66
+    },
+    "role_elements": {
+      "A": "B",
+      "X": "N"
+    }
+  },
+  "ReO3": {
+    "formula": "ReO3",
+    "prototype": "reo3",
+    "space_group": 221,
+    "lattice": 3.748
+  },
+  "FeS2_pyrite": {
+    "formula": "FeS2",
+    "prototype": "pyrite",
+    "space_group": 205,
+    "lattice": 5.417,
+    "parameters": {
+      "u": 0.385
+    }
+  },
+  "Cu2O": {
+    "formula": "Cu2O",
+    "prototype": "cuprite",
+    "space_group": 224,
+    "lattice": 4.27
+  },
+  "MgAl2O4": {
+    "formula": "MgAl2O4",
+    "prototype": "spinel",
+    "space_group": 227,
+    "lattice": 8.0832,
+    "parameters": {
+      "u": 0.261
+    }
+  },
+  "Co2MnSi": {
+    "formula": "Co2MnSi",
+    "prototype": "full_heusler",
+    "space_group": 225,
+    "lattice": 5.65,
+    "role_elements": {
+      "A": "Co",
+      "B": "Mn",
+      "X": "Si"
+    }
+  },
+  "TiNiSn": {
+    "formula": "TiNiSn",
+    "prototype": "half_heusler",
+    "space_group": 216,
+    "lattice": 6.11,
+    "role_elements": {
+      "A": "Ti",
+      "B": "Ni",
+      "X": "Sn"
+    }
+  },
+  "FePt_L10": {
+    "formula": "FePt",
+    "prototype": "l10",
+    "space_group": 123,
+    "lattice": {
+      "a": 2.8,
+      "c": 3.67
+    },
+    "role_elements": {
+      "A": "Fe",
+      "B": "Pt"
+    }
+  },
+  "Cu3Au_L12": {
+    "formula": "Cu3Au",
+    "prototype": "l12",
+    "space_group": 221,
+    "lattice": 3.75,
+    "role_elements": {
+      "A": "Au",
+      "B": "Cu"
+    }
+  },
+  "Al2O3_corundum": {
+    "formula": "Al2O3",
+    "prototype": "corundum",
+    "space_group": 167,
+    "lattice": {
+      "a": 4.759,
+      "c": 12.991
+    },
+    "parameters": {
+      "z": 0.3522,
+      "x": 0.306
+    },
+    "constraints": {
+      "coordination": {
+        "Al": 6
+      },
+      "coordination_cutoff": {
+        "Al": 2.1
+      },
+      "coordination_neighbors": {
+        "Al": "O"
+      },
+      "connectivity": "face-sharing"
+    }
+  },
+  "CaCO3_calcite": {
+    "formula": "CaCO3",
+    "prototype": "calcite",
+    "space_group": 167,
+    "lattice": {
+      "a": 4.99,
+      "c": 17.06
+    },
+    "parameters": {
+      "x": 0.256
+    },
+    "role_elements": {
+      "A": "Ca",
+      "B": "C",
+      "X": "O"
+    }
+  },
+  "CuFeO2": {
+    "formula": "CuFeO2",
+    "prototype": "delafossite",
+    "space_group": 166,
+    "lattice": {
+      "a": 3.03,
+      "c": 17.1
+    },
+    "parameters": {
+      "z": 0.11
+    },
+    "role_elements": {
+      "A": "Cu",
+      "B": "Fe",
+      "X": "O"
+    }
+  },
+  "La2NiO4": {
+    "formula": "La2NiO4",
+    "prototype": "k2nif4",
+    "space_group": 139,
+    "lattice": {
+      "a": 3.85,
+      "c": 12.6
+    },
+    "parameters": {
+      "z_a": 0.36,
+      "z_x": 0.18
+    }
+  },
+  "CaTiO3_Pnma": {
+    "formula": "CaTiO3",
+    "prototype": "orthorhombic_perovskite",
+    "space_group": 62,
+    "lattice": {
+      "a": 5.4,
+      "b": 7.6,
+      "c": 5.45
+    },
+    "parameters": {
+      "x_a": 0.02,
+      "z_a": 0.99,
+      "x_x1": 0.49,
+      "z_x1": 0.08,
+      "x_x2": 0.28,
+      "y_x2": 0.04,
+      "z_x2": 0.72
+    },
+    "role_elements": {
+      "A": "Ca",
+      "B": "Ti",
+      "X": "O"
+    }
+  }
+}

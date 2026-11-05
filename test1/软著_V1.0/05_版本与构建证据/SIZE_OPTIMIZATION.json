@@ -1,0 +1,46 @@
+{
+  "profile": "desktop-compact-v2",
+  "removed_bytes": 0,
+  "removed_files": 0,
+  "removed_distributions": [
+    "arro3-core",
+    "deltalake",
+    "pip",
+    "pyarrow"
+  ],
+  "categories": {},
+  "preserved": [
+    "scientific algorithms and numerical DLLs",
+    "symmetry and prototype data",
+    "learned text reader",
+    "Crystal Toolkit production assets",
+    "PNG and standalone HTML exports",
+    "licenses and runtime metadata"
+  ],
+  "python_archive": {
+    "format": "python-zipimport-v1",
+    "archive": "cif_python_modules.zip",
+    "packages": [
+      "plotly/graph_objs",
+      "plotly/validators"
+    ],
+    "sha256": "703361b2a81304b1c92e3337ed1055234b421d32d783271109a56ef2a180d149",
+    "archived_files": 15140,
+    "original_bytes": 35835516,
+    "archive_bytes": 11149812,
+    "initializers": [
+      {
+        "path": "plotly/graph_objs/__init__.py",
+        "original_sha256": "f7eed792b4c5b2dff7b7e9029e3b016e8c8183978884dc6236381060337e271b",
+        "bootstrap_sha256": "68289500c5c8033ed914ad8a7012dd65a70a98461689c033dddbaa420775340a"
+      },
+      {
+        "path": "plotly/validators/__init__.py",
+        "original_sha256": "eaab7e04988456b2466cff43375e0a00206bceaf086013ff8fb3216e686186c3",
+        "bootstrap_sha256": "72ad65304266bd1d57d648a9f19cfd2e8586a9d72a461a3f582869e913d16fa5"
+      }
+    ],
+    "runtime_extraction": false,
+    "native_extensions_and_data_archived": false
+  }
+}

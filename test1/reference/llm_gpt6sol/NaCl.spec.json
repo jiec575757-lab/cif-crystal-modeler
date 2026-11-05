@@ -1,0 +1,11 @@
+{
+  "name": "NaCl",
+  "prototype": "Fm-3m rocksalt; Na 4a, Cl 4b",
+  "representative_wyckoff": [
+    "4a",
+    "4b"
+  ],
+  "basis_fractional_coordinates": {"Na(4a)": [0.0, 0.0, 0.0], "Cl(4b)": [0.5, 0.5, 0.5]},
+  "source": "independent derivation by designated gpt-6-sol subagent",
+  "experimental_data": false
+}

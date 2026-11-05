@@ -1,0 +1,4 @@
+Chemical formula is CaCO3. It has a calcite structure in space group 167.
+The lattice parameters are a=4.99, c=17.06.
+role_elements: A=Ca, B=C, X=O;
+parameters: x=0.256;

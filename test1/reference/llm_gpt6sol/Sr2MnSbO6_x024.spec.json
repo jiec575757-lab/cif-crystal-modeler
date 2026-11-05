@@ -1,0 +1,13 @@
+{
+  "name": "Sr2MnSbO6_x024",
+  "prototype": "Fm-3m double perovskite; Mn 4a, Sb 4b, Sr 8c, O 24e x=.24",
+  "representative_wyckoff": [
+    "4a",
+    "4b",
+    "8c",
+    "24e"
+  ],
+  "basis_fractional_coordinates": {"Mn(4a)": [0.0, 0.0, 0.0], "Sb(4b)": [0.5, 0.5, 0.5], "Sr(8c)": [0.25, 0.25, 0.25], "O(24e)": [0.24, 0.0, 0.0]},
+  "source": "independent derivation by designated gpt-6-sol subagent",
+  "experimental_data": false
+}

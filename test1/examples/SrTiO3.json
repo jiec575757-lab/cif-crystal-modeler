@@ -1,0 +1,6 @@
+{
+  "formula": "SrTiO3",
+  "space_group": "Pm-3m",
+  "prototype": "perovskite",
+  "lattice": {"a": 3.905}
+}

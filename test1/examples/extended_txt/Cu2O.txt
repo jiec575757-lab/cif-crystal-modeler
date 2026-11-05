@@ -1,0 +1,2 @@
+Chemical formula is Cu2O. It has a cuprite structure in space group 224.
+The cubic lattice parameter is a=4.2700 Angstrom.

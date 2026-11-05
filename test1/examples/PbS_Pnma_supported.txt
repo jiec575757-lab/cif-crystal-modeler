@@ -1,0 +1,3 @@
+PbS is Halite, Rock Salt structured and crystallizes in the orthorhombic Pnma space group.
+Pb2+ is bonded to six equivalent S2- atoms in an octahedral geometry.
+PbS6 octahedra share corners and edges with neighboring PbS6 octahedra.

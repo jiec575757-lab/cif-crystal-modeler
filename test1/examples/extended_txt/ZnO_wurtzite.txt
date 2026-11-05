@@ -1,0 +1,7 @@
+Chemical formula is ZnO. It has a wurtzite structure in space group 186.
+The lattice parameters are a=3.2495, c=5.2069.
+role_elements: A=Zn, X=O;
+parameters: u=0.382;
+Coordination numbers are Zn=4.
+coordination_cutoffs: Zn=2.1;
+coordination_neighbors: Zn=O;

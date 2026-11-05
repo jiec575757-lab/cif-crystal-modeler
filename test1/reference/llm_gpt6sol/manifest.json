@@ -1,0 +1,104 @@
+{
+  "source": "designated gpt-6-sol subagent independent derivation",
+  "model": "gpt-6-sol",
+  "experimental_data": false,
+  "prototype_assumptions": "ideal conventional cubic cells and stated Wyckoff representatives; symmetry expansion by pymatgen",
+  "input_provenance": "Each case input is the JSON key (chemical formula; Sr2MnSbO6_x024 has chemical formula Sr2MnSbO6) combined with its original description value. full_input_descriptions.json preserves this combined form.",
+  "reproduction": "generate_reference.py replays the fixed independent Wyckoff coordinates and is not a new LLM sampling",
+  "files": [
+    "CaF2.cif",
+    "CaF2.spec.json",
+    "CeO2.cif",
+    "CeO2.spec.json",
+    "MgO.cif",
+    "MgO.spec.json",
+    "NaCl.cif",
+    "NaCl.spec.json",
+    "Sr2MnSbO6.cif",
+    "Sr2MnSbO6.spec.json",
+    "Sr2MnSbO6_x024.cif",
+    "Sr2MnSbO6_x024.spec.json",
+    "SrTiO3.cif",
+    "SrTiO3.spec.json",
+    "input_descriptions.json",
+    "full_input_descriptions.json",
+    "generate_reference.py"
+  ],
+  "independent_validation": {
+    "Sr2MnSbO6": {
+      "formula": "Sr2MnSbO6",
+      "num_sites": 40,
+      "spacegroup": "Fm-3m",
+      "number": 225,
+      "wyckoff_symbols": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ]
+    },
+    "Sr2MnSbO6_x024": {
+      "formula": "Sr2MnSbO6",
+      "num_sites": 40,
+      "spacegroup": "Fm-3m",
+      "number": 225,
+      "wyckoff_symbols": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ]
+    },
+    "NaCl": {
+      "formula": "NaCl",
+      "num_sites": 8,
+      "spacegroup": "Fm-3m",
+      "number": 225,
+      "wyckoff_symbols": [
+        "a",
+        "b"
+      ]
+    },
+    "MgO": {
+      "formula": "MgO",
+      "num_sites": 8,
+      "spacegroup": "Fm-3m",
+      "number": 225,
+      "wyckoff_symbols": [
+        "a",
+        "b"
+      ]
+    },
+    "SrTiO3": {
+      "formula": "SrTiO3",
+      "num_sites": 5,
+      "spacegroup": "Pm-3m",
+      "number": 221,
+      "wyckoff_symbols": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "CeO2": {
+      "formula": "CeO2",
+      "num_sites": 12,
+      "spacegroup": "Fm-3m",
+      "number": 225,
+      "wyckoff_symbols": [
+        "a",
+        "c"
+      ]
+    },
+    "CaF2": {
+      "formula": "CaF2",
+      "num_sites": 12,
+      "spacegroup": "Fm-3m",
+      "number": 225,
+      "wyckoff_symbols": [
+        "a",
+        "c"
+      ]
+    }
+  }
+}

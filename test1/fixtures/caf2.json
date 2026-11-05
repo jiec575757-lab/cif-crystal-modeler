@@ -1,0 +1,12 @@
+{
+  "formula": "CaF2",
+  "space_group": "Fm-3m",
+  "prototype": "fluorite",
+  "lattice": 5.462,
+  "constraints": {
+    "coordination": {
+      "Ca": 8,
+      "F": 4
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "Sr2MnSbO6": "Chemical formula is Sr2MnSbO6. It has a double perovskite structure in space group Fm-3m.\nThe cubic lattice parameter is a=8.0000 Angstrom.\nThe oxygen 24e internal parameter is oxygen_x=0.25 (x,0,0).\nElement roles are Sr role A, Mn role B1, Sb role B2, O role X.\nCoordination numbers are Mn=6, Sb=6, Sr=12.\nThe polyhedra are corner-sharing.\nThe ordering is rock-salt ordered B-site.\nThere is no octahedral tilting.",
+  "NaCl": "Chemical formula is NaCl. It has a rocksalt structure in space group Fm-3m.\nThe cubic lattice parameter is a=5.6400 Angstrom.\nCoordination numbers are Cl=6, Na=6.",
+  "MgO": "Chemical formula is MgO. It has a rocksalt structure in space group Fm-3m.\nThe cubic lattice parameter is a=4.2100 Angstrom.\nCoordination numbers are Mg=6, O=6.",
+  "SrTiO3": "Chemical formula is SrTiO3. It has a perovskite structure in space group Pm-3m.\nThe cubic lattice parameter is a=3.9050 Angstrom.\nElement roles are Sr role A, Ti role B, O role X.\nCoordination numbers are Sr=12, Ti=6.\nThe polyhedra are corner-sharing.\nThere is no octahedral tilting.",
+  "CeO2": "Chemical formula is CeO2. It has a fluorite structure in space group Fm-3m.\nThe cubic lattice parameter is a=5.4110 Angstrom.\nCoordination numbers are Ce=8, O=4.",
+  "CaF2": "Chemical formula is CaF2. It has a fluorite structure in space group Fm-3m.\nThe cubic lattice parameter is a=5.4620 Angstrom.\nCoordination numbers are Ca=8, F=4.",
+  "Sr2MnSbO6_x024": "Chemical formula is Sr2MnSbO6. It has a double perovskite structure in space group Fm-3m.\nThe cubic lattice parameter is a=8.0000 Angstrom.\nThe oxygen 24e internal parameter is oxygen_x=0.24 (x,0,0).\nElement roles are Sr role A, Mn role B1, Sb role B2, O role X.\nCoordination numbers are Mn=6, Sb=6, Sr=12.\nThe polyhedra are corner-sharing.\nThe ordering is rock-salt ordered B-site.\nThere is no octahedral tilting."
+}

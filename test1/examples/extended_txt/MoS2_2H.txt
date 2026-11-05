@@ -1,0 +1,3 @@
+Chemical formula is MoS2. It has a mos2 2h structure in space group 194.
+The lattice parameters are a=3.16, c=12.3.
+parameters: z=0.621;

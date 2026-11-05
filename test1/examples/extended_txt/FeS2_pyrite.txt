@@ -1,0 +1,3 @@
+Chemical formula is FeS2. It has a pyrite structure in space group 205.
+The cubic lattice parameter is a=5.4170 Angstrom.
+parameters: u=0.385;

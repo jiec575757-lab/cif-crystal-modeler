@@ -1,0 +1,6 @@
+Chemical formula is SrTiO3. It has a perovskite structure in space group Pm-3m.
+The cubic lattice parameter is a=3.9050 Angstrom.
+Element roles are Sr role A, Ti role B, O role X.
+Coordination numbers are Sr=12, Ti=6.
+The polyhedra are corner-sharing.
+There is no octahedral tilting.

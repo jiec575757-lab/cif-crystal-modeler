@@ -1,0 +1,12 @@
+{
+  "formula": "CeO2",
+  "space_group": "Fm-3m",
+  "prototype": "fluorite",
+  "lattice": 5.411,
+  "constraints": {
+    "coordination": {
+      "Ce": 8,
+      "O": 4
+    }
+  }
+}

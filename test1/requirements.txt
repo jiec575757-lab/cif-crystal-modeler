@@ -1,0 +1,12 @@
+pymatgen>=2025.10.7
+spglib>=2.6
+ase>=3.26
+pytest>=8.3
+pyxtal>=1.1
+scipy>=1.14
+requests>=2.32
+scikit-learn>=1.5
+joblib>=1.4
+pydantic>=2.0
+Pillow>=10.4
+# MatterGen uses .runtime/mattergen; see RUNTIME.md for environment details.
