@@ -31,6 +31,7 @@ viewer = [
 
 [project.scripts]
 cif-modeler = "cif_modeler.cli:main"
+cif-modeler-web = "cif_modeler.web:main"
 
 [tool.setuptools]
 packages = ["cif_modeler"]

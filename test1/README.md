@@ -2,7 +2,7 @@
 
 当前正式版本为 **V1.0**（Python 接口 `1.0.0`）。V1.0 在 beta.7 功能与打包基线上冻结；历代发行记录保留原版本号。
 
-> 以下按日期保留开发历史，关于 beta 安装包未更新的记录是历史状态。当前上传版本及发布范围以[仓库首页](../README.md)和[V1.0构建记录](软著_V1.0/05_版本与构建证据/V1.0构建记录.md)为准。
+> 以下按日期保留开发历史，关于 beta 安装包未更新的记录是历史状态。当前源码和发行范围以[仓库首页](../README.md)、[本次更新](../SYNC_UPDATE_20261111.md)及[V1.0构建记录](软著_V1.0/05_版本与构建证据/V1.0构建记录.md)为准。
 
 2026-11-02 源码补齐了默认关闭的**完整实验链路**：Chemeleon 初始采样 → Robocrystallographer 结构转文字 → 严格 JSON 语言模型反馈改写 → Crystal CLIP／SMACT 重排 → 官方扩散部分加噪续生成 → CIF 回读与最终硬验收。入口为 `--lapidary-full`、Python 参数 `lapidary_full=True` 或 GUI“完整实验链路”。它要求两份本地 checkpoint，任一步失败即停止且不改写旧 `model.cif`，不会退回普通检索、原型、MatterGen 或组成占位。模拟集成测试已通过；真实 Chemeleon、真实 LLM 与真实 Crystal CLIP 的收益尚未验证。Windows beta.5 安装包尚未重建，不包含这条最新链路。
 
@@ -17,6 +17,15 @@
 2026-10-20 新增 **CIF → 结构化事实 JSON → 自然语言描述 → 实际解析与候选审计**。每个案例分别记录事实转述、文本回读、候选条件和原始 CIF 匹配结果；文本输入页增加可复制的 11 项结构信息清单。使用方法、两种模式和验证范围见 [事实与文本审计流程](FACTS_WORKFLOW.md)。
 
 ## Python 库与生成后的结构展示
+
+项目还提供轻量本地网页入口。运行 `python local_web.py` 后访问
+`http://127.0.0.1:8501/`，即可在浏览器中输入文本或导入 TXT、查看读取摘要、提交建模任务、
+查看完整 CIF 与结构输出。网页入口复用现有 `cif_modeler` API，使用方法和边界见
+[本地网页版本说明](LOCAL_WEB.md)。
+
+2026-11-11 公网版本已加入用户注册、独立登录、管理员后台、每日配额和任务/下载隔离，
+账号与任务历史保存到 SQLite。网站为 <https://cif-modeling.xyz/>，操作与备份说明见
+[网站账号管理](server_deploy/ACCOUNT_SYSTEM.md)。本地网页默认不启用账号，冻结的 Windows 包未随本次网站更新重建。
 
 现已提供可安装、可导入的 `cif_modeler` 库。可以从 Python 脚本或 Notebook
 输入文本/读取 TXT，获得最终 CIF、`pymatgen.Structure` 对象和建模报告。

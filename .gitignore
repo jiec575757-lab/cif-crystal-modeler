@@ -4,6 +4,7 @@
 !.env.example
 .secrets/
 **/.secrets/
+**/.config/
 *.pem
 *.key
 hosts.yml
@@ -20,6 +21,8 @@ venv/
 **/build/
 **/dist/
 **/backups/
+**/evidence_*/
+**/tmp/
 **/archive/
 *.ckpt
 *.pth
@@ -36,7 +39,10 @@ test1/models/text_reader/*
 **/data/mp/
 *.sqlite
 *.sqlite3
+*.sqlite-*
+*.sqlite3-*
 *.db
+*.db-*
 **/outputs/
 **/logs/
 **/structures/

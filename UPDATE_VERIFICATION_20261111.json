@@ -1,0 +1,60 @@
+{
+  "recorded_utc": "2026-11-11T04:50:51.669262+00:00",
+  "basis_commit": "7dcdfd5a7af077eeac9e989ea8d35cb68b8bc635",
+  "platform": "Linux",
+  "python": "3.13.5",
+  "tests": {
+    "working_directory": "test1",
+    "command": "python3 -m pytest tests/test_local_web.py tests/test_web_auth.py tests/test_web_accounts.py tests/test_web_queue.py tests/test_web_feedback.py tests/test_web_quota_policy.py tests/test_site_consistency.py tests/test_symmetry_export.py tests/test_python_library.py -q",
+    "passed": 136,
+    "failed": 0,
+    "seconds": 163.43,
+    "scope": "Selected source-copy web, account, queue, feedback, quota, consistency, symmetry export and API regression"
+  },
+  "installed_wheel": {
+    "installed_package_outside_source_tree": true,
+    "web_home_status": 200,
+    "web_parse_status": 200,
+    "formula": "NaCl",
+    "actual_space_group": 225,
+    "coordination_numbers": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "engine_status": "success",
+    "wheel_name": "cif_modeler-1.0.0-py3-none-any.whl",
+    "wheel_bytes": 5496774,
+    "wheel_sha256": "353f352a0bf9dec183fcf27d04194698543cea67dc3dec21a963d7eedc74a46a",
+    "scope": "Installed-wheel HTTP and one NaCl readback smoke; not general scientific accuracy."
+  },
+  "shell_syntax": {
+    "status": "passed",
+    "files": [
+      "test1/start_local_web.sh",
+      "test1/server_deploy/install_alinux.sh",
+      "test1/server_deploy/start_loopback.sh"
+    ]
+  },
+  "credential_scan": {
+    "status": "passed",
+    "files_scanned": 455,
+    "archives_inspected": 1,
+    "known_secret_values_printed": false,
+    "findings": [],
+    "files_at_or_above_100_MiB": []
+  },
+  "windows_binaries_rebuilt": false,
+  "live_server_modified": false,
+  "new_release_published": false,
+  "limits": [
+    "No new browser screenshots or public-site load test in this sync.",
+    "No native Windows acceptance or real generator/LLM/CLIP inference performed.",
+    "Regression and one NaCl readback do not establish general crystal prediction accuracy."
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "snapshot": "2026-11-11",
+  "basis_commit": "7dcdfd5a7af077eeac9e989ea8d35cb68b8bc635",
+  "scope": "Current application, tests, examples and reusable server deployment tools; original release evidence retained.",
+  "excluded": [
+    "credentials and SSH keys",
+    "account databases and feedback",
+    "modeling task outputs",
+    "downloaded MP data and structure databases",
+    "generator weights and runtimes",
+    "private deployment evidence and machine-specific operations scripts",
+    "new personal copyright application documents",
+    "rebuilt Windows release binaries"
+  ],
+  "considered_source_files": 338,
+  "changed_source_files": [
+    {
+      "path": "test1/LOCAL_WEB.md",
+      "source_sha256": "b371f58524790f43dc599471b654b3a127343bc1c8a2fef4960e18cb72d84097",
+      "transformations": [
+        "repository_portable_documentation_and_scope_notes"
+      ],
+      "repository_sha256": "aaddaba15f1ba6b3f4f2503a07174f08dcb0d210e9a40699089ffcc21310ce4f",
+      "source_bytes_preserved": false
+    },
+    {
+      "path": "test1/LOCAL_WEB_DEVELOPMENT.md",
+      "source_sha256": "57170b85d3b603adc17c996124a2f2ef285aa271f2edea7959862397e24a72cb",
+      "transformations": [
+        "repository_portable_documentation_and_scope_notes"
+      ],
+      "repository_sha256": "872499ba4bba7579c09d35db8c53410138db2c232c5b6f01f90a136a39b1b7fe",
+      "source_bytes_preserved": false
+    },
+    {
+      "path": "test1/LOCAL_WEB_VALIDATION.md",
+      "source_sha256": "72af3d7d173a044ae5439ec5788e4d192aa84ccb9bbbc35873f36648577b0863",
+      "transformations": [
+        "repository_portable_documentation_and_scope_notes"
+      ],
+      "repository_sha256": "be5561f8d260b7c8f75f5d91bf91c49c088412f00886ade9c66b1587c36ef163",
+      "source_bytes_preserved": false
+    },
+    {
+      "path": "test1/README.md",
+      "source_sha256": "756ede28797fbf7b60eb646bc30a5ba02b3e9de1b7b62d4e097ca45038fc86d5",
+      "transformations": [
+        "local_markdown_links_to_relative",
+        "repository_portable_documentation_and_scope_notes"
+      ],
+      "repository_sha256": "b66356b7ce9c6146a3ef5129bea69e523d17c0405a5e2685591271bf613ae8f9",
+      "source_bytes_preserved": false
+    },
+    {
+      "path": "test1/local_web.py",
+      "source_sha256": "2cf7711fffa55cde5bb15b0b501e6049760d3e33269a3660fb815bd2cf6ac20f",
+      "transformations": [],
+      "repository_sha256": "2cf7711fffa55cde5bb15b0b501e6049760d3e33269a3660fb815bd2cf6ac20f",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/pyproject.toml",
+      "source_sha256": "cc0267521eb90c8d60858b32fc7792ccbb960d55e5aa619dbbe4bb0d1f7c6dc4",
+      "transformations": [],
+      "repository_sha256": "cc0267521eb90c8d60858b32fc7792ccbb960d55e5aa619dbbe4bb0d1f7c6dc4",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/start_local_web.sh",
+      "source_sha256": "0812c0c14d3f8a47adbf959bece6e4d7a1fce90799a5b56e3db2ec336950bfb2",
+      "transformations": [],
+      "repository_sha256": "0812c0c14d3f8a47adbf959bece6e4d7a1fce90799a5b56e3db2ec336950bfb2",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/cif_modeler/web.py",
+      "source_sha256": "0e28e029e0fc22ee510f916c85861b5819ce54e8ef8dc9999cc9f4ce55652171",
+      "transformations": [],
+      "repository_sha256": "0e28e029e0fc22ee510f916c85861b5819ce54e8ef8dc9999cc9f4ce55652171",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/cif_modeler/web_account_pages.py",
+      "source_sha256": "773c61a71b677b2ffd845cfe32040fe14467d40904691c9b1195e45c0eb53478",
+      "transformations": [],
+      "repository_sha256": "773c61a71b677b2ffd845cfe32040fe14467d40904691c9b1195e45c0eb53478",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/cif_modeler/web_accounts.py",
+      "source_sha256": "de9936103d15ed6816c12c30461fffdfe3d0fa6fb3e5203604a92c96b8a5d1a1",
+      "transformations": [],
+      "repository_sha256": "de9936103d15ed6816c12c30461fffdfe3d0fa6fb3e5203604a92c96b8a5d1a1",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/cif_modeler/web_auth.py",
+      "source_sha256": "09e9f20b71ebe85b0f3c66d1da70fac2517b8219a30d9d92c3de859c913328b5",
+      "transformations": [],
+      "repository_sha256": "09e9f20b71ebe85b0f3c66d1da70fac2517b8219a30d9d92c3de859c913328b5",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/cif_modeler/web_navigation.py",
+      "source_sha256": "9c850450e5a02de9b0299dfd281f594747192121c65334d5ee3de36d5f49bb18",
+      "transformations": [],
+      "repository_sha256": "9c850450e5a02de9b0299dfd281f594747192121c65334d5ee3de36d5f49bb18",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/cif_modeler/web_page.py",
+      "source_sha256": "cf04d1c846bce8badf8b01939b2ae307e355c52d68d3ca16d2312a6db68053b4",
+      "transformations": [],
+      "repository_sha256": "cf04d1c846bce8badf8b01939b2ae307e355c52d68d3ca16d2312a6db68053b4",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/cif_modeler/web_site_pages.py",
+      "source_sha256": "35aa7e9deab9ff1e9872557531ea7ddbe0e2d020328f255c0bfe86a593d18bed",
+      "transformations": [],
+      "repository_sha256": "35aa7e9deab9ff1e9872557531ea7ddbe0e2d020328f255c0bfe86a593d18bed",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/tests/test_local_web.py",
+      "source_sha256": "2a29f66c89d7292994bfb90bb9afbb93531fe3229543da1d75554ab634badcb9",
+      "transformations": [],
+      "repository_sha256": "2a29f66c89d7292994bfb90bb9afbb93531fe3229543da1d75554ab634badcb9",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/tests/test_web_accounts.py",
+      "source_sha256": "e10e4c554521b6d687688e7042022bb9bb9a347f64f66d254cc327eacb17d30f",
+      "transformations": [],
+      "repository_sha256": "e10e4c554521b6d687688e7042022bb9bb9a347f64f66d254cc327eacb17d30f",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/tests/test_web_auth.py",
+      "source_sha256": "fc4e6ecc706a94ce7c78f0c89caba649d2fdc8ef8f795fe767014bab46451bce",
+      "transformations": [],
+      "repository_sha256": "fc4e6ecc706a94ce7c78f0c89caba649d2fdc8ef8f795fe767014bab46451bce",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/tests/test_web_feedback.py",
+      "source_sha256": "b403ccdaacbc44d909632d2a3a2ac7158e294d5967ab0dbbc0790474fa2c499d",
+      "transformations": [],
+      "repository_sha256": "b403ccdaacbc44d909632d2a3a2ac7158e294d5967ab0dbbc0790474fa2c499d",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/tests/test_web_queue.py",
+      "source_sha256": "ea0e1437da37c018fc0075ecb67c91f8a6f1733efff7aad76ce9ca3981b955d7",
+      "transformations": [],
+      "repository_sha256": "ea0e1437da37c018fc0075ecb67c91f8a6f1733efff7aad76ce9ca3981b955d7",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/tests/test_web_quota_policy.py",
+      "source_sha256": "72032c80013d5393cd6a8c6806180ebc1424975be89d2fb9c83a9b97938a6016",
+      "transformations": [],
+      "repository_sha256": "72032c80013d5393cd6a8c6806180ebc1424975be89d2fb9c83a9b97938a6016",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/tests/web_browser_smoke.cjs",
+      "source_sha256": "8c580f2c67dac5c0e6eb88ec4f7a1e883d24e0da32f4faef3ca815ac424bbd56",
+      "transformations": [],
+      "repository_sha256": "8c580f2c67dac5c0e6eb88ec4f7a1e883d24e0da32f4faef3ca815ac424bbd56",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/server_deploy/build_bundle.py",
+      "source_sha256": "c6f6e5ff5a877d860f06f23154a4b10d2a52b7f761e2a42de2d8200914f01de6",
+      "transformations": [],
+      "repository_sha256": "c6f6e5ff5a877d860f06f23154a4b10d2a52b7f761e2a42de2d8200914f01de6",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/server_deploy/prepare_database.py",
+      "source_sha256": "8eab2b8ba9bd1ab19e9d072f9c7e68cb16413b9216edb0cf9d96965e7e16a2fd",
+      "transformations": [],
+      "repository_sha256": "8eab2b8ba9bd1ab19e9d072f9c7e68cb16413b9216edb0cf9d96965e7e16a2fd",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/server_deploy/install_alinux.sh",
+      "source_sha256": "0795a5889ea266efd8904fab873a3ac25b5c7c067f6676717f64a83fa144fd54",
+      "transformations": [],
+      "repository_sha256": "0795a5889ea266efd8904fab873a3ac25b5c7c067f6676717f64a83fa144fd54",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/server_deploy/start_loopback.sh",
+      "source_sha256": "e985a1ea8ea7209c9f140847e008f513f089c37ab28b0a4682e1024f0df3c6f9",
+      "transformations": [],
+      "repository_sha256": "e985a1ea8ea7209c9f140847e008f513f089c37ab28b0a4682e1024f0df3c6f9",
+      "source_bytes_preserved": true
+    },
+    {
+      "path": "test1/server_deploy/smoke_test.py",
+      "source_sha256": "df9efd741779b20a9ffe0aebf1206a1fb32a0496c2be4822bccadf5e4ef59cfd",
+      "transformations": [],
+      "repository_sha256": "df9efd741779b20a9ffe0aebf1206a1fb32a0496c2be4822bccadf5e4ef59cfd",
+      "source_bytes_preserved": true
+    }
+  ],
+  "repository_documentation": [
+    "README.md",
+    "TESTING.md",
+    ".gitignore",
+    ".env.example",
+    "SYNC_UPDATE_20261111.md",
+    "test1/server_deploy/README.md",
+    "test1/server_deploy/ACCOUNT_SYSTEM.md",
+    "test1/server_deploy/QUEUE_UPDATE_20261111.md",
+    "test1/server_deploy/QUOTA_UPDATE_20261111.md"
+  ]
+}
