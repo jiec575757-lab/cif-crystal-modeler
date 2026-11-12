@@ -1,5 +1,22 @@
 # 仓库验证说明
 
+## 2026-11-12 登录记忆与退出入口
+
+在 `test1/` 中执行：
+
+```bash
+MPLBACKEND=Agg OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+python3 -m pytest tests/test_web_remember_login.py tests/test_web_auth.py \
+  tests/test_web_accounts.py tests/test_web_queue.py tests/test_web_feedback.py \
+  tests/test_web_quota_policy.py tests/test_local_web.py -q
+```
+
+源项目结果为 **49 passed in 62.39s**；同步到本仓库工作副本后重跑同一命令，结果为 **49 passed in 63.29s**。覆盖默认 8 小时登录、30 天凭证、认证对象重建恢复、到期、退出后重放拒绝、密码修改/重置及停用撤销、10 个设备上限，以及原有权限、队列、反馈和额度行为。
+
+`tests/web_login_browser.cjs` 在隔离本地 HTTPS 与公网 Chrome 各完成 **12 项**检查，包括手机布局、记住账号、自动登录、退出撤销、五类页面统一侧栏、禁用浏览器存储兼容，以及 JavaScript/CSP 错误检查。验证跨浏览器上下文恢复；浏览器是否提示保存密码由浏览器设置决定。
+
+凭据文件、账号库、浏览器存储与部署原始证据不随源码分发。公网服务已于 2026-11-12 00:08 UTC 更新。本轮没有修改结构建模算法或 Windows 冻结包。实现及验证边界见 [登录更新记录](test1/server_deploy/LOGIN_UPDATE_20261112.md)。
+
 ## 2026-11-11 源码同步回归
 
 在整理后的上传副本 `test1/` 中执行：

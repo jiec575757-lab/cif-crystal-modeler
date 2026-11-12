@@ -24,7 +24,7 @@ from ._backend import module
 from .web_page import PAGE
 from .web_auth import WebAuth
 from .web_accounts import AccountAuth, AccountError
-from .web_account_pages import account_page
+from .web_account_pages import account_page, LOGIN_SCRIPT_CSP
 from .web_navigation import sidebar, NAV_STYLE
 from .web_site_pages import information_page, feedback_page
 
@@ -510,6 +510,7 @@ class Handler(BaseHTTPRequestHandler):
         page = auth.page(error, register=register) if isinstance(auth, AccountAuth) else auth.page(error)
         self._send(page, 'text/html; charset=utf-8', status,
                    **{'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; "
+                      f"script-src {LOGIN_SCRIPT_CSP}; "
                       "form-action 'self'; frame-ancestors 'none'; base-uri 'none'"})
 
     def _authenticated(self):
@@ -567,7 +568,8 @@ class Handler(BaseHTTPRequestHandler):
                 if password != form.get('confirm', [''])[0]:
                     raise ValueError('两次输入的密码不一致。')
                 self.server.auth.register(username, password, peer)
-            cookie, status = self.server.auth.login(username, password, peer)
+            remember = not register and form.get('remember', [''])[0] == '1'
+            cookie, status = self.server.auth.login(username, password, peer, remember=remember)
             if status == 200:
                 self._redirect('/', **{'Set-Cookie': cookie})
             else:

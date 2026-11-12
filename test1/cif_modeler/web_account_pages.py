@@ -1,4 +1,6 @@
 """Account pages served with the modeler; no remote scripts or UI dependency."""
+import base64
+import hashlib
 import html
 from .web_navigation import sidebar, NAV_STYLE
 
@@ -21,11 +23,31 @@ margin-top:14px}label input{display:block;margin-top:6px;width:100%}.narrow{max-
 white-space:pre-wrap}.error:empty{display:none}.success{color:#26724c}.note{font-size:12px;color:#6d7886}
 .login button{width:100%;margin-top:24px}.pill{background:#edf3fc;color:#245fbc;padding:3px 9px;
 border-radius:20px}.stack{display:flex;gap:8px;align-items:center}.limit{width:78px}
+.login-options{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px}
+.login-options label{display:flex;align-items:center;gap:7px;margin:0;font-size:13px;color:#526171;cursor:pointer}
+.login-options input[type=checkbox]{width:16px;height:16px;margin:0;padding:0;accent-color:#245fbc;flex:none}
 @media(max-width:600px){main{margin:20px auto;padding:0 14px}.card{padding:16px}header{align-items:flex-start}}
 '''
 
 
-def login_page(token, error='', register=False):
+LOGIN_SCRIPT = '''(()=>{
+const form=document.getElementById('login-form'),name=document.getElementById('username'),
+save=document.getElementById('remember-account'),auto=document.getElementById('remember-login');
+if(!form||!save)return;
+const key='cif-login-preferences-v1';
+try{const value=JSON.parse(localStorage.getItem(key)||'null');
+if(value&&typeof value.username==='string'&&value.username.length<=256){
+name.value=value.username;save.checked=true;auto.checked=value.autoLogin===true;
+if(name.value)document.getElementById('password').focus();}}catch(e){}
+function store(){try{if(save.checked){localStorage.setItem(key,JSON.stringify({
+username:name.value.trim(),autoLogin:auto.checked}));}else{localStorage.removeItem(key);}}catch(e){}}
+save.addEventListener('change',store);auto.addEventListener('change',store);
+form.addEventListener('submit',store);
+})();'''
+LOGIN_SCRIPT_CSP = "'sha256-" + base64.b64encode(hashlib.sha256(LOGIN_SCRIPT.encode('utf-8')).digest()).decode() + "'"
+
+
+def login_page(token, error='', register=False, *, shared=False):
     title = '注册账号' if register else '登录晶体结构建模'
     action = 'register' if register else 'login'
     confirm = ('''<label for="confirm">确认密码</label><input id="confirm" name="confirm"
@@ -33,22 +55,32 @@ def login_page(token, error='', register=False):
         if register else '')
     switch = ('已有账号？<a href="/auth/login">去登录</a>' if register
               else '还没有账号？<a href="/auth/register">注册账号</a>')
+    if shared:
+        switch = '使用管理员提供的试用账号登录。'
     note = ('用户名 3–32 字符，支持中文、字母、数字、下划线和短横线；密码至少 10 字符。'
             '注册后可提交建模任务、保存结果并查看历史记录。' if register else
-            '登录有效期为 8 小时。普通用户仅能查看自己的任务与结果。')
+            '未勾选时登录有效期为 8 小时；勾选自动登录后，30 天内可直接进入。'
+            '密码保存与自动填充由浏览器管理。')
+    if shared:
+        note += '共享试用服务重启后需要重新登录。'
+    options = ('''<div class="login-options"><label for="remember-account">
+    <input id="remember-account" type="checkbox">记住账号</label><label for="remember-login">
+    <input id="remember-login" name="remember" type="checkbox" value="1">记住密码并自动登录（30 天）
+    </label></div>''' if not register else '')
+    script = f'<script>{LOGIN_SCRIPT}</script>' if not register else ''
     return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · CIF Modeler</title>
     <style>{STYLE}</style></head><body class="login"><main class="narrow"><div class="card">
     <a class="brand" href="/">CIF Modeler</a><h1>{title}</h1>
     <p class="muted">用结构信息构建、检查和查看晶体模型。</p>
-    <p class="error" role="alert">{html.escape(error)}</p><form method="post" action="/auth/{action}">
+    <p class="error" role="alert">{html.escape(error)}</p><form id="login-form" method="post" action="/auth/{action}">
     <input type="hidden" name="token" value="{html.escape(token, quote=True)}">
     <label for="username">用户名</label><input id="username" name="username" autocomplete="username"
     maxlength="256" required autofocus><label for="password">密码</label>
     <input id="password" name="password" type="password" autocomplete="{'new-password' if register else 'current-password'}"
-    maxlength="128" {'minlength="10"' if register else ''} required>{confirm}
+    maxlength="128" {'minlength="10"' if register else ''} required>{confirm}{options}
     <button class="primary" type="submit">{'注册并登录' if register else '登录'}</button></form>
-    <p>{switch}</p><p class="note">{note}</p></div></main></body></html>'''.encode('utf-8')
+    <p>{switch}</p><p class="note">{note}</p></div></main>{script}</body></html>'''.encode('utf-8')
 
 
 PAGE = '''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">

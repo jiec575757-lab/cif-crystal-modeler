@@ -13,15 +13,15 @@ font:inherit;line-height:1.5;color:#344254;text-decoration:none;cursor:pointer}
 .nav a:hover,.nav button:hover{background:#e7ebf1}.nav .selected{background:white;
 border-color:#e0e5eb;box-shadow:0 2px 6px #172e4807;color:#245fbc}
 .nav-divider{height:1px;background:#dfe4eb;margin:18px 0}
+.nav form{margin:0}
 .aside-note{margin-top:28px;line-height:1.8;font-size:12px;color:#687585;overflow-wrap:anywhere}
-.aside-account{margin-top:28px;font-size:12px;color:#687585}.aside-account form{margin-top:8px}
-.aside-account button{background:transparent;border:0;padding:4px 0;font:inherit;color:#687585;cursor:pointer}
+.aside-account{margin-top:22px;font-size:12px;color:#687585;overflow-wrap:anywhere}
 .shell>main{min-width:0;width:100%;max-width:1230px;margin:0 auto;padding:32px 32px 70px}
 @media(max-width:1000px){.shell{grid-template-columns:175px minmax(0,1fr)}.shell>main{padding:25px 20px}}
 @media(max-width:650px){.shell{display:block}aside{padding:15px 16px;border-right:0;border-bottom:1px solid #e3e7ed}
 aside .brand small,.aside-note,.nav-divider{display:none}.nav{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
 .nav a,.nav button{width:auto;margin:0;padding:8px 10px}.aside-account{margin-top:8px;display:flex;gap:14px;align-items:center}
-.aside-account form{margin:0}.shell>main{padding:20px 12px 40px}}
+.shell>main{padding:20px 12px 40px}}
 '''
 
 
@@ -40,12 +40,15 @@ def sidebar(token, user=None, *, authenticated=False, selected='text', home=Fals
             parts.append(f'<button id="mode-{key}"{cls}>{label}</button>')
         else:
             parts.append(f'<a href="{href}"{cls}>{label}</a>')
+    if authenticated:
+        parts.append('<div class="nav-divider" role="separator"></div>'
+                     '<form method="post" action="/auth/logout">'
+                     f'<input type="hidden" name="token" value="{html.escape(token, quote=True)}">'
+                     '<button id="logout" type="submit">退出登录</button></form>')
     parts.append('</nav>')
     if authenticated:
         name = html.escape(user['username']) if user else '已登录'
-        parts.append(f'<div class="aside-account"><span>{name}</span><form method="post" action="/auth/logout">'
-                     f'<input type="hidden" name="token" value="{html.escape(token, quote=True)}">'
-                     '<button type="submit">退出登录</button></form></div>')
+        parts.append(f'<div class="aside-account"><span>{name}</span></div>')
     parts.append('<div class="aside-note">' + ('服务器运行 · 文件保存在服务器' if authenticated else
                  '本地运行 · 文件保存在本机') + '<br>结果状态与假设会保留在报告中。</div></aside>')
     return ''.join(parts)

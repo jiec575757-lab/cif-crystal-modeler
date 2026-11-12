@@ -1,14 +1,13 @@
 """Optional website login; local desktop mode needs no account.
 
-Only password hashes are read from disk. Sessions live in memory, expire after
-eight hours and are carried in an HTTPS-only cookie. This is shared-account
-access control, not user ownership or isolation of modeling jobs.
+Shared-account sessions live in memory, expire after eight hours (30 days when
+remembered) and use an HTTPS-only cookie. AccountAuth adds persistent sessions
+and per-user ownership for the registered-user website.
 """
 from __future__ import annotations
 
 import hashlib
 import hmac
-import html
 import json
 import secrets
 import threading
@@ -20,6 +19,7 @@ from pathlib import Path
 
 COOKIE_NAME = '__Host-cif_session'
 SESSION_SECONDS = 8 * 60 * 60
+REMEMBER_SECONDS = 30 * 24 * 60 * 60
 ITERATIONS = 600_000
 MAX_FAILURES = 5
 FAILURE_WINDOW = 300
@@ -81,7 +81,7 @@ class WebAuth:
             self._prune(time.monotonic())
             return key is not None and key in self.sessions
 
-    def login(self, username, password, peer):
+    def login(self, username, password, peer, *, remember=False):
         """Return (cookie, HTTP status); attempts are limited before hashing."""
         with self.lock:
             now = time.monotonic()
@@ -101,47 +101,20 @@ class WebAuth:
             while len(self.sessions) >= 256:
                 self.sessions.popitem(last=False)
             value = secrets.token_urlsafe(32)
-            self.sessions[hashlib.sha256(value.encode()).hexdigest()] = now + SESSION_SECONDS
-            return (f'{COOKIE_NAME}={value}; Path=/; Max-Age={SESSION_SECONDS}; '
-                    'HttpOnly; Secure; SameSite=Lax'), 200
+            duration = REMEMBER_SECONDS if remember else SESSION_SECONDS
+            self.sessions[hashlib.sha256(value.encode()).hexdigest()] = now + duration
+            return self._cookie(value, duration), 200
+
+    @staticmethod
+    def _cookie(value, duration):
+        return (f'{COOKIE_NAME}={value}; Path=/; Max-Age={duration}; '
+                'HttpOnly; Secure; SameSite=Lax')
 
     def logout(self, cookie_header):
         with self.lock:
             self.sessions.pop(self._session_key(cookie_header), None)
-        return f'{COOKIE_NAME}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax'
+        return self._cookie('', 0)
 
     def page(self, error=''):
-        return LOGIN_PAGE.replace('__TOKEN__', html.escape(self.login_token, quote=True)).replace(
-            '__ERROR__', html.escape(error)).encode('utf-8')
-
-
-LOGIN_PAGE = '''<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>登录 · CIF 晶体结构建模</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f7f8fa;color:#25303b;
-font:14px/1.7 Inter,"Segoe UI","Microsoft YaHei",system-ui,sans-serif;
-min-height:100vh;display:grid;place-items:center;padding:24px}
-main{width:100%;max-width:420px;background:white;border:1px solid #e3e7ed;
-border-radius:14px;padding:32px;box-shadow:0 8px 30px #25303b08}
-.brand{font-weight:650;letter-spacing:.4px;color:#245fbc}h1{font-size:23px;margin:12px 0 6px}
-p{color:#687585;margin:0 0 20px}label{display:block;margin-top:16px}
-input,button{font:inherit;border-radius:8px;width:100%;padding:10px 12px}
-input{margin-top:6px;border:1px solid #d5dde7;background:white;color:#25303b}
-input:focus-visible,button:focus-visible{outline:2px solid #245fbc;outline-offset:3px}
-button{border:0;background:#245fbc;color:white;margin-top:24px;cursor:pointer}
-button:hover{background:#194e9d}.error{color:#a1382b;white-space:pre-wrap}
-.error:empty{display:none}.note{font-size:12px;margin:18px 0 0}
-</style></head><body><main><div class="brand">CIF Modeler</div>
-<h1>登录晶体结构建模</h1><p>请输入管理员提供的试用账号和密码。</p>
-<p class="error" role="alert">__ERROR__</p>
-<form method="post" action="/auth/login">
-<input type="hidden" name="token" value="__TOKEN__">
-<label for="username">用户名</label>
-<input id="username" name="username" autocomplete="username" maxlength="256" required autofocus>
-<label for="password">密码</label>
-<input id="password" name="password" type="password" autocomplete="current-password" maxlength="1024" required>
-<button type="submit">登录</button></form>
-<p class="note">登录有效期为 8 小时。试用账号共享任务与输出，请勿提交私密资料。</p>
-</main></body></html>'''
+        from .web_account_pages import login_page
+        return login_page(self.login_token, error, shared=True)

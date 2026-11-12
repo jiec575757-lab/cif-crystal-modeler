@@ -1,7 +1,8 @@
 """Small-site user registry and job ownership. SQLite uses no extra service.
 
 Password hashes and audit records are private deployment data, never outputs.
-Sessions expire after eight hours and are invalidated by account changes.
+Normal sessions expire after eight hours. Opt-in remembered sessions last 30
+days across service restarts; logout and account changes revoke them.
 """
 from __future__ import annotations
 
@@ -18,7 +19,7 @@ from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .web_auth import WebAuth, password_record, COOKIE_NAME, SESSION_SECONDS, MAX_FAILURES
+from .web_auth import WebAuth, password_record, SESSION_SECONDS, REMEMBER_SECONDS, MAX_FAILURES
 
 DEFAULT_DAILY_LIMIT = 100
 DAILY_LIMIT_MIGRATION = 'daily_model_limit_100_v1'
@@ -82,7 +83,12 @@ class AccountAuth(WebAuth):
                   reply TEXT NOT NULL DEFAULT '', created_at TEXT NOT NULL, updated_at TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS schema_migrations (
                   name TEXT PRIMARY KEY, applied_at TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS remembered_sessions (
+                  token_hash TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
+                  auth_version INTEGER NOT NULL, expires_at REAL NOT NULL);
+                CREATE INDEX IF NOT EXISTS remembered_sessions_user ON remembered_sessions(user_id);
             ''')
+            db.execute('DELETE FROM remembered_sessions WHERE expires_at<=?', (time.time(),))
             if db.execute('SELECT count(*) FROM users').fetchone()[0] == 0:
                 # Import the existing administrator without changing its password.
                 record = json.loads(Path(config_path).read_text(encoding='utf-8'))
@@ -130,18 +136,27 @@ class AccountAuth(WebAuth):
         with self.lock, self._db() as db:
             self._prune(time.monotonic())
             session = self.session_users.get(key) if key in self.sessions else None
+            if not session and key:
+                saved = db.execute('SELECT user_id,auth_version,expires_at FROM remembered_sessions '
+                                   'WHERE token_hash=?', (key,)).fetchone()
+                if saved and saved['expires_at'] > time.time():
+                    session = (saved['user_id'], saved['auth_version'])
+                elif saved:
+                    db.execute('DELETE FROM remembered_sessions WHERE token_hash=?', (key,))
             if not session:
                 return None
             row = db.execute('SELECT * FROM users WHERE id=?', (session[0],)).fetchone()
             if not row or not row['active'] or row['auth_version'] != session[1]:
                 self.sessions.pop(key, None)
+                self.session_users.pop(key, None)
+                db.execute('DELETE FROM remembered_sessions WHERE token_hash=?', (key,))
                 return None
             return self._public(row)
 
     def authenticated(self, cookie_header):
         return self.current_user(cookie_header) is not None
 
-    def login(self, username, password, peer):
+    def login(self, username, password, peer, *, remember=False):
         with self.lock, self._db() as db:
             now = time.monotonic()
             self._prune(now)
@@ -158,15 +173,31 @@ class AccountAuth(WebAuth):
                 self.failures.setdefault(peer, []).append(now)
                 return None, 401
             self.failures.pop(peer, None)
-            while len(self.sessions) >= 256:
-                self.sessions.popitem(last=False)
             value = secrets.token_urlsafe(32)
             session_key = hashlib.sha256(value.encode()).hexdigest()
-            self.sessions[session_key] = now + SESSION_SECONDS
-            self.session_users[session_key] = (row['id'], row['auth_version'])
+            duration = REMEMBER_SECONDS if remember else SESSION_SECONDS
+            if remember:
+                # Store only a token hash, never the cookie value or password.
+                db.execute('DELETE FROM remembered_sessions WHERE expires_at<=?', (time.time(),))
+                db.execute('DELETE FROM remembered_sessions WHERE token_hash IN '
+                           '(SELECT token_hash FROM remembered_sessions WHERE user_id=? '
+                           'ORDER BY expires_at DESC LIMIT -1 OFFSET 9)', (row['id'],))
+                db.execute('INSERT INTO remembered_sessions VALUES (?,?,?,?)',
+                           (session_key, row['id'], row['auth_version'], time.time() + duration))
+            else:
+                while len(self.sessions) >= 256:
+                    self.sessions.popitem(last=False)
+                self.sessions[session_key] = now + duration
+                self.session_users[session_key] = (row['id'], row['auth_version'])
             db.execute('UPDATE users SET last_login=? WHERE id=?', (_now(), row['id']))
-            return (f'{COOKIE_NAME}={value}; Path=/; Max-Age={SESSION_SECONDS}; '
-                    'HttpOnly; Secure; SameSite=Lax'), 200
+            return self._cookie(value, duration), 200
+
+    def logout(self, cookie_header):
+        with self.lock, self._db() as db:
+            key = self._session_key(cookie_header)
+            db.execute('DELETE FROM remembered_sessions WHERE token_hash=?', (key,))
+            self.session_users.pop(key, None)
+            return super().logout(cookie_header)
 
     def register(self, username, password, peer):
         username, password = _username(username), _password(password)
@@ -233,6 +264,7 @@ class AccountAuth(WebAuth):
                 updates.append('password_json=?'); values.append(json.dumps(record))
             updates.append('auth_version=auth_version+1')
             db.execute('UPDATE users SET ' + ','.join(updates) + ' WHERE id=?', (*values, target_id))
+            db.execute('DELETE FROM remembered_sessions WHERE user_id=?', (target_id,))
             self._audit(db, actor['id'], target_id, 'edit_user', json.dumps({
                 k: ('已重置' if k == 'password' else v) for k, v in body.items()}, ensure_ascii=False))
 
@@ -244,6 +276,7 @@ class AccountAuth(WebAuth):
                 raise AccountError('当前密码不正确。', 400)
             db.execute('UPDATE users SET password_json=?,auth_version=auth_version+1 WHERE id=?',
                 (json.dumps(password_record(user['username'], new_password)), user['id']))
+            db.execute('DELETE FROM remembered_sessions WHERE user_id=?', (user['id'],))
             self._audit(db, user['id'], user['id'], 'change_password')
 
     def add_job(self, job):

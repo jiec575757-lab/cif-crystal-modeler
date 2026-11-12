@@ -4,6 +4,8 @@
 
 本仓库保存 V1.0 源码、开发测试与软件著作权申请准备材料。Windows x64 安装包和便携包在 [Releases](https://github.com/jiec575757-lab/cif-crystal-modeler/releases) 提供。
 
+**2026-11-12 登录更新**：增加记住账号、最长 30 天自动登录和统一侧栏退出入口；密码保存与回填由浏览器密码管理器处理。已完成本地及公网浏览器验证，详见 [登录更新记录](test1/server_deploy/LOGIN_UPDATE_20261112.md) 与 [测试说明](TESTING.md)。
+
 **2026-11-11 源码更新**：加入浏览器入口、独立注册登录、FIFO 建模队列、统一侧栏、网站说明、用户反馈及管理员后台。已部署网站：[cif-modeling.xyz](https://cif-modeling.xyz/)。源码与原 V1.0 Windows 安装包分别维护；此次未重建 Windows 二进制，旧发行包不包含新增网页功能。变更范围见 [本次更新](SYNC_UPDATE_20261111.md)。
 
 ## 功能
